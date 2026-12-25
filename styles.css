@@ -262,6 +262,7 @@ a { color: var(--accent); text-underline-offset: 3px; }
 .model p { font-size: 1.3rem; font-weight: 700; line-height: 1.3; margin: 2px 0 0; overflow-wrap: anywhere; }
 .why { color: var(--muted); margin: 0; }
 .why small { display: inline; margin-right: 6px; }
+.mwhy { color: var(--muted); margin: 6px 0 0; font-size: 0.95rem; }
 .answer.none { background: var(--soft); border-style: dashed; }
 .transcript { margin-top: 20px; }
 .transcript summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }

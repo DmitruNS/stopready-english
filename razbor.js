@@ -202,7 +202,10 @@ function answerCard(o, n) {
                 "li",
                 {},
                 h("span", { class: `kind k-${g.vrsta}` }, t(`review.kind.${g.vrsta}`)),
-                h("p", { class: "pair" }, h("span", { class: "was" }, h("small", {}, t("review.was")), h("span", { lang: "en" }, g.bilo)), h("span", { class: "fix" }, h("small", {}, t("review.better")), h("span", {}, g.ispravka))),
+                // ispravka - только английские слова (razbor.sema_odgovori), объяснение - zasto; у вида smisao
+                // исправлять слова нечего: «как исправить» не показывается
+                h("p", { class: "pair" }, h("span", { class: "was" }, h("small", {}, t("review.was")), h("span", { lang: "en" }, g.bilo)), g.ispravka ? h("span", { class: "fix" }, h("small", {}, t("review.better")), h("span", { lang: "en" }, g.ispravka)) : null),
+                g.zasto ? h("p", { class: "mwhy" }, g.zasto) : null,
               ),
             ),
           ),
