@@ -155,6 +155,7 @@ export default {
   "review.model": "Respuesta modelo",
   "review.why": "Por qué",
   "review.good": "No se encontraron errores en esta respuesta.",
+  "review.partial": "Respuesta incompleta: no hay errores en las palabras, pero el inspector preguntó más. Compare con la respuesta modelo de abajo.",
   "review.notunderstood": "No le quedó clara la pregunta. Está bien: puede pedirle al inspector que la repita.",
   "review.noanalysis": "Sin notas para esta respuesta",
   "review.noanalysis.text": "La revisión no devolvió notas para esta respuesta. Sus palabras se muestran como se reconocieron.",

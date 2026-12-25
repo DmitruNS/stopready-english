@@ -155,6 +155,7 @@ export default {
   "review.model": "Model answer",
   "review.why": "Why",
   "review.good": "No mistakes found in this answer.",
+  "review.partial": "Incomplete answer: no mistakes in the words, but the officer asked for more. Compare with the model answer below.",
   "review.notunderstood": "The question was not clear to you. That is fine: you can ask the officer to repeat it.",
   "review.noanalysis": "No notes for this answer",
   "review.noanalysis.text": "The review did not return notes for this answer. Your words are shown as they were recognized.",

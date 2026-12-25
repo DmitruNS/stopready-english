@@ -210,10 +210,13 @@ function answerCard(o, n) {
             ),
           ),
         )
-      : o.razumeo_pitanje
-        ? h("p", { class: "good" }, icon("check"), h("span", {}, t("review.good")))
-        : null,
-    h("div", { class: "model" }, h("small", {}, t("review.model")), h("p", { lang: "en" }, o.obrazac)),
+      : o.delimicno
+        ? h("p", { class: "note" }, icon("info"), h("span", {}, t("review.partial")))
+        : o.razumeo_pitanje
+          ? h("p", { class: "good" }, icon("check"), h("span", {}, t("review.good")))
+          : null,
+    // образец пуст, когда код не выдумывает его (razbor.tema_kartica: подвопрос не узнан, образец модели повторял ответ)
+    o.obrazac ? h("div", { class: "model" }, h("small", {}, t("review.model")), h("p", { lang: "en" }, o.obrazac)) : null,
     o.objasnjenje ? h("p", { class: "why" }, h("small", {}, t("review.why")), h("span", {}, o.objasnjenje)) : null,
   );
 }
