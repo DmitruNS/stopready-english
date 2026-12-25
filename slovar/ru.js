@@ -221,7 +221,7 @@ export default {
   "sub.after.ok": "Подписка действует. Можно начинать тренировку.",
   "sub.after.recheck": "Проверить снова",
 
-  "footer.disclaimer": "Independent practice tool. Not affiliated with any government agency. Does not guarantee any inspection result.",
+  "footer.disclaimer": "Независимый тренажёр. Не связан ни с одним государственным органом. Не гарантирует никакого результата проверки.",
   "footer.terms": "Условия",
   "footer.privacy": "Конфиденциальность",
   "footer.refunds": "Возвраты",

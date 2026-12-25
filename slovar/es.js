@@ -221,7 +221,7 @@ export default {
   "sub.after.ok": "Su plan está activo. Ya puede empezar una parada de práctica.",
   "sub.after.recheck": "Comprobar de nuevo",
 
-  "footer.disclaimer": "Independent practice tool. Not affiliated with any government agency. Does not guarantee any inspection result.",
+  "footer.disclaimer": "Herramienta de práctica independiente. Sin relación con ninguna agencia gubernamental. No garantiza ningún resultado de inspección.",
   "footer.terms": "Términos",
   "footer.privacy": "Privacidad",
   "footer.refunds": "Reembolsos",
