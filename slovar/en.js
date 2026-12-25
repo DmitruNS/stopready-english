@@ -138,6 +138,7 @@ export default {
   "review.err.net": "No connection to the practice server. Check your internet and try again.",
   "review.err.other": "The review could not be made. Try again.",
   "review.summary": "Main things to practise",
+  "review.summary.none": "No main mistakes found. Your answers were clear.",
   "review.summary.n": "Mistake {n}",
   "review.was": "You said",
   "review.better": "Fix",

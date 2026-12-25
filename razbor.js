@@ -155,7 +155,10 @@ function summary(itog) {
     "section",
     { class: "card summary", "aria-labelledby": "sum-h" },
     h("h2", { id: "sum-h" }, t("review.summary")),
-    h(
+    // пустой итог: шлюз отбросил примеры, которых нет в репликах водителя с ошибкой (честное «ошибок нет»)
+    !(itog.glavne_greske || []).length
+      ? h("p", { class: "good", "data-itog-prazan": "" }, icon("check"), h("span", {}, t("review.summary.none")))
+      : h(
       "ol",
       { class: "main-errors" },
       (itog.glavne_greske || []).map((g, i) =>

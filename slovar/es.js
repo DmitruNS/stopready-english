@@ -138,6 +138,7 @@ export default {
   "review.err.net": "No hay conexión con el servidor de práctica. Revise su internet e inténtelo de nuevo.",
   "review.err.other": "No se pudo hacer la revisión. Inténtelo de nuevo.",
   "review.summary": "Lo principal para practicar",
+  "review.summary.none": "No se encontraron errores principales. Sus respuestas se entendieron.",
   "review.summary.n": "Error {n}",
   "review.was": "Usted dijo",
   "review.better": "Corrección",
