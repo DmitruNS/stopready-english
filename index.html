@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>StopReady English: practice the roadside stop in English</title>
+<meta name="description" content="Practice spoken English for a roadside stop with a voice officer, then get a review in Russian or Spanish. Free signs quiz and a free 2-minute practice stop.">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://stop.crewzo.dev/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="StopReady English">
+<meta property="og:description" content="Practice the roadside stop in English with a voice officer. Review in Russian or Spanish.">
+<meta property="og:url" content="https://stop.crewzo.dev/">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#/" aria-label="StopReady English">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1d4ed8"/><path d="M7 9.5A3.5 3.5 0 0110.5 6h11A3.5 3.5 0 0125 9.5v7a3.5 3.5 0 01-3.5 3.5H15l-5 4.5V20h-.5A3.5 3.5 0 016 16.5z" fill="#fff"/><path d="M11.5 13.2l3 3 6-6" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>StopReady <b>English</b></span>
+    </a>
+    <div id="lang-switch" class="lang" role="group" data-i18n-attr="aria-label:lang.label" aria-label="Language"></div>
+    <nav class="nav" aria-label="Main">
+      <a data-nav="znaki" href="#/znaki" data-i18n="nav.signs">Signs</a>
+      <a data-nav="podpiska" href="#/podpiska" data-i18n="nav.plan">Plan</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section id="screen-home" aria-labelledby="screen-home-h1">
+    <div class="hero">
+      <div class="hero-copy">
+        <p class="kicker" data-i18n="home.kicker">English practice for truck drivers</p>
+        <h1 id="screen-home-h1" tabindex="-1" data-i18n="home.title">Practice the roadside stop in English before it happens</h1>
+        <p class="lead" data-i18n="home.lead">Talk with a voice officer who asks the usual questions about your trip, your load and your hours. Afterwards you get a review in your own language. This is practice, not an exam.</p>
+        <div class="cta-row">
+          <div class="cta">
+            <button id="btn-start" class="btn btn-primary btn-wide" type="button">
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></span>
+              <span data-i18n="home.cta.start">Start practice stop</span>
+            </button>
+            <p id="start-sub" class="cta-sub" data-i18n="home.cta.start.free">Free 2-minute trial. No account needed.</p>
+          </div>
+          <div class="cta">
+            <a class="btn btn-secondary btn-wide" href="#/znaki" data-i18n="home.cta.signs">Signs quiz</a>
+            <p class="cta-sub" data-i18n="home.cta.signs.sub">Free. 23 road signs.</p>
+          </div>
+        </div>
+        <div id="server-down" class="banner warn" role="status" hidden>
+          <span data-i18n="home.server.down">The practice server is not answering right now. The signs quiz works. Voice practice will try again when you press Start.</span>
+          <button id="server-retry" class="linkbtn" type="button" data-i18n="home.server.retry">Check again</button>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-card">
+          <p class="art-q" lang="en">Good afternoon. License, registration and bill of lading, please.</p>
+          <p class="art-a" lang="en">Here you go. I am hauling frozen food to Dallas.</p>
+          <div class="art-signs">
+            <img src="znaki/R1-1.svg" alt="" width="72" height="72">
+            <img src="znaki/W7-1.svg" alt="" width="72" height="72">
+            <img src="znaki/R5-2.svg" alt="" width="72" height="72">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="block" aria-labelledby="h-steps">
+      <h2 id="h-steps" data-i18n="home.steps.title">How it works</h2>
+      <ol class="steps">
+        <li><h3 data-i18n="home.step1.t">Talk</h3><p data-i18n="home.step1.d">The officer greets you in English and asks short questions. You answer out loud.</p></li>
+        <li><h3 data-i18n="home.step2.t">Get your review</h3><p data-i18n="home.step2.d">You see every answer with the fixes and a simple model answer, in Russian or Spanish.</p></li>
+        <li><h3 data-i18n="home.step3.t">Repeat</h3><p data-i18n="home.step3.d">Work on the weak spots and do another stop tomorrow.</p></li>
+      </ol>
+    </section>
+
+    <section class="block signs-promo" aria-labelledby="h-signs">
+      <div>
+        <h2 id="h-signs" data-i18n="home.signs.title">Know your road signs</h2>
+        <p data-i18n="home.signs.text">A free quiz with 23 signs. You learn the English name and the meaning, explained in your language.</p>
+        <a class="btn btn-secondary" href="#/znaki" data-i18n="home.signs.cta">Open the signs quiz</a>
+      </div>
+      <div class="strip" aria-hidden="true">
+        <img src="znaki/R1-2.svg" alt="" width="64" height="64" loading="lazy">
+        <img src="znaki/W10-1.svg" alt="" width="64" height="64" loading="lazy">
+        <img src="znaki/R2-1.svg" alt="" width="64" height="64" loading="lazy">
+        <img src="znaki/W12-2.svg" alt="" width="64" height="64" loading="lazy">
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="h-plans" id="plans">
+      <h2 id="h-plans" data-i18n="home.plans.title">Plans</h2>
+      <div class="plans">
+        <article class="plan free">
+          <h3 data-i18n="home.free.name">Free</h3>
+          <p class="price"><span class="amt" data-i18n="home.free.price">$0</span></p>
+          <ul>
+            <li data-i18n="home.free.li1">Signs quiz, all 23 signs</li>
+            <li data-i18n="home.free.li2">One practice stop of 2 minutes</li>
+            <li data-i18n="home.free.li3">Review of your answers</li>
+          </ul>
+        </article>
+        <div id="home-plans" class="plans-inner"></div>
+      </div>
+      <p class="fine" data-i18n="plan.note">Sales tax is added at checkout where it applies. Payment is handled by Whop. Cancel any time in your Whop account.</p>
+    </section>
+
+    <section class="block privacy-note">
+      <h2 data-i18n="home.privacy.t">Your voice and your data</h2>
+      <p data-i18n="home.privacy.d">Your voice goes to an AI provider so the officer can answer, and we do not keep it. Your transcript stays in this browser.</p>
+      <a href="privacy.html" data-i18n="footer.privacy">Privacy</a>
+    </section>
+  </section>
+
+  <section id="screen-dyn" hidden></section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="disclaimer" data-i18n="footer.disclaimer">Independent practice tool. Not affiliated with any government agency. Does not guarantee any inspection result.</p>
+    <nav class="foot-nav" aria-label="Legal">
+      <a href="terms.html" data-i18n="footer.terms">Terms</a>
+      <a href="privacy.html" data-i18n="footer.privacy">Privacy</a>
+      <a href="refunds.html" data-i18n="footer.refunds">Refunds</a>
+      <a href="mailto:support@crewzo.dev"><span data-i18n="footer.contact">Contact</span></a>
+      <button id="footer-data" class="linkbtn" type="button" data-i18n="footer.data">Delete my saved data</button>
+    </nav>
+  </div>
+</footer>
+
+<dialog id="dlg-consent" aria-labelledby="consent-h">
+  <div class="dlg-in">
+    <h2 id="consent-h" data-i18n="consent.title">Before you use the microphone</h2>
+    <p data-i18n="consent.p1">Your voice is sent to a third-party AI provider (OpenAI) so the officer can answer you. We do not store your voice.</p>
+    <p data-i18n="consent.p2">Your transcript and review stay only in this browser. You can delete them at any time.</p>
+    <p data-i18n="consent.p3">Without your agreement we do not ask for the microphone. The signs quiz works without it.</p>
+    <p><a href="privacy.html" target="_blank" rel="noopener" data-i18n="consent.privacy">Read the privacy policy</a></p>
+    <div class="dlg-actions">
+      <button class="btn btn-primary btn-wide" type="button" data-act="agree" data-i18n="consent.agree">I agree, continue</button>
+      <button class="btn btn-secondary btn-wide" type="button" data-act="cancel" data-i18n="consent.cancel">Not now</button>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="dlg-data" aria-labelledby="data-h">
+  <div class="dlg-in">
+    <h2 id="data-h" data-i18n="data.title">Delete saved data?</h2>
+    <p data-i18n="data.text">This removes your transcript, review, language choice and microphone agreement from this browser.</p>
+    <div class="dlg-actions">
+      <button class="btn btn-danger btn-wide" type="button" data-act="yes" data-i18n="data.yes">Delete</button>
+      <button class="btn btn-secondary btn-wide" type="button" data-act="no" data-i18n="data.no">Cancel</button>
+    </div>
+  </div>
+</dialog>
+
+<div id="live" class="sr-only" role="status" aria-live="polite"></div>
+<noscript><p class="noscript">StopReady English needs JavaScript. Please turn it on and reload the page.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

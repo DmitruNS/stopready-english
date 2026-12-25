@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy | StopReady English</title>
+<meta name="description" content="How StopReady English handles your voice, transcript and plan data.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://stop.crewzo.dev/privacy.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html" aria-label="StopReady English">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1d4ed8"/><path d="M7 9.5A3.5 3.5 0 0110.5 6h11A3.5 3.5 0 0125 9.5v7a3.5 3.5 0 01-3.5 3.5H15l-5 4.5V20h-.5A3.5 3.5 0 016 16.5z" fill="#fff"/><path d="M11.5 13.2l3 3 6-6" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>StopReady <b>English</b></span>
+    </a>
+    <div id="lang-switch" class="lang" role="group" aria-label="Language"></div>
+  </div>
+</header>
+<main id="main" class="wrap legal" data-doc="privacy">
+<a class="back" href="index.html" data-i18n="legal.back">Back to StopReady English</a>
+<div id="plain" class="plain" hidden></div>
+<div lang="en">
+<h1>Privacy</h1>
+<p class="muted">Last updated: 25 December 2026</p>
+<h2>1. Who handles your data</h2>
+<p>Dmitrii Voroshilov, Serbia, <a href="mailto:privacy@crewzo.dev">privacy@crewzo.dev</a>.</p>
+
+<h2>2. What stays in your browser</h2>
+<p>Your language, your agreement to use the microphone, and the last practice stop (transcript and review) are saved in this browser only (local storage). We do not receive them by themselves. You can delete all of it with "Delete my saved data" at the bottom of the main page, or "Delete this transcript and review" on the review page.</p>
+
+<h2>3. Your voice</h2>
+<p>Before the first use of the microphone we ask for your agreement. During a practice stop your voice is sent through our server to a third-party AI provider, OpenAI, so the officer can answer you. OpenAI processes it under its own terms and policies. We do not store your voice or the transcript of the stop.</p>
+
+<h2>4. The review</h2>
+<p>When you open a review, the transcript of the stop is sent from your browser to our server and on to OpenAI to write the review in your language. We do not store the transcript or the review.</p>
+
+<h2>5. Cookies</h2>
+<p>The page itself sets no cookies and loads no analytics, ads or third-party scripts. Our server (api-stop.crewzo.dev) sets two strictly necessary cookies: one identifies your device (to count the free practice stop), the other identifies your plan after payment. They are HttpOnly and are not used for advertising.</p>
+
+<h2>6. What our server keeps</h2>
+<p>Your plan record (Whop membership id, your Whop user id, status, plan, end of the period), the device identifier, and for every stop: its length in seconds, the amount of AI usage and its cost. Your IP address is not stored as such: only a keyed hash that changes every day is kept, to allow one free stop per network per day. No audio and no transcript text are kept.</p>
+<p>How long: records of stops and reviews and our server logs are deleted automatically 40 days after they were made. After 40 days the network hash of a free stop is erased and only the device identifier stays, so the free stop is counted once per device. A plan record is deleted 40 days after the plan has ended. Payment records are kept by Whop under its own policy.</p>
+
+<h2>7. Other companies involved</h2>
+<ul>
+<li>OpenAI: voice and review text, as described above.</li>
+<li>Whop: checkout, payment, receipts and subscription management. Whop sends us your plan status; we do not receive card data.</li>
+<li>Cloudflare and GitHub: delivery of this page and of the connection to our server.</li>
+</ul>
+
+<h2>8. Your choices</h2>
+<p>You can use the signs quiz without agreeing to anything. You can refuse the microphone agreement and still use the signs quiz. To get a copy of the records we hold about your device or plan, or to have them deleted, email <a href="mailto:privacy@crewzo.dev">privacy@crewzo.dev</a>.</p>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p class="disclaimer">Independent practice tool. Not affiliated with any government agency. Does not guarantee any inspection result.</p>
+    <nav class="foot-nav" aria-label="Legal">
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="refunds.html">Refunds</a>
+      <a href="mailto:support@crewzo.dev">Contact</a>
+    </nav>
+  </div>
+</footer>
+<script type="module" src="legal.js"></script>
+</body>
+</html>

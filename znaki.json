@@ -1,0 +1,186 @@
+[
+ {
+  "id": "R1-1",
+  "en": "Stop",
+  "znacenje_en": "Stop completely, then go when it is safe.",
+  "ru": "Полная остановка, затем движение, когда безопасно.",
+  "es": "Detenerse por completo y seguir cuando sea seguro.",
+  "slika": "znaki/R1-1.svg"
+ },
+ {
+  "id": "R1-2",
+  "en": "Yield",
+  "znacenje_en": "Slow down and let other traffic go first.",
+  "ru": "Уступите дорогу: снизьте скорость и пропустите других.",
+  "es": "Ceda el paso: reduzca la velocidad y deje pasar.",
+  "slika": "znaki/R1-2.svg"
+ },
+ {
+  "id": "R5-1",
+  "en": "Do Not Enter",
+  "znacenje_en": "You must not drive into this road.",
+  "ru": "Въезд запрещён.",
+  "es": "Prohibido entrar en esta vía.",
+  "slika": "znaki/R5-1.svg"
+ },
+ {
+  "id": "R5-1a",
+  "en": "Wrong Way",
+  "znacenje_en": "You are driving against traffic. Stop and turn around safely.",
+  "ru": "Вы едете навстречу движению: остановитесь и безопасно развернитесь.",
+  "es": "Va en sentido contrario: deténgase y dé la vuelta con seguridad.",
+  "slika": "znaki/R5-1a.svg"
+ },
+ {
+  "id": "R2-1",
+  "en": "Speed Limit",
+  "znacenje_en": "Do not drive faster than this speed in miles per hour.",
+  "ru": "Ограничение скорости в милях в час.",
+  "es": "Límite de velocidad en millas por hora.",
+  "slika": "znaki/R2-1.svg"
+ },
+ {
+  "id": "R12-1",
+  "en": "Weight Limit",
+  "znacenje_en": "Vehicles heavier than this weight are not allowed.",
+  "ru": "Ограничение массы: тяжелее указанного проезд запрещён.",
+  "es": "Límite de peso: no pasan vehículos más pesados.",
+  "slika": "znaki/R12-1.svg"
+ },
+ {
+  "id": "W12-2",
+  "en": "Low Clearance",
+  "znacenje_en": "The bridge or tunnel ahead is low. Check your truck height.",
+  "ru": "Низкий габарит впереди: проверьте высоту машины.",
+  "es": "Gálibo bajo adelante: revise la altura del camión.",
+  "slika": "znaki/W12-2.svg"
+ },
+ {
+  "id": "R5-2",
+  "en": "No Trucks",
+  "znacenje_en": "Trucks are not allowed on this road.",
+  "ru": "Грузовикам въезд запрещён.",
+  "es": "Prohibido el paso de camiones.",
+  "slika": "znaki/R5-2.svg"
+ },
+ {
+  "id": "R14-1",
+  "en": "Truck Route",
+  "znacenje_en": "This is the road trucks should use.",
+  "ru": "Маршрут для грузовиков.",
+  "es": "Ruta para camiones.",
+  "slika": "znaki/R14-1.svg"
+ },
+ {
+  "id": "R14-3",
+  "en": "No Hazardous Materials",
+  "znacenje_en": "Vehicles with hazardous materials are not allowed.",
+  "ru": "Проезд с опасными грузами запрещён.",
+  "es": "Prohibido el paso con materiales peligrosos.",
+  "slika": "znaki/R14-3.svg"
+ },
+ {
+  "id": "W7-1",
+  "en": "Hill / Steep Grade",
+  "znacenje_en": "Steep downhill ahead. Use a lower gear and check your brakes.",
+  "ru": "Крутой спуск впереди: пониженная передача, следите за тормозами.",
+  "es": "Pendiente pronunciada: use una marcha baja y vigile los frenos.",
+  "slika": "znaki/W7-1.svg"
+ },
+ {
+  "id": "W7-4",
+  "en": "Runaway Truck Ramp",
+  "znacenje_en": "An escape ramp for trucks that lost their brakes.",
+  "ru": "Аварийный съезд для грузовиков без тормозов.",
+  "es": "Rampa de emergencia para camiones sin frenos.",
+  "slika": "znaki/W7-4.svg"
+ },
+ {
+  "id": "R6-1",
+  "en": "One Way",
+  "znacenje_en": "Traffic moves only in the direction of the arrow.",
+  "ru": "Одностороннее движение по стрелке.",
+  "es": "Sentido único en la dirección de la flecha.",
+  "slika": "znaki/R6-1.svg"
+ },
+ {
+  "id": "R3-4",
+  "en": "No U-Turn",
+  "znacenje_en": "You must not turn around here.",
+  "ru": "Разворот запрещён.",
+  "es": "Prohibido dar la vuelta en U.",
+  "slika": "znaki/R3-4.svg"
+ },
+ {
+  "id": "W14-3",
+  "en": "No Passing Zone",
+  "znacenje_en": "Do not pass other vehicles here.",
+  "ru": "Обгон запрещён.",
+  "es": "Zona de no rebasar.",
+  "slika": "znaki/W14-3.svg"
+ },
+ {
+  "id": "W4-1",
+  "en": "Merge",
+  "znacenje_en": "Traffic from another lane joins your road. Be ready to make space.",
+  "ru": "Слияние потоков: будьте готовы пропустить.",
+  "es": "Incorporación de tráfico: prepárese para dar espacio.",
+  "slika": "znaki/W4-1.svg"
+ },
+ {
+  "id": "W4-2",
+  "en": "Lane Ends",
+  "znacenje_en": "Your lane ends ahead. Move over when safe.",
+  "ru": "Полоса заканчивается: перестройтесь, когда безопасно.",
+  "es": "El carril termina: cámbiese cuando sea seguro.",
+  "slika": "znaki/W4-2.svg"
+ },
+ {
+  "id": "W6-1",
+  "en": "Divided Highway Begins",
+  "znacenje_en": "The road ahead splits into a divided highway.",
+  "ru": "Начало дороги с разделительной полосой.",
+  "es": "Comienza carretera dividida.",
+  "slika": "znaki/W6-1.svg"
+ },
+ {
+  "id": "W10-1",
+  "en": "Railroad Crossing Ahead",
+  "znacenje_en": "A railroad crossing is ahead. Slow down, look and listen.",
+  "ru": "Впереди железнодорожный переезд: снизьте скорость, смотрите и слушайте.",
+  "es": "Cruce de ferrocarril adelante: reduzca, mire y escuche.",
+  "slika": "znaki/W10-1.svg"
+ },
+ {
+  "id": "S1-1",
+  "en": "School Zone",
+  "znacenje_en": "Children may be crossing. Slow down.",
+  "ru": "Школьная зона: возможны дети, снизьте скорость.",
+  "es": "Zona escolar: puede haber niños, reduzca la velocidad.",
+  "slika": "znaki/S1-1.svg"
+ },
+ {
+  "id": "W20-1",
+  "en": "Road Work Ahead",
+  "znacenje_en": "Work zone ahead. Slow down and watch for workers.",
+  "ru": "Впереди дорожные работы: снизьте скорость.",
+  "es": "Obras adelante: reduzca la velocidad.",
+  "slika": "znaki/W20-1.svg"
+ },
+ {
+  "id": "W5-2",
+  "en": "Narrow Bridge",
+  "znacenje_en": "The bridge ahead is narrower than the road.",
+  "ru": "Узкий мост впереди.",
+  "es": "Puente angosto adelante.",
+  "slika": "znaki/W5-2.svg"
+ },
+ {
+  "id": "W8-5",
+  "en": "Slippery When Wet",
+  "znacenje_en": "The road is slippery when it rains. Drive slower.",
+  "ru": "Скользко в дождь: снизьте скорость.",
+  "es": "Resbaloso cuando está mojado: maneje más despacio.",
+  "slika": "znaki/W8-5.svg"
+ }
+]

@@ -1,0 +1,172 @@
+// Точка входа: маршруты (hash), главная, язык, диалоги, запуск тренировки. Данные только через api.js (шлюз).
+import { clear, h, say } from "./dom.js";
+import { detectLang, getLang, LANGS, onLang, setLang, t } from "./i18n.js";
+import { renderPlans } from "./planovi.js";
+import { Razgovor } from "./razgovor.js";
+import { askConsent } from "./saglasnost.js";
+import { hasAccess, knownRefusal, loadNalog, nalog, onNalog } from "./stanje.js";
+import { store } from "./storage.js";
+import { createContext, voiceSupported } from "./zvuk.js";
+
+const $ = (id) => document.getElementById(id);
+const home = $("screen-home");
+const dyn = $("screen-dyn");
+
+let unmount = null;
+let pending = null;
+let starting = false;
+let current = "home";
+
+const app = {
+  takePending() {
+    const p = pending;
+    pending = null;
+    return p;
+  },
+
+  /** Звать из обработчика клика: AudioContext создаётся синхронно (iOS Safari). */
+  async startPractice() {
+    if (starting) return;
+    starting = true;
+    const ctx = createContext();
+    try {
+      if (!ctx) return goto({ unsupported: true });
+      if (!(await askConsent())) return ctx.close().catch(() => {});
+      if (nalog.status !== "ok") await loadNalog();
+      if (nalog.status === "error") {
+        ctx.close().catch(() => {});
+        return goto({ refusal: "net" });
+      }
+      const refusal = knownRefusal();
+      if (refusal) {
+        ctx.close().catch(() => {});
+        return goto({ refusal });
+      }
+      return goto({ razgovor: new Razgovor(ctx) });
+    } finally {
+      starting = false;
+    }
+  },
+
+  finishStop(iz) {
+    store.set("session", {
+      id: Date.now(),
+      t: Date.now(),
+      istorija: iz.istorija || [],
+      trajanje_s: iz.trajanje_s || 0,
+      razlog: iz.razlog || "",
+      token: iz.razbor,
+      proba: !!iz.proba,
+      razbori: {},
+    });
+    loadNalog();
+    location.hash = "#/razbor";
+  },
+};
+
+function goto(p) {
+  pending = p;
+  if (location.hash === "#/razgovor") route();
+  else location.hash = "#/razgovor";
+}
+
+const SCREENS = {
+  znaki: () => import("./znaki.js"),
+  razgovor: () => import("./ekran_razgovor.js"),
+  razbor: () => import("./razbor.js"),
+  podpiska: () => import("./pretplata.js"),
+  "posle-oplate": () => import("./pretplata.js"),
+};
+const TITLES = { home: "title.home", znaki: "title.signs", razgovor: "title.talk", razbor: "title.review", podpiska: "title.plan", "posle-oplate": "title.plan" };
+
+function routeName() {
+  const hash = location.hash;
+  if (hash === "#posle-oplate") return "posle-oplate";
+  if (hash.startsWith("#/")) {
+    const n = hash.slice(2).split("?")[0];
+    if (n in SCREENS) return n;
+  }
+  return "home";
+}
+
+let routeSeq = 0;
+async function route() {
+  const seq = ++routeSeq;
+  const name = routeName();
+  unmount?.();
+  unmount = null;
+  current = name;
+  document.body.dataset.screen = name;
+  document.title = t(TITLES[name]);
+  for (const a of document.querySelectorAll("[data-nav]")) a.toggleAttribute("aria-current", a.dataset.nav === name || (name === "posle-oplate" && a.dataset.nav === "podpiska"));
+  if (name === "home") {
+    dyn.hidden = true;
+    clear(dyn);
+    home.hidden = false;
+    drawHome();
+    $("screen-home-h1").focus({ preventScroll: true });
+    window.scrollTo(0, 0);
+    return;
+  }
+  home.hidden = true;
+  dyn.hidden = false;
+  clear(dyn);
+  const mod = await SCREENS[name]();
+  if (seq !== routeSeq) return;
+  unmount = mod.mount(dyn, app, { after: name === "posle-oplate" }) || null;
+  if (name !== "razgovor") {
+    document.getElementById("screen-h1")?.focus({ preventScroll: true });
+    window.scrollTo(0, 0);
+  }
+}
+
+function drawHome() {
+  const sub = $("start-sub");
+  const d = nalog.data;
+  const down = nalog.status === "error";
+  $("server-down").hidden = !down;
+  if (nalog.status === "ok" && hasAccess()) sub.textContent = t("home.cta.start.plan", { min: Math.floor((d.ostatak_dan_s || 0) / 60) });
+  else if (nalog.status === "ok" && d.proba_iskoriscena) sub.textContent = t("home.cta.start.used");
+  else sub.textContent = t("home.cta.start.free");
+  renderPlans($("home-plans"));
+}
+
+function drawHeader() {
+  const box = $("lang-switch");
+  clear(box);
+  for (const l of LANGS) {
+    box.append(h("button", { class: "lang-b", type: "button", lang: l, "data-lang": l, "aria-pressed": String(l === getLang()), "aria-label": { ru: "Русский", es: "Español", en: "English" }[l], onclick: () => setLang(l) }, l.toUpperCase()));
+  }
+}
+
+function wireDialogs() {
+  $("footer-data").addEventListener("click", () => $("dlg-data").showModal());
+  $("dlg-data").querySelector("[data-act=no]").addEventListener("click", () => $("dlg-data").close());
+  $("dlg-data").querySelector("[data-act=yes]").addEventListener("click", () => {
+    store.clearAll();
+    $("dlg-data").close();
+    say(t("data.done"));
+    if (current === "razbor") location.hash = "#/";
+  });
+}
+
+function boot() {
+  setLang(detectLang(), { persist: false });
+  drawHeader();
+  wireDialogs();
+  $("btn-start").addEventListener("click", () => app.startPractice());
+  $("server-retry").addEventListener("click", () => loadNalog());
+  onLang(() => {
+    drawHeader();
+    document.title = t(TITLES[current]);
+    if (current !== "razgovor") route();
+  });
+  onNalog(() => {
+    if (current === "home") drawHome();
+  });
+  window.addEventListener("hashchange", route);
+  route();
+  loadNalog();
+}
+
+boot();
