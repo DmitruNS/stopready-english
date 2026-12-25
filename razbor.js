@@ -165,7 +165,8 @@ function summary(itog) {
         h(
           "li",
           {},
-          h("p", { class: "me-t" }, g.opis),
+          // opis пустой: шлюз взял исправление карточки (razbor.obradi_itog), вид ошибки называет словарь
+          h("p", { class: "me-t" }, g.opis || (g.vrsta ? t(`review.kind.${g.vrsta}`) : "")),
           h("p", { class: "pair" }, h("span", { class: "was" }, h("small", {}, t("review.was")), h("span", { lang: "en" }, g.bilo)), h("span", { class: "fix" }, h("small", {}, t("review.better")), h("span", { lang: "en" }, g.treba))),
         ),
       ),

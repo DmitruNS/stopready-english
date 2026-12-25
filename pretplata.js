@@ -18,12 +18,13 @@ export function mount(root, app, { after = false } = {}) {
   let attempts = 0;
   let timer = null;
   let alive = true;
+  const title = h("h1", { id: "screen-h1", tabindex: "-1" }, t(after ? "sub.after.title" : "sub.title"));
   root.append(
     h(
       "div",
       { class: "screen-head" },
       h("a", { class: "back", href: "#/" }, icon("back"), h("span", {}, t("common.home"))),
-      h("h1", { id: "screen-h1", tabindex: "-1" }, t(after ? "sub.after.title" : "sub.title")),
+      title,
     ),
     box,
   );
@@ -63,7 +64,7 @@ export function mount(root, app, { after = false } = {}) {
     const min = Math.floor((d.ostatak_dan_s || 0) / 60);
     const rows = [
       [t("sub.status"), h("span", { class: `st st-${p.dostup ? "on" : "off"}`, "data-status": p.status }, t(STATUS_KEY[p.status] || "sub.status.other"))],
-      p.plan ? [t("sub.plan"), PLAN_KEY[p.plan] ? t(PLAN_KEY[p.plan]) : p.plan] : null,
+      PLAN_KEY[p.plan] ? [t("sub.plan"), t(PLAN_KEY[p.plan])] : null, // шлюз отдаёт ключ плана или null, id провайдера не показывается
       p.kraj_perioda ? [t("sub.until"), dateText(p.kraj_perioda)] : null,
       p.dostup ? [t("sub.today"), h("span", { class: "tabular" }, t("sub.min", { n: min }))] : null,
     ].filter(Boolean);
@@ -86,6 +87,7 @@ export function mount(root, app, { after = false } = {}) {
 
   function afterView() {
     if (hasAccess()) {
+      title.textContent = t("sub.title"); // оплата подтверждена: «Проверяем оплату» больше не правда
       show();
       box.prepend(h("p", { class: "banner ok", role: "status" }, icon("check"), h("span", {}, t("sub.after.ok"))));
       say(t("sub.after.ok"));
