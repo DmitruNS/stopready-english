@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stop.crewzo.dev/sitemap.xml
