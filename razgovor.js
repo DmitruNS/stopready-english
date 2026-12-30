@@ -1,9 +1,10 @@
 // Ядро разговора без DOM: микрофон -> шлюз -> воспроизведение (design AD-2). Экран подписывается на on(событие).
 // События: status(имя), stanje({korak,tema,znak,ostatak_s}), inspektor(текст), vozac(текст), level(0..1), speaking(bool),
-// refused(razlog), lost(), done(izvestaj).
-import { gate } from "./api.js";
-import { apiBase, wsBase } from "./config.js";
-import { Capture, MicError, openMic, Player } from "./zvuk.js";
+// refused(razlog), lost(), done(izvestaj), mic({stanje: tiho|nastavak, razlog, ostatak_s}), podskazka(vrsta).
+// Микрофон молчит (design AD-13): решает шлюз по кадрам, страница сообщает ему конец и заглушение трека.
+import { gate } from "./api.js?v=ba7b08f";
+import { apiBase, wsBase } from "./config.js?v=ba7b08f";
+import { Capture, MicError, openMic, Player } from "./zvuk.js?v=ba7b08f";
 
 const IZVESTAJ_WAIT_MS = 15000;
 
@@ -21,6 +22,7 @@ export class Razgovor {
     this.finished = false;
     this.gotKraj = false;
     this.waitTimer = null;
+    this.paused = false; // пауза «не слышу микрофон»: кадры не шлются
   }
 
   on(ev, fn) {
@@ -40,6 +42,7 @@ export class Razgovor {
   async run() {
     try {
       this.stream = await openMic();
+      this.watchTrack();
     } catch (e) {
       this.release();
       this.setStatus(e instanceof MicError ? e.kind : "other");
@@ -61,15 +64,7 @@ export class Razgovor {
     this.proba = !!karta.proba;
     try {
       await this.ctx.resume();
-      this.capture = new Capture(
-        this.ctx,
-        this.stream,
-        (pcm) => {
-          if (this.ws?.readyState === WebSocket.OPEN && !this.endedByUs) this.ws.send(pcm);
-        },
-        (lvl) => this.emit("level", lvl),
-      );
-      await this.capture.start();
+      await this.startCapture();
     } catch {
       this.release();
       this.setStatus("other");
@@ -78,8 +73,53 @@ export class Razgovor {
     this.openSocket(karta.karta);
   }
 
+  async startCapture() {
+    this.capture = new Capture(
+      this.ctx,
+      this.stream,
+      (pcm) => {
+        if (this.ws?.readyState === WebSocket.OPEN && !this.endedByUs && !this.paused) this.ws.send(pcm);
+      },
+      (lvl) => this.emit("level", lvl),
+    );
+    await this.capture.start();
+  }
+
+  /** Трек кончился или заглушён (где браузер это сообщает): шлюз поставит паузу на ходе водителя. */
+  watchTrack() {
+    const track = this.stream?.getAudioTracks()[0];
+    if (!track) return;
+    const tell = (stanje) => {
+      if (this.ws?.readyState === WebSocket.OPEN && !this.finished) this.ws.send(JSON.stringify({ tip: "mikrofon", stanje }));
+    };
+    track.addEventListener("ended", () => tell("ended"));
+    track.addEventListener("mute", () => tell("mute"));
+  }
+
+  /** «Продолжить» после паузы: трек кончился, выключен или заглушён - микрофон открывается заново. */
+  async resume() {
+    if (!this.paused || this.finished) return;
+    const track = this.stream?.getAudioTracks()[0];
+    if (!track || track.readyState !== "live" || !track.enabled || track.muted) {
+      this.capture?.stop();
+      this.capture = null;
+      try {
+        this.stream = await openMic();
+        this.watchTrack();
+        await this.startCapture();
+      } catch (e) {
+        this.release();
+        this.finished = true;
+        this.setStatus(e instanceof MicError ? e.kind : "other");
+        return;
+      }
+    }
+    this.paused = false;
+    if (this.ws?.readyState === WebSocket.OPEN) this.ws.send(JSON.stringify({ tip: "nastavi" }));
+  }
+
   openSocket(karta) {
-    const ws = new WebSocket(`${wsBase(apiBase())}/v1/razgovor?karta=${encodeURIComponent(karta)}`);
+    const ws = new WebSocket(`${wsBase(apiBase())}/v1/razgovor?karta=${encodeURIComponent(karta)}&mik=1`); // mik=1: страница показывает паузу «не слышу микрофон» (AD-13)
     ws.binaryType = "arraybuffer";
     this.ws = ws;
     ws.onopen = () => this.setStatus("live");
@@ -115,6 +155,13 @@ export class Razgovor {
         break;
       case "prekid":
         this.player.clear();
+        break;
+      case "mikrofon":
+        this.paused = m.stanje === "tiho";
+        this.emit("mic", { stanje: m.stanje, razlog: m.razlog, ostatak_s: m.ostatak_s });
+        break;
+      case "podskazka":
+        this.emit("podskazka", m.vrsta);
         break;
       case "kraj":
         this.gotKraj = true;

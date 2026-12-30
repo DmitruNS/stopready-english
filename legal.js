@@ -1,6 +1,6 @@
 // Правовые страницы: переключатель языка и блок «Простыми словами». Юридический текст всегда на английском (он главный).
-import { DICT, detectLang, LANGS } from "./i18n.js";
-import { store } from "./storage.js";
+import { DICT, detectLang, LANGS } from "./i18n.js?v=ba7b08f";
+import { store } from "./storage.js?v=ba7b08f";
 
 const doc = document.querySelector("main").dataset.doc;
 const box = document.getElementById("plain");

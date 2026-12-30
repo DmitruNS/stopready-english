@@ -1,8 +1,8 @@
 // Экран разговора: крупная фраза инспектора, распознанная реплика водителя, знак, остаток времени, «Закончить».
-import { clear, fmtTime, h, icon, say } from "./dom.js";
-import { getLang, onLang, t } from "./i18n.js";
-import { renderRefusal } from "./odbijanje.js";
-import { loadSigns } from "./znaki.js";
+import { clear, fmtTime, h, icon, say } from "./dom.js?v=ba7b08f";
+import { getLang, onLang, t } from "./i18n.js?v=ba7b08f";
+import { renderRefusal } from "./odbijanje.js?v=ba7b08f";
+import { loadSigns } from "./znaki.js?v=ba7b08f";
 
 export function mount(root, app) {
   const pending = app.takePending();
@@ -38,6 +38,10 @@ export function mount(root, app) {
   let level = 0;
   let tick = null;
   let alive = true;
+  let micOff = false; // пауза «не слышу микрофон» (design AD-13): часы стоят, экран с «Продолжить»
+  let frozenS = null; // остаток секунд на момент паузы
+  let micKey = "talk.micoff"; // ступень паузы (AD-13): micoff - звука нет вовсе, noanswer - звучал, весь ход тишина
+  let hint = false; // мягкая подсказка: звук идёт, речи нет два хода подряд
 
   const els = {};
   const live = buildLive();
@@ -57,6 +61,7 @@ export function mount(root, app) {
     els.sign = h("div", { class: "card sign-card", hidden: true }, els.signImg, h("div", {}, els.signT, els.signH));
     els.youL = h("p", { class: "eyebrow" });
     els.youT = h("p", { class: "you-text", lang: "en", "data-testid": "you" });
+    els.hint = h("p", { class: "hint", role: "status", "data-testid": "mic-hint", hidden: true });
     els.meter = h("span", { class: "meter-i" });
     els.meterWrap = h("div", { class: "meter", role: "img" }, els.meter);
     els.tipText = h("span");
@@ -68,7 +73,7 @@ export function mount(root, app) {
       h("p", { class: "tip" }, icon("headset"), els.tipText),
       h("div", { class: "card officer" }, els.officerL, els.officerT),
       els.sign,
-      h("div", { class: "card you" }, els.youL, els.youT, els.meterWrap),
+      h("div", { class: "card you" }, els.youL, els.youT, els.meterWrap, els.hint),
       h("div", { class: "talk-bar" }, els.end),
     );
   }
@@ -87,6 +92,8 @@ export function mount(root, app) {
     els.signH.textContent = t("talk.sign.hint");
     els.tipText.textContent = t("talk.headphones");
     els.end.textContent = t("talk.end");
+    els.hint.textContent = t("talk.hint.quiet");
+    els.hint.hidden = !hint;
     els.end.disabled = status !== "live";
     const live = status === "live";
     els.pill.classList.toggle("speaking", live && speaking);
@@ -128,11 +135,33 @@ export function mount(root, app) {
     );
   }
 
+  function micOffCard() {
+    const go = h("button", { class: "btn btn-primary btn-wide", type: "button", "data-act": "mic-continue", onclick: () => {
+      go.disabled = true;
+      razgovor.resume();
+    } }, t("talk.micoff.continue"));
+    const end = h("button", { class: "btn btn-secondary btn-wide", type: "button", "data-act": "end", onclick: () => razgovor.end() }, t("talk.end"));
+    return h(
+      "div",
+      { class: "state-card", role: "alert", "data-state": "micoff" },
+      icon("mic"),
+      h("h1", { id: "screen-h1", tabindex: "-1" }, t(`${micKey}.title`)),
+      h("p", {}, t(`${micKey}.text`)),
+      frozenS !== null ? h("p", { class: "fine" }, t("talk.micoff.left", { time: fmtTime(frozenS) })) : null,
+      h("div", { class: "actions" }, go, end),
+    );
+  }
+
   const retryBtn = () => h("button", { class: "btn btn-primary btn-wide", type: "button", onclick: () => app.startPractice() }, t("common.retry"));
   const homeBtn = () => h("a", { class: "btn btn-secondary btn-wide", href: "#/" }, t("common.home"));
 
   function render() {
     if (!alive) return;
+    if (status === "live" && micOff) {
+      setView(micOffCard());
+      document.getElementById("screen-h1")?.focus({ preventScroll: true });
+      return;
+    }
     if (status === "live") {
       if (!els.time.isConnected) {
         setView(live);
@@ -188,6 +217,25 @@ export function mount(root, app) {
     })
     .on("vozac", (tx) => {
       you = tx;
+      hint = false;
+      draw();
+    })
+    .on("mic", (m) => {
+      if (m.stanje === "tiho") {
+        micOff = true;
+        frozenS = deadline !== null ? Math.max(0, (deadline - Date.now()) / 1000) : null;
+        deadline = null;
+        micKey = m.razlog === "tisina" ? "talk.noanswer" : "talk.micoff";
+        say(t(`${micKey}.title`));
+      } else {
+        micOff = false;
+        hint = false;
+        if (typeof m.ostatak_s === "number") deadline = Date.now() + m.ostatak_s * 1000;
+      }
+      render();
+    })
+    .on("podskazka", () => {
+      hint = true;
       draw();
     })
     .on("level", (v) => {

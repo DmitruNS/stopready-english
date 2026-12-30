@@ -277,6 +277,8 @@ small { font-size: var(--fs-label); }
 .you { background: transparent; }
 .meter { height: 4px; background: var(--line); overflow: hidden; }
 .meter-i { display: block; height: 100%; width: 100%; background: var(--ink); transform-origin: left; transform: scaleX(0); transition: transform 0.08s linear; }
+.you .hint { margin: 12px 0 0; color: var(--muted); font-size: var(--fs-s); }
+.you .hint[hidden] { display: none; }
 .sign-card { display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: center; }
 .sign-card .sign-img { width: 112px; }
 .sign-card h2 { font-size: var(--fs-l); margin-bottom: 4px; }

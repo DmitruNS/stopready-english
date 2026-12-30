@@ -1,5 +1,5 @@
 // Звук страницы: контекст по жесту (iOS Safari), микрофон через AudioWorklet, воспроизведение очередью (design AD-2).
-import { SR } from "./config.js";
+import { SR } from "./config.js?v=ba7b08f";
 
 export function voiceSupported() {
   const w = globalThis;
@@ -52,7 +52,7 @@ export class Capture {
   }
 
   async start() {
-    await this.ctx.audioWorklet.addModule(new URL("./mic-worklet.js", import.meta.url));
+    await this.ctx.audioWorklet.addModule(new URL("./mic-worklet.js?v=ba7b08f", import.meta.url));
     this.src = this.ctx.createMediaStreamSource(this.stream);
     this.node = new AudioWorkletNode(this.ctx, "mic-pcm24", { numberOfInputs: 1, numberOfOutputs: 0, channelCount: 1 });
     this.node.port.onmessage = (e) => {

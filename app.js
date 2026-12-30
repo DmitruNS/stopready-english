@@ -1,12 +1,12 @@
 // Точка входа: маршруты (hash), главная, язык, диалоги, запуск тренировки. Данные только через api.js (шлюз).
-import { clear, h, say } from "./dom.js";
-import { detectLang, getLang, LANGS, onLang, setLang, t } from "./i18n.js";
-import { renderPlans } from "./planovi.js";
-import { Razgovor } from "./razgovor.js";
-import { askConsent } from "./saglasnost.js";
-import { hasAccess, knownRefusal, loadNalog, nalog, onNalog } from "./stanje.js";
-import { store } from "./storage.js";
-import { createContext, voiceSupported } from "./zvuk.js";
+import { clear, h, say } from "./dom.js?v=ba7b08f";
+import { detectLang, getLang, LANGS, onLang, setLang, t } from "./i18n.js?v=ba7b08f";
+import { renderPlans } from "./planovi.js?v=ba7b08f";
+import { Razgovor } from "./razgovor.js?v=ba7b08f";
+import { askConsent } from "./saglasnost.js?v=ba7b08f";
+import { hasAccess, knownRefusal, loadNalog, nalog, onNalog } from "./stanje.js?v=ba7b08f";
+import { store } from "./storage.js?v=ba7b08f";
+import { createContext, voiceSupported } from "./zvuk.js?v=ba7b08f";
 
 const $ = (id) => document.getElementById(id);
 const home = $("screen-home");
@@ -71,11 +71,11 @@ function goto(p) {
 }
 
 const SCREENS = {
-  znaki: () => import("./znaki.js"),
-  razgovor: () => import("./ekran_razgovor.js"),
-  razbor: () => import("./razbor.js"),
-  podpiska: () => import("./pretplata.js"),
-  "posle-oplate": () => import("./pretplata.js"),
+  znaki: () => import("./znaki.js?v=ba7b08f"),
+  razgovor: () => import("./ekran_razgovor.js?v=ba7b08f"),
+  razbor: () => import("./razbor.js?v=ba7b08f"),
+  podpiska: () => import("./pretplata.js?v=ba7b08f"),
+  "posle-oplate": () => import("./pretplata.js?v=ba7b08f"),
 };
 const TITLES = { home: "title.home", znaki: "title.signs", razgovor: "title.talk", razbor: "title.review", podpiska: "title.plan", "posle-oplate": "title.plan" };
 

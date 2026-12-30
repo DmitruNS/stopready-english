@@ -1,12 +1,12 @@
 // Викторина по знакам: бесплатно, без учётки и без шлюза (spec «Знаки бесплатно и без сервера»).
-import { clear, h, icon, say } from "./dom.js";
-import { getLang, t } from "./i18n.js";
+import { clear, h, icon, say } from "./dom.js?v=ba7b08f";
+import { getLang, t } from "./i18n.js?v=ba7b08f";
 
 let cache = null;
 
 export function loadSigns() {
   if (!cache) {
-    cache = fetch(new URL("./znaki.json", import.meta.url))
+    cache = fetch(new URL("./znaki.json?v=ba7b08f", import.meta.url))
       .then((r) => {
         if (!r.ok) throw new Error(String(r.status));
         return r.json();
