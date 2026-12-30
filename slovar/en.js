@@ -228,6 +228,7 @@ export default {
   "footer.refunds": "Refunds",
   "footer.data": "Delete my saved data",
   "footer.contact": "Contact",
+  "footer.stats": "Inspection data",
   "data.title": "Delete saved data?",
   "data.text": "This removes your transcript, review, language choice and microphone agreement from this browser.",
   "data.yes": "Delete",

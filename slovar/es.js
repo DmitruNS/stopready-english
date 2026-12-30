@@ -228,6 +228,7 @@ export default {
   "footer.refunds": "Reembolsos",
   "footer.data": "Borrar mis datos",
   "footer.contact": "Contacto",
+  "footer.stats": "Datos de inspecciones",
   "data.title": "¿Borrar los datos guardados?",
   "data.text": "Esto quita de este navegador su transcripción, su revisión, el idioma elegido y su acuerdo sobre el micrófono.",
   "data.yes": "Borrar",

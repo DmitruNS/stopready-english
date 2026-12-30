@@ -1,0 +1,50 @@
+/* Data page: English proficiency violations by state and month. Uses the tokens of ../styles.css. */
+.data { max-width: 880px; padding-top: 24px; padding-bottom: 24px; }
+.data h1 { margin: 8px 0 12px; max-width: 22ch; }
+.data h2 { margin: 40px 0 8px; }
+.data .lede { font-size: 1.05rem; color: var(--muted); max-width: 60ch; margin-bottom: 24px; }
+.data p { max-width: 65ch; }
+
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.stat { background: var(--soft); border: 1px solid var(--line); border-radius: var(--r); padding: 16px 18px; }
+.stat b { display: block; font-size: 1.9rem; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.stat span { display: block; margin-top: 6px; color: var(--muted); font-size: 0.9rem; }
+
+.months { list-style: none; margin: 12px 0 0; padding: 0; }
+.months li { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) 8.5rem; gap: 12px; align-items: center; padding: 6px 0; border-top: 1px solid var(--line); }
+.months .m { font-size: 0.9rem; color: var(--muted); }
+.months .track { position: relative; height: 14px; border-radius: 7px; background: var(--soft); overflow: hidden; }
+.months .track i, .months .track b { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 7px; }
+.months .track i { background: #bfd0f7; }
+.months .track b { background: var(--accent); }
+.months .v { text-align: right; font-variant-numeric: tabular-nums; font-weight: 700; font-size: 0.95rem; white-space: nowrap; }
+.months .v small { display: block; font-weight: 400; color: var(--muted); font-size: 0.8rem; }
+
+.table-scroll { overflow-x: auto; margin-top: 12px; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+.table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.table th { text-align: left; font-weight: 600; color: var(--muted); padding: 0 12px 10px 0; border-bottom: 2px solid var(--line); }
+.table td { padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); }
+.table .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.codes { margin: 8px 0 16px; padding-left: 1.2rem; max-width: 65ch; }
+.codes li { margin: 6px 0; }
+.codes li code { margin-right: 0.35em; }
+.codes code, .data p code { font-size: 0.85em; background: var(--soft); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; white-space: nowrap; }
+
+.cta { margin-top: 48px; background: var(--accent-soft); border-radius: var(--r); padding: 24px; }
+.cta h2 { margin-top: 0; }
+
+@media (max-width: 640px) {
+  .stats { grid-template-columns: minmax(0, 1fr); }
+  .stat { display: flex; align-items: baseline; gap: 12px; padding: 12px 16px; }
+  .stat b { font-size: 1.5rem; flex: none; }
+  .stat span { margin-top: 0; }
+  .months li { grid-template-columns: 4.6rem minmax(0, 1fr) 7.4rem; gap: 10px; }
+  .months .m { font-size: 0.8rem; }
+  .months .v { font-size: 0.85rem; }
+  .months .v small { font-size: 0.8rem; }
+  .table { font-size: 0.8rem; }
+  .table th, .table th.num { white-space: normal; vertical-align: bottom; }
+  .table th, .table td { padding-right: 6px; }
+  .table th:last-child, .table td:last-child { padding-right: 0; }
+}

@@ -1,0 +1,6779 @@
+{
+ "source": "FMCSA, SMS Input - Violation (8mt8-2mdr) and SMS Input - Inspection (rbkj-cgst), data.transportation.gov",
+ "codes_elp": [
+  "39111B2Q",
+  "39111B2S",
+  "39111B2"
+ ],
+ "code_border_zone": "39111B2Z",
+ "accessed": "2026-12-30",
+ "generated": "2026-12-30T10:41:15+00:00",
+ "months": [
+  "2024-11",
+  "2024-12",
+  "2025-01",
+  "2025-02",
+  "2025-03",
+  "2025-04",
+  "2025-05",
+  "2025-06",
+  "2025-07",
+  "2025-08",
+  "2025-09",
+  "2025-10",
+  "2025-11",
+  "2025-12",
+  "2026-01",
+  "2026-02",
+  "2026-03",
+  "2026-04",
+  "2026-05",
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10",
+  "2026-11"
+ ],
+ "violations_total": 109704,
+ "inspections_without_state": 0,
+ "state_field": "county_code_state (where the inspection took place)",
+ "totals": {
+  "elp": 37656,
+  "elp_oos": 30325,
+  "border": 72048,
+  "border_oos": 144
+ },
+ "federal": {
+  "elp": 2688,
+  "border": 44665,
+  "elp_oos": 590
+ },
+ "rows": [
+  {
+   "state": "AK",
+   "month": "2025-05",
+   "elp": 1
+  },
+  {
+   "state": "AK",
+   "month": "2025-07",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "AK",
+   "month": "2025-11",
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "AK",
+   "month": "2026-02",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "AK",
+   "month": "2026-06",
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "AK",
+   "month": "2026-10",
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "AL",
+   "month": "2025-01",
+   "elp": 1
+  },
+  {
+   "state": "AL",
+   "month": "2025-02",
+   "elp": 3
+  },
+  {
+   "state": "AL",
+   "month": "2025-03",
+   "elp": 1
+  },
+  {
+   "state": "AL",
+   "month": "2025-04",
+   "elp": 2
+  },
+  {
+   "state": "AL",
+   "month": "2025-05",
+   "elp": 5
+  },
+  {
+   "state": "AL",
+   "month": "2025-06",
+   "elp": 23,
+   "elp_oos": 3
+  },
+  {
+   "state": "AL",
+   "month": "2025-07",
+   "elp": 27,
+   "elp_oos": 27
+  },
+  {
+   "state": "AL",
+   "month": "2025-08",
+   "elp": 34,
+   "elp_oos": 34
+  },
+  {
+   "state": "AL",
+   "month": "2025-09",
+   "elp": 47,
+   "elp_oos": 47
+  },
+  {
+   "state": "AL",
+   "month": "2025-10",
+   "elp": 61,
+   "elp_oos": 61
+  },
+  {
+   "state": "AL",
+   "month": "2025-11",
+   "elp": 41,
+   "elp_oos": 41
+  },
+  {
+   "state": "AL",
+   "month": "2025-12",
+   "elp": 38,
+   "elp_oos": 38
+  },
+  {
+   "state": "AL",
+   "month": "2026-01",
+   "elp": 51,
+   "elp_oos": 51
+  },
+  {
+   "state": "AL",
+   "month": "2026-02",
+   "elp": 59,
+   "elp_oos": 59
+  },
+  {
+   "state": "AL",
+   "month": "2026-03",
+   "elp": 77,
+   "elp_oos": 77
+  },
+  {
+   "state": "AL",
+   "month": "2026-04",
+   "elp": 75,
+   "elp_oos": 75
+  },
+  {
+   "state": "AL",
+   "month": "2026-05",
+   "elp": 69,
+   "elp_oos": 69
+  },
+  {
+   "state": "AL",
+   "month": "2026-06",
+   "elp": 59,
+   "elp_oos": 59
+  },
+  {
+   "state": "AL",
+   "month": "2026-07",
+   "elp": 64,
+   "elp_oos": 64
+  },
+  {
+   "state": "AL",
+   "month": "2026-08",
+   "elp": 53,
+   "elp_oos": 53
+  },
+  {
+   "state": "AL",
+   "month": "2026-09",
+   "elp": 45,
+   "elp_oos": 45
+  },
+  {
+   "state": "AL",
+   "month": "2026-10",
+   "elp": 37,
+   "elp_oos": 37
+  },
+  {
+   "state": "AL",
+   "month": "2026-11",
+   "elp": 26,
+   "elp_oos": 26
+  },
+  {
+   "state": "AR",
+   "month": "2024-11",
+   "elp": 4
+  },
+  {
+   "state": "AR",
+   "month": "2024-12",
+   "elp": 21
+  },
+  {
+   "state": "AR",
+   "month": "2025-01",
+   "elp": 9
+  },
+  {
+   "state": "AR",
+   "month": "2025-02",
+   "elp": 19
+  },
+  {
+   "state": "AR",
+   "month": "2025-03",
+   "elp": 23
+  },
+  {
+   "state": "AR",
+   "month": "2025-04",
+   "elp": 15
+  },
+  {
+   "state": "AR",
+   "month": "2025-05",
+   "elp": 29
+  },
+  {
+   "state": "AR",
+   "month": "2025-06",
+   "elp": 66,
+   "elp_oos": 15
+  },
+  {
+   "state": "AR",
+   "month": "2025-07",
+   "elp": 73,
+   "elp_oos": 73
+  },
+  {
+   "state": "AR",
+   "month": "2025-08",
+   "elp": 64,
+   "elp_oos": 64,
+   "border": 1
+  },
+  {
+   "state": "AR",
+   "month": "2025-09",
+   "elp": 92,
+   "elp_oos": 91
+  },
+  {
+   "state": "AR",
+   "month": "2025-10",
+   "elp": 98,
+   "elp_oos": 98
+  },
+  {
+   "state": "AR",
+   "month": "2025-11",
+   "elp": 139,
+   "elp_oos": 139
+  },
+  {
+   "state": "AR",
+   "month": "2025-12",
+   "elp": 165,
+   "elp_oos": 164
+  },
+  {
+   "state": "AR",
+   "month": "2026-01",
+   "elp": 95,
+   "elp_oos": 95
+  },
+  {
+   "state": "AR",
+   "month": "2026-02",
+   "elp": 126,
+   "elp_oos": 124
+  },
+  {
+   "state": "AR",
+   "month": "2026-03",
+   "elp": 89,
+   "elp_oos": 89
+  },
+  {
+   "state": "AR",
+   "month": "2026-04",
+   "elp": 112,
+   "elp_oos": 110
+  },
+  {
+   "state": "AR",
+   "month": "2026-05",
+   "elp": 71,
+   "elp_oos": 71
+  },
+  {
+   "state": "AR",
+   "month": "2026-06",
+   "elp": 75,
+   "elp_oos": 75
+  },
+  {
+   "state": "AR",
+   "month": "2026-07",
+   "elp": 97,
+   "elp_oos": 97
+  },
+  {
+   "state": "AR",
+   "month": "2026-08",
+   "elp": 110,
+   "elp_oos": 110
+  },
+  {
+   "state": "AR",
+   "month": "2026-09",
+   "elp": 101,
+   "elp_oos": 101
+  },
+  {
+   "state": "AR",
+   "month": "2026-10",
+   "elp": 244,
+   "elp_oos": 242
+  },
+  {
+   "state": "AR",
+   "month": "2026-11",
+   "elp": 86,
+   "elp_oos": 86
+  },
+  {
+   "state": "AZ",
+   "month": "2024-12",
+   "elp": 6
+  },
+  {
+   "state": "AZ",
+   "month": "2025-02",
+   "elp": 3
+  },
+  {
+   "state": "AZ",
+   "month": "2025-03",
+   "elp": 2
+  },
+  {
+   "state": "AZ",
+   "month": "2025-05",
+   "elp": 106
+  },
+  {
+   "state": "AZ",
+   "month": "2025-06",
+   "elp": 284,
+   "border": 80,
+   "elp_oos": 5
+  },
+  {
+   "state": "AZ",
+   "month": "2025-07",
+   "border": 486,
+   "elp": 66,
+   "elp_oos": 66
+  },
+  {
+   "state": "AZ",
+   "month": "2025-08",
+   "border": 487,
+   "elp": 82,
+   "elp_oos": 82
+  },
+  {
+   "state": "AZ",
+   "month": "2025-09",
+   "border": 444,
+   "elp": 94,
+   "elp_oos": 94
+  },
+  {
+   "state": "AZ",
+   "month": "2025-10",
+   "border": 540,
+   "elp": 69,
+   "elp_oos": 69
+  },
+  {
+   "state": "AZ",
+   "month": "2025-11",
+   "border": 565,
+   "elp": 54,
+   "elp_oos": 54
+  },
+  {
+   "state": "AZ",
+   "month": "2025-12",
+   "border": 667,
+   "elp": 56,
+   "elp_oos": 56
+  },
+  {
+   "state": "AZ",
+   "month": "2026-01",
+   "elp": 51,
+   "elp_oos": 51,
+   "border": 600
+  },
+  {
+   "state": "AZ",
+   "month": "2026-02",
+   "border": 567,
+   "elp": 53,
+   "elp_oos": 53
+  },
+  {
+   "state": "AZ",
+   "month": "2026-03",
+   "elp": 50,
+   "elp_oos": 50,
+   "border": 518
+  },
+  {
+   "state": "AZ",
+   "month": "2026-04",
+   "border": 493,
+   "elp": 81,
+   "elp_oos": 80
+  },
+  {
+   "state": "AZ",
+   "month": "2026-05",
+   "border": 369,
+   "elp": 84,
+   "elp_oos": 83
+  },
+  {
+   "state": "AZ",
+   "month": "2026-06",
+   "elp": 98,
+   "elp_oos": 98,
+   "border": 405
+  },
+  {
+   "state": "AZ",
+   "month": "2026-07",
+   "elp": 69,
+   "elp_oos": 68,
+   "border": 486
+  },
+  {
+   "state": "AZ",
+   "month": "2026-08",
+   "elp": 86,
+   "elp_oos": 86,
+   "border": 462
+  },
+  {
+   "state": "AZ",
+   "month": "2026-09",
+   "elp": 53,
+   "elp_oos": 53,
+   "border": 382
+  },
+  {
+   "state": "AZ",
+   "month": "2026-10",
+   "elp": 59,
+   "elp_oos": 59,
+   "border": 98
+  },
+  {
+   "state": "AZ",
+   "month": "2026-11",
+   "elp": 37,
+   "elp_oos": 37,
+   "border": 68
+  },
+  {
+   "state": "CA",
+   "month": "2024-12",
+   "elp": 1
+  },
+  {
+   "state": "CA",
+   "month": "2025-01",
+   "elp": 3
+  },
+  {
+   "state": "CA",
+   "month": "2025-02",
+   "elp": 2
+  },
+  {
+   "state": "CA",
+   "month": "2025-03",
+   "elp": 1
+  },
+  {
+   "state": "CA",
+   "month": "2025-04",
+   "elp": 7
+  },
+  {
+   "state": "CA",
+   "month": "2025-05",
+   "elp": 44
+  },
+  {
+   "state": "CA",
+   "month": "2025-06",
+   "elp": 144,
+   "border": 49
+  },
+  {
+   "state": "CA",
+   "month": "2025-07",
+   "border": 81,
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "CA",
+   "month": "2025-08",
+   "border": 67,
+   "elp": 3,
+   "elp_oos": 2
+  },
+  {
+   "state": "CA",
+   "month": "2025-09",
+   "border": 105,
+   "elp": 4,
+   "elp_oos": 4
+  },
+  {
+   "state": "CA",
+   "month": "2025-10",
+   "border": 106,
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "CA",
+   "month": "2025-11",
+   "border": 96
+  },
+  {
+   "state": "CA",
+   "month": "2025-12",
+   "border": 103,
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "CA",
+   "month": "2026-01",
+   "elp": 353,
+   "elp_oos": 305,
+   "border": 179
+  },
+  {
+   "state": "CA",
+   "month": "2026-02",
+   "border": 193,
+   "elp": 381,
+   "elp_oos": 331
+  },
+  {
+   "state": "CA",
+   "month": "2026-03",
+   "elp": 339,
+   "elp_oos": 331,
+   "border": 254,
+   "border_oos": 1
+  },
+  {
+   "state": "CA",
+   "month": "2026-04",
+   "elp": 298,
+   "elp_oos": 292,
+   "border": 194
+  },
+  {
+   "state": "CA",
+   "month": "2026-05",
+   "border": 110,
+   "elp": 281,
+   "elp_oos": 272,
+   "border_oos": 5
+  },
+  {
+   "state": "CA",
+   "month": "2026-06",
+   "elp": 309,
+   "elp_oos": 309,
+   "border": 167
+  },
+  {
+   "state": "CA",
+   "month": "2026-07",
+   "elp": 315,
+   "elp_oos": 314,
+   "border": 104,
+   "border_oos": 3
+  },
+  {
+   "state": "CA",
+   "month": "2026-08",
+   "elp": 313,
+   "elp_oos": 311,
+   "border": 105
+  },
+  {
+   "state": "CA",
+   "month": "2026-09",
+   "elp": 318,
+   "elp_oos": 316,
+   "border": 107
+  },
+  {
+   "state": "CA",
+   "month": "2026-10",
+   "elp": 260,
+   "elp_oos": 259,
+   "border": 103
+  },
+  {
+   "state": "CA",
+   "month": "2026-11",
+   "elp": 202,
+   "elp_oos": 201,
+   "border": 57
+  },
+  {
+   "state": "CO",
+   "month": "2024-11",
+   "elp": 1
+  },
+  {
+   "state": "CO",
+   "month": "2024-12",
+   "elp": 17
+  },
+  {
+   "state": "CO",
+   "month": "2025-01",
+   "elp": 17
+  },
+  {
+   "state": "CO",
+   "month": "2025-02",
+   "elp": 14
+  },
+  {
+   "state": "CO",
+   "month": "2025-03",
+   "elp": 16
+  },
+  {
+   "state": "CO",
+   "month": "2025-04",
+   "elp": 23
+  },
+  {
+   "state": "CO",
+   "month": "2025-05",
+   "elp": 37
+  },
+  {
+   "state": "CO",
+   "month": "2025-06",
+   "elp": 38,
+   "elp_oos": 16
+  },
+  {
+   "state": "CO",
+   "month": "2025-07",
+   "elp": 83,
+   "elp_oos": 83
+  },
+  {
+   "state": "CO",
+   "month": "2025-08",
+   "elp": 53,
+   "elp_oos": 53,
+   "border": 1
+  },
+  {
+   "state": "CO",
+   "month": "2025-09",
+   "elp": 61,
+   "elp_oos": 61,
+   "border": 2
+  },
+  {
+   "state": "CO",
+   "month": "2025-10",
+   "elp": 64,
+   "elp_oos": 64,
+   "border": 1
+  },
+  {
+   "state": "CO",
+   "month": "2025-11",
+   "elp": 39,
+   "elp_oos": 39
+  },
+  {
+   "state": "CO",
+   "month": "2025-12",
+   "elp": 38,
+   "elp_oos": 38
+  },
+  {
+   "state": "CO",
+   "month": "2026-01",
+   "elp": 42,
+   "elp_oos": 42,
+   "border": 1
+  },
+  {
+   "state": "CO",
+   "month": "2026-02",
+   "elp": 32,
+   "elp_oos": 32
+  },
+  {
+   "state": "CO",
+   "month": "2026-03",
+   "elp": 46,
+   "elp_oos": 46
+  },
+  {
+   "state": "CO",
+   "month": "2026-04",
+   "elp": 43,
+   "elp_oos": 41,
+   "border": 1
+  },
+  {
+   "state": "CO",
+   "month": "2026-05",
+   "elp": 43,
+   "elp_oos": 43
+  },
+  {
+   "state": "CO",
+   "month": "2026-06",
+   "elp": 57,
+   "elp_oos": 56
+  },
+  {
+   "state": "CO",
+   "month": "2026-07",
+   "elp": 56,
+   "elp_oos": 55
+  },
+  {
+   "state": "CO",
+   "month": "2026-08",
+   "elp": 52,
+   "elp_oos": 51
+  },
+  {
+   "state": "CO",
+   "month": "2026-09",
+   "elp": 37,
+   "elp_oos": 37
+  },
+  {
+   "state": "CO",
+   "month": "2026-10",
+   "elp": 51,
+   "elp_oos": 51
+  },
+  {
+   "state": "CO",
+   "month": "2026-11",
+   "elp": 32,
+   "elp_oos": 30
+  },
+  {
+   "state": "CT",
+   "month": "2024-11",
+   "elp": 2
+  },
+  {
+   "state": "CT",
+   "month": "2024-12",
+   "elp": 18
+  },
+  {
+   "state": "CT",
+   "month": "2025-01",
+   "elp": 15
+  },
+  {
+   "state": "CT",
+   "month": "2025-02",
+   "elp": 7
+  },
+  {
+   "state": "CT",
+   "month": "2025-03",
+   "elp": 14
+  },
+  {
+   "state": "CT",
+   "month": "2025-04",
+   "elp": 17
+  },
+  {
+   "state": "CT",
+   "month": "2025-05",
+   "elp": 21
+  },
+  {
+   "state": "CT",
+   "month": "2025-06",
+   "elp": 15,
+   "elp_oos": 2
+  },
+  {
+   "state": "CT",
+   "month": "2025-07",
+   "elp": 17,
+   "elp_oos": 16,
+   "border": 1,
+   "border_oos": 1
+  },
+  {
+   "state": "CT",
+   "month": "2025-08",
+   "elp": 16,
+   "elp_oos": 15
+  },
+  {
+   "state": "CT",
+   "month": "2025-09",
+   "elp": 16,
+   "elp_oos": 16
+  },
+  {
+   "state": "CT",
+   "month": "2025-10",
+   "elp": 20,
+   "elp_oos": 19
+  },
+  {
+   "state": "CT",
+   "month": "2025-11",
+   "elp": 18,
+   "elp_oos": 18
+  },
+  {
+   "state": "CT",
+   "month": "2025-12",
+   "elp": 14,
+   "elp_oos": 14
+  },
+  {
+   "state": "CT",
+   "month": "2026-01",
+   "elp": 16,
+   "elp_oos": 16
+  },
+  {
+   "state": "CT",
+   "month": "2026-02",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "CT",
+   "month": "2026-03",
+   "elp": 12,
+   "elp_oos": 12
+  },
+  {
+   "state": "CT",
+   "month": "2026-04",
+   "elp": 15,
+   "elp_oos": 15
+  },
+  {
+   "state": "CT",
+   "month": "2026-05",
+   "elp": 23,
+   "elp_oos": 23
+  },
+  {
+   "state": "CT",
+   "month": "2026-06",
+   "elp": 8,
+   "elp_oos": 8
+  },
+  {
+   "state": "CT",
+   "month": "2026-07",
+   "elp": 11,
+   "elp_oos": 11
+  },
+  {
+   "state": "CT",
+   "month": "2026-08",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "CT",
+   "month": "2026-09",
+   "elp": 14,
+   "elp_oos": 14
+  },
+  {
+   "state": "CT",
+   "month": "2026-10",
+   "elp": 12,
+   "elp_oos": 12
+  },
+  {
+   "state": "CT",
+   "month": "2026-11",
+   "elp": 8,
+   "elp_oos": 8
+  },
+  {
+   "state": "DC",
+   "month": "2024-11",
+   "elp": 1
+  },
+  {
+   "state": "DC",
+   "month": "2024-12",
+   "elp": 2
+  },
+  {
+   "state": "DC",
+   "month": "2025-03",
+   "elp": 3
+  },
+  {
+   "state": "DC",
+   "month": "2025-04",
+   "elp": 2
+  },
+  {
+   "state": "DC",
+   "month": "2025-05",
+   "elp": 2
+  },
+  {
+   "state": "DC",
+   "month": "2025-06",
+   "elp": 2,
+   "elp_oos": 1
+  },
+  {
+   "state": "DC",
+   "month": "2025-07",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "DC",
+   "month": "2025-08",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "DC",
+   "month": "2025-09",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "DC",
+   "month": "2025-11",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "DC",
+   "month": "2025-12",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "DC",
+   "month": "2026-01",
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "DC",
+   "month": "2026-02",
+   "border": 1,
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "DC",
+   "month": "2026-03",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "DC",
+   "month": "2026-04",
+   "elp": 6,
+   "elp_oos": 6
+  },
+  {
+   "state": "DC",
+   "month": "2026-05",
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "DC",
+   "month": "2026-06",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "DC",
+   "month": "2026-07",
+   "elp": 2,
+   "elp_oos": 2,
+   "border": 3
+  },
+  {
+   "state": "DC",
+   "month": "2026-08",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "DC",
+   "month": "2026-09",
+   "elp": 4,
+   "elp_oos": 4,
+   "border": 2
+  },
+  {
+   "state": "DC",
+   "month": "2026-10",
+   "elp": 4,
+   "elp_oos": 4
+  },
+  {
+   "state": "DC",
+   "month": "2026-11",
+   "elp": 4,
+   "elp_oos": 4
+  },
+  {
+   "state": "DE",
+   "month": "2024-12",
+   "elp": 5
+  },
+  {
+   "state": "DE",
+   "month": "2025-01",
+   "elp": 2
+  },
+  {
+   "state": "DE",
+   "month": "2025-02",
+   "elp": 4
+  },
+  {
+   "state": "DE",
+   "month": "2025-03",
+   "elp": 3
+  },
+  {
+   "state": "DE",
+   "month": "2025-04",
+   "elp": 7
+  },
+  {
+   "state": "DE",
+   "month": "2025-05",
+   "elp": 3
+  },
+  {
+   "state": "DE",
+   "month": "2025-06",
+   "elp": 7
+  },
+  {
+   "state": "DE",
+   "month": "2025-07",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "DE",
+   "month": "2025-08",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "DE",
+   "month": "2025-09",
+   "elp": 6,
+   "elp_oos": 6
+  },
+  {
+   "state": "DE",
+   "month": "2025-10",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "DE",
+   "month": "2025-11",
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "DE",
+   "month": "2025-12",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "DE",
+   "month": "2026-01",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "DE",
+   "month": "2026-02",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "DE",
+   "month": "2026-03",
+   "elp": 6,
+   "elp_oos": 6
+  },
+  {
+   "state": "DE",
+   "month": "2026-04",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "DE",
+   "month": "2026-05",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "DE",
+   "month": "2026-06",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "DE",
+   "month": "2026-07",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "DE",
+   "month": "2026-08",
+   "elp": 11,
+   "elp_oos": 11
+  },
+  {
+   "state": "DE",
+   "month": "2026-09",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "DE",
+   "month": "2026-10",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "DE",
+   "month": "2026-11",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "FL",
+   "month": "2024-12",
+   "elp": 1
+  },
+  {
+   "state": "FL",
+   "month": "2025-01",
+   "elp": 2
+  },
+  {
+   "state": "FL",
+   "month": "2025-02",
+   "elp": 2
+  },
+  {
+   "state": "FL",
+   "month": "2025-03",
+   "elp": 6
+  },
+  {
+   "state": "FL",
+   "month": "2025-04",
+   "elp": 9
+  },
+  {
+   "state": "FL",
+   "month": "2025-05",
+   "elp": 7
+  },
+  {
+   "state": "FL",
+   "month": "2025-06",
+   "elp": 6,
+   "elp_oos": 2
+  },
+  {
+   "state": "FL",
+   "month": "2025-08",
+   "elp": 36,
+   "elp_oos": 36
+  },
+  {
+   "state": "FL",
+   "month": "2025-09",
+   "elp": 139,
+   "elp_oos": 139
+  },
+  {
+   "state": "FL",
+   "month": "2025-10",
+   "elp": 95,
+   "elp_oos": 95
+  },
+  {
+   "state": "FL",
+   "month": "2025-11",
+   "elp": 77,
+   "elp_oos": 77
+  },
+  {
+   "state": "FL",
+   "month": "2025-12",
+   "elp": 74,
+   "elp_oos": 74
+  },
+  {
+   "state": "FL",
+   "month": "2026-01",
+   "elp": 92,
+   "elp_oos": 92
+  },
+  {
+   "state": "FL",
+   "month": "2026-02",
+   "elp": 92,
+   "elp_oos": 92
+  },
+  {
+   "state": "FL",
+   "month": "2026-03",
+   "elp": 141,
+   "elp_oos": 141
+  },
+  {
+   "state": "FL",
+   "month": "2026-04",
+   "elp": 108,
+   "elp_oos": 108
+  },
+  {
+   "state": "FL",
+   "month": "2026-05",
+   "elp": 101,
+   "elp_oos": 101
+  },
+  {
+   "state": "FL",
+   "month": "2026-06",
+   "elp": 79,
+   "elp_oos": 79
+  },
+  {
+   "state": "FL",
+   "month": "2026-07",
+   "elp": 80,
+   "elp_oos": 80,
+   "border": 1
+  },
+  {
+   "state": "FL",
+   "month": "2026-08",
+   "elp": 74,
+   "elp_oos": 74
+  },
+  {
+   "state": "FL",
+   "month": "2026-09",
+   "elp": 103,
+   "elp_oos": 103
+  },
+  {
+   "state": "FL",
+   "month": "2026-10",
+   "elp": 88,
+   "elp_oos": 88
+  },
+  {
+   "state": "FL",
+   "month": "2026-11",
+   "elp": 70,
+   "elp_oos": 70,
+   "border": 1
+  },
+  {
+   "state": "GA",
+   "month": "2024-11",
+   "elp": 2
+  },
+  {
+   "state": "GA",
+   "month": "2024-12",
+   "elp": 1
+  },
+  {
+   "state": "GA",
+   "month": "2025-02",
+   "elp": 8
+  },
+  {
+   "state": "GA",
+   "month": "2025-03",
+   "elp": 6
+  },
+  {
+   "state": "GA",
+   "month": "2025-04",
+   "elp": 4
+  },
+  {
+   "state": "GA",
+   "month": "2025-05",
+   "elp": 19
+  },
+  {
+   "state": "GA",
+   "month": "2025-06",
+   "elp": 16,
+   "elp_oos": 3
+  },
+  {
+   "state": "GA",
+   "month": "2025-07",
+   "elp": 39,
+   "elp_oos": 39
+  },
+  {
+   "state": "GA",
+   "month": "2025-08",
+   "border": 1,
+   "elp": 45,
+   "elp_oos": 45
+  },
+  {
+   "state": "GA",
+   "month": "2025-09",
+   "elp": 51,
+   "elp_oos": 51
+  },
+  {
+   "state": "GA",
+   "month": "2025-10",
+   "elp": 44,
+   "elp_oos": 44
+  },
+  {
+   "state": "GA",
+   "month": "2025-11",
+   "elp": 57,
+   "elp_oos": 57
+  },
+  {
+   "state": "GA",
+   "month": "2025-12",
+   "elp": 46,
+   "elp_oos": 46
+  },
+  {
+   "state": "GA",
+   "month": "2026-01",
+   "elp": 37,
+   "elp_oos": 36
+  },
+  {
+   "state": "GA",
+   "month": "2026-02",
+   "elp": 36,
+   "elp_oos": 36
+  },
+  {
+   "state": "GA",
+   "month": "2026-03",
+   "elp": 46,
+   "elp_oos": 46
+  },
+  {
+   "state": "GA",
+   "month": "2026-04",
+   "elp": 40,
+   "elp_oos": 40
+  },
+  {
+   "state": "GA",
+   "month": "2026-05",
+   "elp": 46,
+   "elp_oos": 46
+  },
+  {
+   "state": "GA",
+   "month": "2026-06",
+   "elp": 66,
+   "elp_oos": 66
+  },
+  {
+   "state": "GA",
+   "month": "2026-07",
+   "elp": 60,
+   "elp_oos": 60
+  },
+  {
+   "state": "GA",
+   "month": "2026-08",
+   "elp": 45,
+   "elp_oos": 45
+  },
+  {
+   "state": "GA",
+   "month": "2026-09",
+   "elp": 42,
+   "elp_oos": 41
+  },
+  {
+   "state": "GA",
+   "month": "2026-10",
+   "elp": 39,
+   "elp_oos": 39
+  },
+  {
+   "state": "GA",
+   "month": "2026-11",
+   "elp": 27,
+   "elp_oos": 27
+  },
+  {
+   "state": "HI",
+   "month": "2026-07",
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "HI",
+   "month": "2026-08",
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "IA",
+   "month": "2024-11",
+   "elp": 1
+  },
+  {
+   "state": "IA",
+   "month": "2024-12",
+   "elp": 3
+  },
+  {
+   "state": "IA",
+   "month": "2025-01",
+   "elp": 2
+  },
+  {
+   "state": "IA",
+   "month": "2025-02",
+   "elp": 5
+  },
+  {
+   "state": "IA",
+   "month": "2025-03",
+   "elp": 5
+  },
+  {
+   "state": "IA",
+   "month": "2025-04",
+   "elp": 3
+  },
+  {
+   "state": "IA",
+   "month": "2025-05",
+   "elp": 21
+  },
+  {
+   "state": "IA",
+   "month": "2025-06",
+   "elp": 16,
+   "elp_oos": 8
+  },
+  {
+   "state": "IA",
+   "month": "2025-07",
+   "elp": 41,
+   "elp_oos": 41
+  },
+  {
+   "state": "IA",
+   "month": "2025-08",
+   "elp": 49,
+   "elp_oos": 49
+  },
+  {
+   "state": "IA",
+   "month": "2025-09",
+   "elp": 59,
+   "elp_oos": 59
+  },
+  {
+   "state": "IA",
+   "month": "2025-10",
+   "elp": 42,
+   "elp_oos": 42
+  },
+  {
+   "state": "IA",
+   "month": "2025-11",
+   "elp": 41,
+   "elp_oos": 41
+  },
+  {
+   "state": "IA",
+   "month": "2025-12",
+   "elp": 34,
+   "elp_oos": 33
+  },
+  {
+   "state": "IA",
+   "month": "2026-01",
+   "elp": 30,
+   "elp_oos": 30
+  },
+  {
+   "state": "IA",
+   "month": "2026-02",
+   "elp": 37,
+   "elp_oos": 37
+  },
+  {
+   "state": "IA",
+   "month": "2026-03",
+   "elp": 47,
+   "elp_oos": 47
+  },
+  {
+   "state": "IA",
+   "month": "2026-04",
+   "elp": 38,
+   "elp_oos": 38
+  },
+  {
+   "state": "IA",
+   "month": "2026-05",
+   "elp": 25,
+   "elp_oos": 25
+  },
+  {
+   "state": "IA",
+   "month": "2026-06",
+   "elp": 19,
+   "elp_oos": 18,
+   "border": 2,
+   "border_oos": 2
+  },
+  {
+   "state": "IA",
+   "month": "2026-07",
+   "elp": 17,
+   "elp_oos": 17
+  },
+  {
+   "state": "IA",
+   "month": "2026-08",
+   "elp": 19,
+   "elp_oos": 19
+  },
+  {
+   "state": "IA",
+   "month": "2026-09",
+   "elp": 23,
+   "elp_oos": 23,
+   "border": 1,
+   "border_oos": 1
+  },
+  {
+   "state": "IA",
+   "month": "2026-10",
+   "elp": 19,
+   "elp_oos": 18
+  },
+  {
+   "state": "IA",
+   "month": "2026-11",
+   "elp": 21,
+   "elp_oos": 21
+  },
+  {
+   "state": "ID",
+   "month": "2025-01",
+   "elp": 1
+  },
+  {
+   "state": "ID",
+   "month": "2025-02",
+   "elp": 1
+  },
+  {
+   "state": "ID",
+   "month": "2025-07",
+   "elp": 9,
+   "elp_oos": 9
+  },
+  {
+   "state": "ID",
+   "month": "2025-08",
+   "elp": 8,
+   "elp_oos": 8
+  },
+  {
+   "state": "ID",
+   "month": "2025-09",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "ID",
+   "month": "2025-10",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "ID",
+   "month": "2025-11",
+   "elp": 9,
+   "elp_oos": 9
+  },
+  {
+   "state": "ID",
+   "month": "2025-12",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "ID",
+   "month": "2026-01",
+   "elp": 11,
+   "elp_oos": 11
+  },
+  {
+   "state": "ID",
+   "month": "2026-02",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "ID",
+   "month": "2026-03",
+   "elp": 12,
+   "elp_oos": 12
+  },
+  {
+   "state": "ID",
+   "month": "2026-04",
+   "elp": 15,
+   "elp_oos": 15
+  },
+  {
+   "state": "ID",
+   "month": "2026-05",
+   "elp": 9,
+   "elp_oos": 9
+  },
+  {
+   "state": "ID",
+   "month": "2026-06",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "ID",
+   "month": "2026-07",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "ID",
+   "month": "2026-08",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "ID",
+   "month": "2026-09",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "ID",
+   "month": "2026-10",
+   "elp": 6,
+   "elp_oos": 6
+  },
+  {
+   "state": "ID",
+   "month": "2026-11",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "IL",
+   "month": "2024-11",
+   "elp": 2
+  },
+  {
+   "state": "IL",
+   "month": "2024-12",
+   "elp": 9
+  },
+  {
+   "state": "IL",
+   "month": "2025-01",
+   "elp": 22
+  },
+  {
+   "state": "IL",
+   "month": "2025-02",
+   "elp": 21
+  },
+  {
+   "state": "IL",
+   "month": "2025-03",
+   "elp": 30
+  },
+  {
+   "state": "IL",
+   "month": "2025-04",
+   "elp": 43,
+   "elp_oos": 1
+  },
+  {
+   "state": "IL",
+   "month": "2025-05",
+   "elp": 46
+  },
+  {
+   "state": "IL",
+   "month": "2025-06",
+   "elp": 35,
+   "elp_oos": 9
+  },
+  {
+   "state": "IL",
+   "month": "2025-07",
+   "elp": 27,
+   "elp_oos": 23
+  },
+  {
+   "state": "IL",
+   "month": "2025-08",
+   "elp": 28,
+   "elp_oos": 24,
+   "border": 1,
+   "border_oos": 1
+  },
+  {
+   "state": "IL",
+   "month": "2025-09",
+   "elp": 24,
+   "elp_oos": 22,
+   "border": 2,
+   "border_oos": 1
+  },
+  {
+   "state": "IL",
+   "month": "2025-10",
+   "elp": 35,
+   "elp_oos": 30
+  },
+  {
+   "state": "IL",
+   "month": "2025-11",
+   "elp": 32,
+   "elp_oos": 25,
+   "border": 1
+  },
+  {
+   "state": "IL",
+   "month": "2025-12",
+   "elp": 15,
+   "elp_oos": 14
+  },
+  {
+   "state": "IL",
+   "month": "2026-01",
+   "elp": 29,
+   "elp_oos": 26
+  },
+  {
+   "state": "IL",
+   "month": "2026-02",
+   "elp": 44,
+   "elp_oos": 42
+  },
+  {
+   "state": "IL",
+   "month": "2026-03",
+   "elp": 28,
+   "elp_oos": 25
+  },
+  {
+   "state": "IL",
+   "month": "2026-04",
+   "elp": 36,
+   "elp_oos": 35
+  },
+  {
+   "state": "IL",
+   "month": "2026-05",
+   "elp": 43,
+   "elp_oos": 41
+  },
+  {
+   "state": "IL",
+   "month": "2026-06",
+   "elp": 53,
+   "elp_oos": 52
+  },
+  {
+   "state": "IL",
+   "month": "2026-07",
+   "elp": 42,
+   "elp_oos": 41
+  },
+  {
+   "state": "IL",
+   "month": "2026-08",
+   "elp": 29,
+   "elp_oos": 29
+  },
+  {
+   "state": "IL",
+   "month": "2026-09",
+   "elp": 33,
+   "elp_oos": 33
+  },
+  {
+   "state": "IL",
+   "month": "2026-10",
+   "elp": 12,
+   "elp_oos": 12
+  },
+  {
+   "state": "IN",
+   "month": "2024-12",
+   "elp": 8
+  },
+  {
+   "state": "IN",
+   "month": "2025-01",
+   "elp": 11
+  },
+  {
+   "state": "IN",
+   "month": "2025-02",
+   "elp": 18
+  },
+  {
+   "state": "IN",
+   "month": "2025-03",
+   "elp": 21
+  },
+  {
+   "state": "IN",
+   "month": "2025-04",
+   "elp": 20
+  },
+  {
+   "state": "IN",
+   "month": "2025-05",
+   "elp": 23
+  },
+  {
+   "state": "IN",
+   "month": "2025-06",
+   "elp": 42,
+   "elp_oos": 10
+  },
+  {
+   "state": "IN",
+   "month": "2025-07",
+   "elp": 26,
+   "elp_oos": 26
+  },
+  {
+   "state": "IN",
+   "month": "2025-08",
+   "elp": 32,
+   "elp_oos": 32
+  },
+  {
+   "state": "IN",
+   "month": "2025-09",
+   "elp": 49,
+   "elp_oos": 49
+  },
+  {
+   "state": "IN",
+   "month": "2025-10",
+   "elp": 55,
+   "elp_oos": 55
+  },
+  {
+   "state": "IN",
+   "month": "2025-11",
+   "elp": 44,
+   "elp_oos": 44
+  },
+  {
+   "state": "IN",
+   "month": "2025-12",
+   "elp": 35,
+   "elp_oos": 35
+  },
+  {
+   "state": "IN",
+   "month": "2026-01",
+   "elp": 33,
+   "elp_oos": 33
+  },
+  {
+   "state": "IN",
+   "month": "2026-02",
+   "elp": 36,
+   "elp_oos": 35,
+   "border": 2
+  },
+  {
+   "state": "IN",
+   "month": "2026-03",
+   "elp": 47,
+   "elp_oos": 47,
+   "border": 1
+  },
+  {
+   "state": "IN",
+   "month": "2026-04",
+   "elp": 36,
+   "elp_oos": 36,
+   "border": 1
+  },
+  {
+   "state": "IN",
+   "month": "2026-05",
+   "elp": 32,
+   "elp_oos": 31
+  },
+  {
+   "state": "IN",
+   "month": "2026-06",
+   "elp": 41,
+   "elp_oos": 40
+  },
+  {
+   "state": "IN",
+   "month": "2026-07",
+   "elp": 41,
+   "elp_oos": 40
+  },
+  {
+   "state": "IN",
+   "month": "2026-08",
+   "elp": 48,
+   "elp_oos": 47
+  },
+  {
+   "state": "IN",
+   "month": "2026-09",
+   "elp": 32,
+   "elp_oos": 32,
+   "border": 1
+  },
+  {
+   "state": "IN",
+   "month": "2026-10",
+   "elp": 23,
+   "elp_oos": 23,
+   "border": 1
+  },
+  {
+   "state": "IN",
+   "month": "2026-11",
+   "elp": 17,
+   "elp_oos": 17
+  },
+  {
+   "state": "KS",
+   "month": "2024-12",
+   "elp": 26
+  },
+  {
+   "state": "KS",
+   "month": "2025-01",
+   "elp": 9
+  },
+  {
+   "state": "KS",
+   "month": "2025-02",
+   "elp": 24
+  },
+  {
+   "state": "KS",
+   "month": "2025-03",
+   "elp": 45
+  },
+  {
+   "state": "KS",
+   "month": "2025-04",
+   "elp": 32
+  },
+  {
+   "state": "KS",
+   "month": "2025-05",
+   "elp": 22
+  },
+  {
+   "state": "KS",
+   "month": "2025-06",
+   "elp": 30,
+   "elp_oos": 7
+  },
+  {
+   "state": "KS",
+   "month": "2025-07",
+   "elp": 24,
+   "elp_oos": 24
+  },
+  {
+   "state": "KS",
+   "month": "2025-08",
+   "elp": 25,
+   "elp_oos": 25
+  },
+  {
+   "state": "KS",
+   "month": "2025-09",
+   "elp": 25,
+   "elp_oos": 25
+  },
+  {
+   "state": "KS",
+   "month": "2025-10",
+   "elp": 37,
+   "elp_oos": 37
+  },
+  {
+   "state": "KS",
+   "month": "2025-11",
+   "elp": 30,
+   "elp_oos": 30
+  },
+  {
+   "state": "KS",
+   "month": "2025-12",
+   "elp": 40,
+   "elp_oos": 39
+  },
+  {
+   "state": "KS",
+   "month": "2026-01",
+   "elp": 30,
+   "elp_oos": 30
+  },
+  {
+   "state": "KS",
+   "month": "2026-02",
+   "elp": 29,
+   "elp_oos": 29
+  },
+  {
+   "state": "KS",
+   "month": "2026-03",
+   "elp": 37,
+   "elp_oos": 37
+  },
+  {
+   "state": "KS",
+   "month": "2026-04",
+   "elp": 29,
+   "elp_oos": 29
+  },
+  {
+   "state": "KS",
+   "month": "2026-05",
+   "elp": 36,
+   "elp_oos": 35
+  },
+  {
+   "state": "KS",
+   "month": "2026-06",
+   "elp": 45,
+   "elp_oos": 45
+  },
+  {
+   "state": "KS",
+   "month": "2026-07",
+   "elp": 32,
+   "elp_oos": 32
+  },
+  {
+   "state": "KS",
+   "month": "2026-08",
+   "elp": 19,
+   "elp_oos": 19
+  },
+  {
+   "state": "KS",
+   "month": "2026-09",
+   "elp": 42,
+   "elp_oos": 41,
+   "border": 1
+  },
+  {
+   "state": "KS",
+   "month": "2026-10",
+   "elp": 26,
+   "elp_oos": 26
+  },
+  {
+   "state": "KS",
+   "month": "2026-11",
+   "elp": 23,
+   "elp_oos": 23
+  },
+  {
+   "state": "KY",
+   "month": "2024-11",
+   "elp": 1
+  },
+  {
+   "state": "KY",
+   "month": "2024-12",
+   "elp": 24
+  },
+  {
+   "state": "KY",
+   "month": "2025-01",
+   "elp": 20
+  },
+  {
+   "state": "KY",
+   "month": "2025-02",
+   "elp": 15
+  },
+  {
+   "state": "KY",
+   "month": "2025-03",
+   "elp": 24
+  },
+  {
+   "state": "KY",
+   "month": "2025-04",
+   "elp": 19
+  },
+  {
+   "state": "KY",
+   "month": "2025-05",
+   "elp": 32
+  },
+  {
+   "state": "KY",
+   "month": "2025-06",
+   "elp": 35,
+   "elp_oos": 4
+  },
+  {
+   "state": "KY",
+   "month": "2025-07",
+   "elp": 25,
+   "elp_oos": 23
+  },
+  {
+   "state": "KY",
+   "month": "2025-08",
+   "elp": 29,
+   "elp_oos": 26
+  },
+  {
+   "state": "KY",
+   "month": "2025-09",
+   "elp": 39,
+   "elp_oos": 38
+  },
+  {
+   "state": "KY",
+   "month": "2025-10",
+   "elp": 34,
+   "elp_oos": 34,
+   "border": 1
+  },
+  {
+   "state": "KY",
+   "month": "2025-11",
+   "elp": 24,
+   "elp_oos": 23,
+   "border": 2
+  },
+  {
+   "state": "KY",
+   "month": "2025-12",
+   "elp": 35,
+   "elp_oos": 35
+  },
+  {
+   "state": "KY",
+   "month": "2026-01",
+   "elp": 13,
+   "elp_oos": 13
+  },
+  {
+   "state": "KY",
+   "month": "2026-02",
+   "elp": 24,
+   "elp_oos": 24,
+   "border": 1
+  },
+  {
+   "state": "KY",
+   "month": "2026-03",
+   "elp": 30,
+   "elp_oos": 30
+  },
+  {
+   "state": "KY",
+   "month": "2026-04",
+   "elp": 25,
+   "elp_oos": 25
+  },
+  {
+   "state": "KY",
+   "month": "2026-05",
+   "elp": 17,
+   "elp_oos": 17,
+   "border": 1
+  },
+  {
+   "state": "KY",
+   "month": "2026-06",
+   "elp": 20,
+   "elp_oos": 20
+  },
+  {
+   "state": "KY",
+   "month": "2026-07",
+   "elp": 35,
+   "elp_oos": 35
+  },
+  {
+   "state": "KY",
+   "month": "2026-08",
+   "elp": 24,
+   "elp_oos": 24
+  },
+  {
+   "state": "KY",
+   "month": "2026-09",
+   "elp": 28,
+   "elp_oos": 28
+  },
+  {
+   "state": "KY",
+   "month": "2026-10",
+   "elp": 16,
+   "elp_oos": 15
+  },
+  {
+   "state": "KY",
+   "month": "2026-11",
+   "elp": 23,
+   "elp_oos": 22
+  },
+  {
+   "state": "LA",
+   "month": "2024-11",
+   "elp": 4
+  },
+  {
+   "state": "LA",
+   "month": "2024-12",
+   "elp": 22
+  },
+  {
+   "state": "LA",
+   "month": "2025-01",
+   "elp": 15
+  },
+  {
+   "state": "LA",
+   "month": "2025-02",
+   "elp": 11
+  },
+  {
+   "state": "LA",
+   "month": "2025-03",
+   "elp": 19
+  },
+  {
+   "state": "LA",
+   "month": "2025-04",
+   "elp": 9
+  },
+  {
+   "state": "LA",
+   "month": "2025-05",
+   "elp": 15
+  },
+  {
+   "state": "LA",
+   "month": "2025-06",
+   "elp": 17,
+   "elp_oos": 4
+  },
+  {
+   "state": "LA",
+   "month": "2025-07",
+   "elp": 22,
+   "elp_oos": 22
+  },
+  {
+   "state": "LA",
+   "month": "2025-08",
+   "elp": 14,
+   "elp_oos": 14
+  },
+  {
+   "state": "LA",
+   "month": "2025-09",
+   "elp": 12,
+   "elp_oos": 12
+  },
+  {
+   "state": "LA",
+   "month": "2025-10",
+   "elp": 17,
+   "elp_oos": 17
+  },
+  {
+   "state": "LA",
+   "month": "2025-11",
+   "elp": 11,
+   "elp_oos": 11
+  },
+  {
+   "state": "LA",
+   "month": "2025-12",
+   "elp": 13,
+   "elp_oos": 13
+  },
+  {
+   "state": "LA",
+   "month": "2026-01",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "LA",
+   "month": "2026-02",
+   "elp": 13,
+   "elp_oos": 13
+  },
+  {
+   "state": "LA",
+   "month": "2026-03",
+   "elp": 6,
+   "elp_oos": 6
+  },
+  {
+   "state": "LA",
+   "month": "2026-04",
+   "elp": 14,
+   "elp_oos": 14
+  },
+  {
+   "state": "LA",
+   "month": "2026-05",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "LA",
+   "month": "2026-06",
+   "elp": 11,
+   "elp_oos": 11
+  },
+  {
+   "state": "LA",
+   "month": "2026-07",
+   "elp": 17,
+   "elp_oos": 17
+  },
+  {
+   "state": "LA",
+   "month": "2026-08",
+   "elp": 13,
+   "elp_oos": 13
+  },
+  {
+   "state": "LA",
+   "month": "2026-09",
+   "elp": 4,
+   "elp_oos": 4
+  },
+  {
+   "state": "LA",
+   "month": "2026-10",
+   "elp": 11,
+   "elp_oos": 11
+  },
+  {
+   "state": "LA",
+   "month": "2026-11",
+   "elp": 8,
+   "elp_oos": 8
+  },
+  {
+   "state": "MA",
+   "month": "2024-12",
+   "elp": 16
+  },
+  {
+   "state": "MA",
+   "month": "2025-01",
+   "elp": 17
+  },
+  {
+   "state": "MA",
+   "month": "2025-02",
+   "elp": 25
+  },
+  {
+   "state": "MA",
+   "month": "2025-03",
+   "elp": 33
+  },
+  {
+   "state": "MA",
+   "month": "2025-04",
+   "elp": 24
+  },
+  {
+   "state": "MA",
+   "month": "2025-05",
+   "elp": 38
+  },
+  {
+   "state": "MA",
+   "month": "2025-06",
+   "elp": 23
+  },
+  {
+   "state": "MA",
+   "month": "2025-07",
+   "elp": 11,
+   "elp_oos": 7
+  },
+  {
+   "state": "MA",
+   "month": "2025-08",
+   "elp": 6,
+   "elp_oos": 6
+  },
+  {
+   "state": "MA",
+   "month": "2025-09",
+   "elp": 14,
+   "elp_oos": 13
+  },
+  {
+   "state": "MA",
+   "month": "2025-10",
+   "elp": 15,
+   "elp_oos": 11
+  },
+  {
+   "state": "MA",
+   "month": "2025-11",
+   "elp": 17,
+   "elp_oos": 15
+  },
+  {
+   "state": "MA",
+   "month": "2025-12",
+   "elp": 28,
+   "elp_oos": 27
+  },
+  {
+   "state": "MA",
+   "month": "2026-01",
+   "elp": 32,
+   "elp_oos": 29
+  },
+  {
+   "state": "MA",
+   "month": "2026-02",
+   "elp": 18,
+   "elp_oos": 17
+  },
+  {
+   "state": "MA",
+   "month": "2026-03",
+   "elp": 22,
+   "elp_oos": 20
+  },
+  {
+   "state": "MA",
+   "month": "2026-04",
+   "elp": 31,
+   "elp_oos": 29
+  },
+  {
+   "state": "MA",
+   "month": "2026-05",
+   "elp": 16,
+   "elp_oos": 14
+  },
+  {
+   "state": "MA",
+   "month": "2026-06",
+   "elp": 22,
+   "elp_oos": 16
+  },
+  {
+   "state": "MA",
+   "month": "2026-07",
+   "elp": 21,
+   "elp_oos": 15
+  },
+  {
+   "state": "MA",
+   "month": "2026-08",
+   "elp": 12,
+   "elp_oos": 9
+  },
+  {
+   "state": "MA",
+   "month": "2026-09",
+   "elp": 26,
+   "elp_oos": 21
+  },
+  {
+   "state": "MA",
+   "month": "2026-10",
+   "elp": 21,
+   "elp_oos": 13
+  },
+  {
+   "state": "MA",
+   "month": "2026-11",
+   "elp": 25,
+   "elp_oos": 15
+  },
+  {
+   "state": "MD",
+   "month": "2024-12",
+   "elp": 1
+  },
+  {
+   "state": "MD",
+   "month": "2025-01",
+   "elp": 1
+  },
+  {
+   "state": "MD",
+   "month": "2025-02",
+   "elp": 1
+  },
+  {
+   "state": "MD",
+   "month": "2025-03",
+   "elp": 5
+  },
+  {
+   "state": "MD",
+   "month": "2025-04",
+   "elp": 4
+  },
+  {
+   "state": "MD",
+   "month": "2025-05",
+   "elp": 3
+  },
+  {
+   "state": "MD",
+   "month": "2025-06",
+   "elp": 10,
+   "elp_oos": 1
+  },
+  {
+   "state": "MD",
+   "month": "2025-07",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "MD",
+   "month": "2025-08",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "MD",
+   "month": "2025-09",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "MD",
+   "month": "2025-10",
+   "elp": 18,
+   "elp_oos": 18
+  },
+  {
+   "state": "MD",
+   "month": "2025-11",
+   "elp": 22,
+   "elp_oos": 22
+  },
+  {
+   "state": "MD",
+   "month": "2025-12",
+   "elp": 22,
+   "elp_oos": 22,
+   "border": 1
+  },
+  {
+   "state": "MD",
+   "month": "2026-01",
+   "elp": 13,
+   "elp_oos": 13
+  },
+  {
+   "state": "MD",
+   "month": "2026-02",
+   "elp": 18,
+   "elp_oos": 18
+  },
+  {
+   "state": "MD",
+   "month": "2026-03",
+   "elp": 20,
+   "elp_oos": 20
+  },
+  {
+   "state": "MD",
+   "month": "2026-04",
+   "elp": 26,
+   "elp_oos": 26
+  },
+  {
+   "state": "MD",
+   "month": "2026-05",
+   "elp": 30,
+   "elp_oos": 30
+  },
+  {
+   "state": "MD",
+   "month": "2026-06",
+   "elp": 37,
+   "elp_oos": 37
+  },
+  {
+   "state": "MD",
+   "month": "2026-07",
+   "elp": 33,
+   "elp_oos": 33
+  },
+  {
+   "state": "MD",
+   "month": "2026-08",
+   "elp": 25,
+   "elp_oos": 25
+  },
+  {
+   "state": "MD",
+   "month": "2026-09",
+   "elp": 19,
+   "elp_oos": 19,
+   "border": 1
+  },
+  {
+   "state": "MD",
+   "month": "2026-10",
+   "elp": 20,
+   "elp_oos": 20
+  },
+  {
+   "state": "MD",
+   "month": "2026-11",
+   "elp": 21,
+   "elp_oos": 21
+  },
+  {
+   "state": "ME",
+   "month": "2025-02",
+   "elp": 3
+  },
+  {
+   "state": "ME",
+   "month": "2025-03",
+   "elp": 1
+  },
+  {
+   "state": "ME",
+   "month": "2025-04",
+   "elp": 3
+  },
+  {
+   "state": "ME",
+   "month": "2025-05",
+   "elp": 17
+  },
+  {
+   "state": "ME",
+   "month": "2025-06",
+   "elp": 9,
+   "elp_oos": 1
+  },
+  {
+   "state": "ME",
+   "month": "2025-07",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "ME",
+   "month": "2025-08",
+   "elp": 9,
+   "elp_oos": 9
+  },
+  {
+   "state": "ME",
+   "month": "2025-09",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "ME",
+   "month": "2025-10",
+   "elp": 9,
+   "elp_oos": 9
+  },
+  {
+   "state": "ME",
+   "month": "2025-11",
+   "elp": 4,
+   "elp_oos": 4
+  },
+  {
+   "state": "ME",
+   "month": "2025-12",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "ME",
+   "month": "2026-01",
+   "elp": 13,
+   "elp_oos": 13,
+   "border": 1,
+   "border_oos": 1
+  },
+  {
+   "state": "ME",
+   "month": "2026-02",
+   "elp": 8,
+   "elp_oos": 8
+  },
+  {
+   "state": "ME",
+   "month": "2026-03",
+   "elp": 6,
+   "elp_oos": 6
+  },
+  {
+   "state": "ME",
+   "month": "2026-04",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "ME",
+   "month": "2026-05",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "ME",
+   "month": "2026-06",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "ME",
+   "month": "2026-07",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "ME",
+   "month": "2026-08",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "ME",
+   "month": "2026-09",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "ME",
+   "month": "2026-10",
+   "elp": 11,
+   "elp_oos": 11
+  },
+  {
+   "state": "ME",
+   "month": "2026-11",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "MI",
+   "month": "2024-12",
+   "elp": 3
+  },
+  {
+   "state": "MI",
+   "month": "2025-01",
+   "elp": 2
+  },
+  {
+   "state": "MI",
+   "month": "2025-02",
+   "elp": 6
+  },
+  {
+   "state": "MI",
+   "month": "2025-03",
+   "elp": 5
+  },
+  {
+   "state": "MI",
+   "month": "2025-04",
+   "elp": 6
+  },
+  {
+   "state": "MI",
+   "month": "2025-05",
+   "elp": 8
+  },
+  {
+   "state": "MI",
+   "month": "2025-06",
+   "elp": 12,
+   "elp_oos": 3
+  },
+  {
+   "state": "MI",
+   "month": "2025-07",
+   "elp": 19,
+   "elp_oos": 18
+  },
+  {
+   "state": "MI",
+   "month": "2025-08",
+   "elp": 23,
+   "elp_oos": 23,
+   "border": 1
+  },
+  {
+   "state": "MI",
+   "month": "2025-09",
+   "elp": 29,
+   "elp_oos": 29
+  },
+  {
+   "state": "MI",
+   "month": "2025-10",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "MI",
+   "month": "2025-11",
+   "elp": 12,
+   "elp_oos": 12,
+   "border": 1,
+   "border_oos": 1
+  },
+  {
+   "state": "MI",
+   "month": "2025-12",
+   "border": 1,
+   "border_oos": 1,
+   "elp": 13,
+   "elp_oos": 13
+  },
+  {
+   "state": "MI",
+   "month": "2026-01",
+   "elp": 12,
+   "elp_oos": 12
+  },
+  {
+   "state": "MI",
+   "month": "2026-02",
+   "elp": 14,
+   "elp_oos": 14
+  },
+  {
+   "state": "MI",
+   "month": "2026-03",
+   "elp": 19,
+   "elp_oos": 19
+  },
+  {
+   "state": "MI",
+   "month": "2026-04",
+   "border": 1,
+   "border_oos": 1,
+   "elp": 20,
+   "elp_oos": 20
+  },
+  {
+   "state": "MI",
+   "month": "2026-05",
+   "elp": 13,
+   "elp_oos": 13
+  },
+  {
+   "state": "MI",
+   "month": "2026-06",
+   "elp": 21,
+   "elp_oos": 21
+  },
+  {
+   "state": "MI",
+   "month": "2026-07",
+   "elp": 23,
+   "elp_oos": 22
+  },
+  {
+   "state": "MI",
+   "month": "2026-08",
+   "elp": 23,
+   "elp_oos": 22
+  },
+  {
+   "state": "MI",
+   "month": "2026-09",
+   "elp": 18,
+   "elp_oos": 18
+  },
+  {
+   "state": "MI",
+   "month": "2026-10",
+   "elp": 12,
+   "elp_oos": 12
+  },
+  {
+   "state": "MI",
+   "month": "2026-11",
+   "elp": 20,
+   "elp_oos": 20
+  },
+  {
+   "state": "MN",
+   "month": "2025-02",
+   "elp": 1
+  },
+  {
+   "state": "MN",
+   "month": "2025-03",
+   "elp": 1
+  },
+  {
+   "state": "MN",
+   "month": "2025-05",
+   "elp": 2
+  },
+  {
+   "state": "MN",
+   "month": "2025-06",
+   "elp": 2
+  },
+  {
+   "state": "MN",
+   "month": "2025-08",
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "MN",
+   "month": "2025-09",
+   "border": 1
+  },
+  {
+   "state": "MN",
+   "month": "2025-10",
+   "elp": 4,
+   "elp_oos": 4
+  },
+  {
+   "state": "MN",
+   "month": "2025-12",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "MN",
+   "month": "2026-01",
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "MN",
+   "month": "2026-02",
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "MN",
+   "month": "2026-03",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "MN",
+   "month": "2026-05",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "MN",
+   "month": "2026-06",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "MN",
+   "month": "2026-07",
+   "elp": 6,
+   "elp_oos": 6
+  },
+  {
+   "state": "MN",
+   "month": "2026-08",
+   "elp": 4,
+   "elp_oos": 4
+  },
+  {
+   "state": "MN",
+   "month": "2026-09",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "MN",
+   "month": "2026-10",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "MN",
+   "month": "2026-11",
+   "elp": 4,
+   "elp_oos": 4
+  },
+  {
+   "state": "MO",
+   "month": "2024-12",
+   "elp": 5
+  },
+  {
+   "state": "MO",
+   "month": "2025-01",
+   "elp": 2
+  },
+  {
+   "state": "MO",
+   "month": "2025-02",
+   "elp": 3
+  },
+  {
+   "state": "MO",
+   "month": "2025-03",
+   "elp": 7
+  },
+  {
+   "state": "MO",
+   "month": "2025-04",
+   "elp": 11
+  },
+  {
+   "state": "MO",
+   "month": "2025-05",
+   "elp": 15
+  },
+  {
+   "state": "MO",
+   "month": "2025-06",
+   "elp": 29,
+   "elp_oos": 9
+  },
+  {
+   "state": "MO",
+   "month": "2025-07",
+   "elp": 41,
+   "elp_oos": 41
+  },
+  {
+   "state": "MO",
+   "month": "2025-08",
+   "elp": 56,
+   "elp_oos": 56
+  },
+  {
+   "state": "MO",
+   "month": "2025-09",
+   "elp": 49,
+   "elp_oos": 49
+  },
+  {
+   "state": "MO",
+   "month": "2025-10",
+   "elp": 36,
+   "elp_oos": 36
+  },
+  {
+   "state": "MO",
+   "month": "2025-11",
+   "elp": 36,
+   "elp_oos": 36
+  },
+  {
+   "state": "MO",
+   "month": "2025-12",
+   "elp": 42,
+   "elp_oos": 42
+  },
+  {
+   "state": "MO",
+   "month": "2026-01",
+   "elp": 42,
+   "elp_oos": 42
+  },
+  {
+   "state": "MO",
+   "month": "2026-02",
+   "elp": 54,
+   "elp_oos": 54
+  },
+  {
+   "state": "MO",
+   "month": "2026-03",
+   "elp": 51,
+   "elp_oos": 51
+  },
+  {
+   "state": "MO",
+   "month": "2026-04",
+   "elp": 45,
+   "elp_oos": 45
+  },
+  {
+   "state": "MO",
+   "month": "2026-05",
+   "elp": 42,
+   "elp_oos": 42
+  },
+  {
+   "state": "MO",
+   "month": "2026-06",
+   "elp": 44,
+   "elp_oos": 44
+  },
+  {
+   "state": "MO",
+   "month": "2026-07",
+   "elp": 47,
+   "elp_oos": 47
+  },
+  {
+   "state": "MO",
+   "month": "2026-08",
+   "elp": 37,
+   "elp_oos": 37
+  },
+  {
+   "state": "MO",
+   "month": "2026-09",
+   "elp": 38,
+   "elp_oos": 38
+  },
+  {
+   "state": "MO",
+   "month": "2026-10",
+   "elp": 37,
+   "elp_oos": 37
+  },
+  {
+   "state": "MO",
+   "month": "2026-11",
+   "elp": 29,
+   "elp_oos": 29
+  },
+  {
+   "state": "MS",
+   "month": "2024-12",
+   "elp": 2
+  },
+  {
+   "state": "MS",
+   "month": "2025-01",
+   "elp": 3
+  },
+  {
+   "state": "MS",
+   "month": "2025-02",
+   "elp": 6
+  },
+  {
+   "state": "MS",
+   "month": "2025-03",
+   "elp": 14
+  },
+  {
+   "state": "MS",
+   "month": "2025-04",
+   "elp": 15
+  },
+  {
+   "state": "MS",
+   "month": "2025-05",
+   "elp": 18
+  },
+  {
+   "state": "MS",
+   "month": "2025-06",
+   "elp": 21,
+   "elp_oos": 6,
+   "border": 1
+  },
+  {
+   "state": "MS",
+   "month": "2025-07",
+   "elp": 27,
+   "elp_oos": 24
+  },
+  {
+   "state": "MS",
+   "month": "2025-08",
+   "elp": 24,
+   "elp_oos": 23,
+   "border": 1
+  },
+  {
+   "state": "MS",
+   "month": "2025-09",
+   "elp": 24,
+   "elp_oos": 24
+  },
+  {
+   "state": "MS",
+   "month": "2025-10",
+   "elp": 39,
+   "elp_oos": 39,
+   "border": 1
+  },
+  {
+   "state": "MS",
+   "month": "2025-11",
+   "elp": 22,
+   "elp_oos": 22
+  },
+  {
+   "state": "MS",
+   "month": "2025-12",
+   "elp": 31,
+   "elp_oos": 31
+  },
+  {
+   "state": "MS",
+   "month": "2026-01",
+   "elp": 15,
+   "elp_oos": 15
+  },
+  {
+   "state": "MS",
+   "month": "2026-02",
+   "elp": 18,
+   "elp_oos": 18
+  },
+  {
+   "state": "MS",
+   "month": "2026-03",
+   "elp": 15,
+   "elp_oos": 15
+  },
+  {
+   "state": "MS",
+   "month": "2026-04",
+   "elp": 15,
+   "elp_oos": 15
+  },
+  {
+   "state": "MS",
+   "month": "2026-05",
+   "elp": 26,
+   "elp_oos": 26
+  },
+  {
+   "state": "MS",
+   "month": "2026-06",
+   "elp": 19,
+   "elp_oos": 19
+  },
+  {
+   "state": "MS",
+   "month": "2026-07",
+   "elp": 23,
+   "elp_oos": 23
+  },
+  {
+   "state": "MS",
+   "month": "2026-08",
+   "elp": 15,
+   "elp_oos": 15
+  },
+  {
+   "state": "MS",
+   "month": "2026-09",
+   "elp": 41,
+   "elp_oos": 41
+  },
+  {
+   "state": "MS",
+   "month": "2026-10",
+   "elp": 38,
+   "elp_oos": 38,
+   "border": 3,
+   "border_oos": 2
+  },
+  {
+   "state": "MS",
+   "month": "2026-11",
+   "elp": 21,
+   "elp_oos": 21
+  },
+  {
+   "state": "MT",
+   "month": "2025-03",
+   "elp": 1
+  },
+  {
+   "state": "MT",
+   "month": "2025-06",
+   "elp": 6,
+   "elp_oos": 4
+  },
+  {
+   "state": "MT",
+   "month": "2025-07",
+   "elp": 37,
+   "elp_oos": 37
+  },
+  {
+   "state": "MT",
+   "month": "2025-08",
+   "elp": 22,
+   "elp_oos": 22
+  },
+  {
+   "state": "MT",
+   "month": "2025-09",
+   "elp": 30,
+   "elp_oos": 30
+  },
+  {
+   "state": "MT",
+   "month": "2025-10",
+   "elp": 29,
+   "elp_oos": 29
+  },
+  {
+   "state": "MT",
+   "month": "2025-11",
+   "elp": 17,
+   "elp_oos": 17
+  },
+  {
+   "state": "MT",
+   "month": "2025-12",
+   "elp": 29,
+   "elp_oos": 29
+  },
+  {
+   "state": "MT",
+   "month": "2026-01",
+   "elp": 18,
+   "elp_oos": 18
+  },
+  {
+   "state": "MT",
+   "month": "2026-02",
+   "elp": 22,
+   "elp_oos": 22
+  },
+  {
+   "state": "MT",
+   "month": "2026-03",
+   "elp": 18,
+   "elp_oos": 18
+  },
+  {
+   "state": "MT",
+   "month": "2026-04",
+   "elp": 24,
+   "elp_oos": 24
+  },
+  {
+   "state": "MT",
+   "month": "2026-05",
+   "elp": 15,
+   "elp_oos": 15
+  },
+  {
+   "state": "MT",
+   "month": "2026-06",
+   "elp": 18,
+   "elp_oos": 18
+  },
+  {
+   "state": "MT",
+   "month": "2026-07",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "MT",
+   "month": "2026-08",
+   "elp": 27,
+   "elp_oos": 27
+  },
+  {
+   "state": "MT",
+   "month": "2026-09",
+   "elp": 20,
+   "elp_oos": 20
+  },
+  {
+   "state": "MT",
+   "month": "2026-10",
+   "elp": 11,
+   "elp_oos": 11
+  },
+  {
+   "state": "MT",
+   "month": "2026-11",
+   "elp": 11,
+   "elp_oos": 11
+  },
+  {
+   "state": "NC",
+   "month": "2024-12",
+   "elp": 12
+  },
+  {
+   "state": "NC",
+   "month": "2025-01",
+   "elp": 24
+  },
+  {
+   "state": "NC",
+   "month": "2025-02",
+   "elp": 23
+  },
+  {
+   "state": "NC",
+   "month": "2025-03",
+   "elp": 16
+  },
+  {
+   "state": "NC",
+   "month": "2025-04",
+   "elp": 25
+  },
+  {
+   "state": "NC",
+   "month": "2025-05",
+   "elp": 24
+  },
+  {
+   "state": "NC",
+   "month": "2025-06",
+   "elp": 19,
+   "elp_oos": 3
+  },
+  {
+   "state": "NC",
+   "month": "2025-07",
+   "elp": 36,
+   "elp_oos": 24
+  },
+  {
+   "state": "NC",
+   "month": "2025-08",
+   "elp": 38,
+   "elp_oos": 26
+  },
+  {
+   "state": "NC",
+   "month": "2025-09",
+   "elp": 28,
+   "elp_oos": 26
+  },
+  {
+   "state": "NC",
+   "month": "2025-10",
+   "elp": 36,
+   "elp_oos": 35
+  },
+  {
+   "state": "NC",
+   "month": "2025-11",
+   "elp": 26,
+   "elp_oos": 25
+  },
+  {
+   "state": "NC",
+   "month": "2025-12",
+   "elp": 19,
+   "elp_oos": 19
+  },
+  {
+   "state": "NC",
+   "month": "2026-01",
+   "elp": 31,
+   "elp_oos": 30
+  },
+  {
+   "state": "NC",
+   "month": "2026-02",
+   "elp": 22,
+   "elp_oos": 22
+  },
+  {
+   "state": "NC",
+   "month": "2026-03",
+   "elp": 26,
+   "elp_oos": 26
+  },
+  {
+   "state": "NC",
+   "month": "2026-04",
+   "elp": 26,
+   "elp_oos": 26
+  },
+  {
+   "state": "NC",
+   "month": "2026-05",
+   "elp": 21,
+   "elp_oos": 20
+  },
+  {
+   "state": "NC",
+   "month": "2026-06",
+   "elp": 15,
+   "elp_oos": 15
+  },
+  {
+   "state": "NC",
+   "month": "2026-07",
+   "elp": 26,
+   "elp_oos": 25
+  },
+  {
+   "state": "NC",
+   "month": "2026-08",
+   "elp": 24,
+   "elp_oos": 24
+  },
+  {
+   "state": "NC",
+   "month": "2026-09",
+   "elp": 18,
+   "elp_oos": 16
+  },
+  {
+   "state": "NC",
+   "month": "2026-10",
+   "elp": 23,
+   "elp_oos": 23
+  },
+  {
+   "state": "NC",
+   "month": "2026-11",
+   "elp": 18,
+   "elp_oos": 18
+  },
+  {
+   "state": "ND",
+   "month": "2024-12",
+   "elp": 1
+  },
+  {
+   "state": "ND",
+   "month": "2025-01",
+   "elp": 1
+  },
+  {
+   "state": "ND",
+   "month": "2025-02",
+   "elp": 1
+  },
+  {
+   "state": "ND",
+   "month": "2025-03",
+   "elp": 1
+  },
+  {
+   "state": "ND",
+   "month": "2025-04",
+   "elp": 1
+  },
+  {
+   "state": "ND",
+   "month": "2025-05",
+   "elp": 1
+  },
+  {
+   "state": "ND",
+   "month": "2025-06",
+   "elp": 2
+  },
+  {
+   "state": "ND",
+   "month": "2025-07",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "ND",
+   "month": "2025-08",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "ND",
+   "month": "2025-09",
+   "elp": 4,
+   "elp_oos": 4
+  },
+  {
+   "state": "ND",
+   "month": "2025-10",
+   "elp": 6,
+   "elp_oos": 6
+  },
+  {
+   "state": "ND",
+   "month": "2025-11",
+   "elp": 4,
+   "elp_oos": 4
+  },
+  {
+   "state": "ND",
+   "month": "2025-12",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "ND",
+   "month": "2026-01",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "ND",
+   "month": "2026-02",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "ND",
+   "month": "2026-03",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "ND",
+   "month": "2026-04",
+   "elp": 4,
+   "elp_oos": 4
+  },
+  {
+   "state": "ND",
+   "month": "2026-05",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "ND",
+   "month": "2026-06",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "ND",
+   "month": "2026-07",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "ND",
+   "month": "2026-08",
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "ND",
+   "month": "2026-09",
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "ND",
+   "month": "2026-10",
+   "elp": 8,
+   "elp_oos": 8
+  },
+  {
+   "state": "ND",
+   "month": "2026-11",
+   "elp": 4,
+   "elp_oos": 4
+  },
+  {
+   "state": "NE",
+   "month": "2024-12",
+   "elp": 12
+  },
+  {
+   "state": "NE",
+   "month": "2025-01",
+   "elp": 29
+  },
+  {
+   "state": "NE",
+   "month": "2025-02",
+   "elp": 18
+  },
+  {
+   "state": "NE",
+   "month": "2025-03",
+   "elp": 26
+  },
+  {
+   "state": "NE",
+   "month": "2025-04",
+   "elp": 21
+  },
+  {
+   "state": "NE",
+   "month": "2025-05",
+   "elp": 22
+  },
+  {
+   "state": "NE",
+   "month": "2025-06",
+   "elp": 22,
+   "elp_oos": 3,
+   "border": 1
+  },
+  {
+   "state": "NE",
+   "month": "2025-07",
+   "elp": 18,
+   "elp_oos": 17,
+   "border": 2
+  },
+  {
+   "state": "NE",
+   "month": "2025-08",
+   "elp": 22,
+   "elp_oos": 22,
+   "border": 1
+  },
+  {
+   "state": "NE",
+   "month": "2025-09",
+   "elp": 20,
+   "elp_oos": 20,
+   "border": 6
+  },
+  {
+   "state": "NE",
+   "month": "2025-10",
+   "elp": 17,
+   "elp_oos": 17,
+   "border": 2
+  },
+  {
+   "state": "NE",
+   "month": "2025-11",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "NE",
+   "month": "2025-12",
+   "elp": 19,
+   "elp_oos": 19
+  },
+  {
+   "state": "NE",
+   "month": "2026-01",
+   "border": 1,
+   "elp": 9,
+   "elp_oos": 9
+  },
+  {
+   "state": "NE",
+   "month": "2026-02",
+   "elp": 13,
+   "elp_oos": 13
+  },
+  {
+   "state": "NE",
+   "month": "2026-03",
+   "elp": 4,
+   "elp_oos": 4
+  },
+  {
+   "state": "NE",
+   "month": "2026-04",
+   "elp": 11,
+   "elp_oos": 11
+  },
+  {
+   "state": "NE",
+   "month": "2026-05",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "NE",
+   "month": "2026-06",
+   "elp": 12,
+   "elp_oos": 12
+  },
+  {
+   "state": "NE",
+   "month": "2026-07",
+   "elp": 12,
+   "elp_oos": 12
+  },
+  {
+   "state": "NE",
+   "month": "2026-08",
+   "elp": 19,
+   "elp_oos": 19
+  },
+  {
+   "state": "NE",
+   "month": "2026-09",
+   "elp": 14,
+   "elp_oos": 14
+  },
+  {
+   "state": "NE",
+   "month": "2026-10",
+   "elp": 8,
+   "elp_oos": 7
+  },
+  {
+   "state": "NE",
+   "month": "2026-11",
+   "border": 2,
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "NH",
+   "month": "2024-12",
+   "elp": 10
+  },
+  {
+   "state": "NH",
+   "month": "2025-01",
+   "elp": 16
+  },
+  {
+   "state": "NH",
+   "month": "2025-02",
+   "elp": 13
+  },
+  {
+   "state": "NH",
+   "month": "2025-03",
+   "elp": 8
+  },
+  {
+   "state": "NH",
+   "month": "2025-04",
+   "elp": 18
+  },
+  {
+   "state": "NH",
+   "month": "2025-05",
+   "elp": 9
+  },
+  {
+   "state": "NH",
+   "month": "2025-06",
+   "elp": 18,
+   "elp_oos": 3
+  },
+  {
+   "state": "NH",
+   "month": "2025-07",
+   "elp": 21,
+   "elp_oos": 21,
+   "border": 1
+  },
+  {
+   "state": "NH",
+   "month": "2025-08",
+   "elp": 15,
+   "elp_oos": 15
+  },
+  {
+   "state": "NH",
+   "month": "2025-09",
+   "elp": 11,
+   "elp_oos": 11
+  },
+  {
+   "state": "NH",
+   "month": "2025-10",
+   "elp": 14,
+   "elp_oos": 14
+  },
+  {
+   "state": "NH",
+   "month": "2025-11",
+   "elp": 9,
+   "elp_oos": 9
+  },
+  {
+   "state": "NH",
+   "month": "2025-12",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "NH",
+   "month": "2026-01",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "NH",
+   "month": "2026-02",
+   "elp": 6,
+   "elp_oos": 6
+  },
+  {
+   "state": "NH",
+   "month": "2026-03",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "NH",
+   "month": "2026-04",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "NH",
+   "month": "2026-05",
+   "elp": 8,
+   "elp_oos": 8
+  },
+  {
+   "state": "NH",
+   "month": "2026-06",
+   "elp": 6,
+   "elp_oos": 6
+  },
+  {
+   "state": "NH",
+   "month": "2026-07",
+   "elp": 9,
+   "elp_oos": 9
+  },
+  {
+   "state": "NH",
+   "month": "2026-08",
+   "elp": 13,
+   "elp_oos": 13,
+   "border": 1
+  },
+  {
+   "state": "NH",
+   "month": "2026-09",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "NH",
+   "month": "2026-10",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "NH",
+   "month": "2026-11",
+   "elp": 13,
+   "elp_oos": 12
+  },
+  {
+   "state": "NJ",
+   "month": "2024-11",
+   "elp": 3
+  },
+  {
+   "state": "NJ",
+   "month": "2024-12",
+   "elp": 8
+  },
+  {
+   "state": "NJ",
+   "month": "2025-01",
+   "elp": 12
+  },
+  {
+   "state": "NJ",
+   "month": "2025-02",
+   "elp": 22
+  },
+  {
+   "state": "NJ",
+   "month": "2025-03",
+   "elp": 19
+  },
+  {
+   "state": "NJ",
+   "month": "2025-04",
+   "elp": 8
+  },
+  {
+   "state": "NJ",
+   "month": "2025-05",
+   "elp": 15
+  },
+  {
+   "state": "NJ",
+   "month": "2025-06",
+   "elp": 11,
+   "elp_oos": 3
+  },
+  {
+   "state": "NJ",
+   "month": "2025-07",
+   "elp": 16,
+   "elp_oos": 15
+  },
+  {
+   "state": "NJ",
+   "month": "2025-08",
+   "elp": 20,
+   "elp_oos": 18
+  },
+  {
+   "state": "NJ",
+   "month": "2025-09",
+   "elp": 15,
+   "elp_oos": 14,
+   "border": 1
+  },
+  {
+   "state": "NJ",
+   "month": "2025-10",
+   "elp": 16,
+   "elp_oos": 16
+  },
+  {
+   "state": "NJ",
+   "month": "2025-11",
+   "elp": 29,
+   "elp_oos": 29,
+   "border": 1
+  },
+  {
+   "state": "NJ",
+   "month": "2025-12",
+   "elp": 31,
+   "elp_oos": 31
+  },
+  {
+   "state": "NJ",
+   "month": "2026-01",
+   "elp": 27,
+   "elp_oos": 27,
+   "border": 1
+  },
+  {
+   "state": "NJ",
+   "month": "2026-02",
+   "elp": 19,
+   "elp_oos": 19
+  },
+  {
+   "state": "NJ",
+   "month": "2026-03",
+   "elp": 31,
+   "elp_oos": 30
+  },
+  {
+   "state": "NJ",
+   "month": "2026-04",
+   "elp": 34,
+   "elp_oos": 34
+  },
+  {
+   "state": "NJ",
+   "month": "2026-05",
+   "elp": 41,
+   "elp_oos": 41,
+   "border": 1
+  },
+  {
+   "state": "NJ",
+   "month": "2026-06",
+   "elp": 31,
+   "elp_oos": 31
+  },
+  {
+   "state": "NJ",
+   "month": "2026-07",
+   "elp": 40,
+   "elp_oos": 40
+  },
+  {
+   "state": "NJ",
+   "month": "2026-08",
+   "elp": 38,
+   "elp_oos": 38
+  },
+  {
+   "state": "NJ",
+   "month": "2026-09",
+   "elp": 47,
+   "elp_oos": 47
+  },
+  {
+   "state": "NJ",
+   "month": "2026-10",
+   "elp": 44,
+   "elp_oos": 44,
+   "border": 1
+  },
+  {
+   "state": "NJ",
+   "month": "2026-11",
+   "elp": 26,
+   "elp_oos": 26
+  },
+  {
+   "state": "NM",
+   "month": "2025-03",
+   "elp": 4
+  },
+  {
+   "state": "NM",
+   "month": "2025-05",
+   "elp": 8
+  },
+  {
+   "state": "NM",
+   "month": "2025-06",
+   "elp": 40,
+   "border": 6
+  },
+  {
+   "state": "NM",
+   "month": "2025-07",
+   "border": 30
+  },
+  {
+   "state": "NM",
+   "month": "2025-08",
+   "border": 12,
+   "elp": 9,
+   "elp_oos": 9
+  },
+  {
+   "state": "NM",
+   "month": "2025-09",
+   "elp": 65,
+   "elp_oos": 65,
+   "border": 240
+  },
+  {
+   "state": "NM",
+   "month": "2025-10",
+   "border": 70,
+   "elp": 52,
+   "elp_oos": 52
+  },
+  {
+   "state": "NM",
+   "month": "2025-11",
+   "elp": 55,
+   "elp_oos": 55,
+   "border": 37
+  },
+  {
+   "state": "NM",
+   "month": "2025-12",
+   "elp": 50,
+   "elp_oos": 50,
+   "border": 30
+  },
+  {
+   "state": "NM",
+   "month": "2026-01",
+   "border": 33,
+   "elp": 54,
+   "elp_oos": 54
+  },
+  {
+   "state": "NM",
+   "month": "2026-02",
+   "elp": 54,
+   "elp_oos": 54,
+   "border": 30
+  },
+  {
+   "state": "NM",
+   "month": "2026-03",
+   "elp": 65,
+   "elp_oos": 65,
+   "border": 87
+  },
+  {
+   "state": "NM",
+   "month": "2026-04",
+   "elp": 55,
+   "elp_oos": 55,
+   "border": 35
+  },
+  {
+   "state": "NM",
+   "month": "2026-05",
+   "elp": 70,
+   "elp_oos": 70,
+   "border": 54
+  },
+  {
+   "state": "NM",
+   "month": "2026-06",
+   "border": 63,
+   "elp": 65,
+   "elp_oos": 65
+  },
+  {
+   "state": "NM",
+   "month": "2026-07",
+   "border": 118,
+   "elp": 59,
+   "elp_oos": 59
+  },
+  {
+   "state": "NM",
+   "month": "2026-08",
+   "elp": 46,
+   "elp_oos": 46,
+   "border": 84
+  },
+  {
+   "state": "NM",
+   "month": "2026-09",
+   "elp": 49,
+   "elp_oos": 49,
+   "border": 38
+  },
+  {
+   "state": "NM",
+   "month": "2026-10",
+   "elp": 43,
+   "elp_oos": 43,
+   "border": 28
+  },
+  {
+   "state": "NM",
+   "month": "2026-11",
+   "elp": 42,
+   "elp_oos": 42,
+   "border": 20
+  },
+  {
+   "state": "NV",
+   "month": "2024-12",
+   "elp": 29
+  },
+  {
+   "state": "NV",
+   "month": "2025-01",
+   "elp": 15
+  },
+  {
+   "state": "NV",
+   "month": "2025-02",
+   "elp": 16
+  },
+  {
+   "state": "NV",
+   "month": "2025-03",
+   "elp": 27
+  },
+  {
+   "state": "NV",
+   "month": "2025-04",
+   "elp": 16
+  },
+  {
+   "state": "NV",
+   "month": "2025-05",
+   "elp": 20,
+   "elp_oos": 1
+  },
+  {
+   "state": "NV",
+   "month": "2025-06",
+   "elp": 15,
+   "elp_oos": 1
+  },
+  {
+   "state": "NV",
+   "month": "2025-07",
+   "elp": 13,
+   "elp_oos": 5,
+   "border": 1
+  },
+  {
+   "state": "NV",
+   "month": "2025-08",
+   "elp": 13,
+   "elp_oos": 13,
+   "border": 2
+  },
+  {
+   "state": "NV",
+   "month": "2025-09",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "NV",
+   "month": "2025-10",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "NV",
+   "month": "2025-11",
+   "elp": 19,
+   "elp_oos": 19
+  },
+  {
+   "state": "NV",
+   "month": "2025-12",
+   "elp": 23,
+   "elp_oos": 23
+  },
+  {
+   "state": "NV",
+   "month": "2026-01",
+   "elp": 16,
+   "elp_oos": 16
+  },
+  {
+   "state": "NV",
+   "month": "2026-02",
+   "elp": 16,
+   "elp_oos": 16
+  },
+  {
+   "state": "NV",
+   "month": "2026-03",
+   "elp": 14,
+   "elp_oos": 14,
+   "border": 1,
+   "border_oos": 1
+  },
+  {
+   "state": "NV",
+   "month": "2026-04",
+   "elp": 20,
+   "elp_oos": 20
+  },
+  {
+   "state": "NV",
+   "month": "2026-05",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "NV",
+   "month": "2026-06",
+   "elp": 12,
+   "elp_oos": 12
+  },
+  {
+   "state": "NV",
+   "month": "2026-07",
+   "elp": 25,
+   "elp_oos": 25
+  },
+  {
+   "state": "NV",
+   "month": "2026-08",
+   "elp": 12,
+   "elp_oos": 12
+  },
+  {
+   "state": "NV",
+   "month": "2026-09",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "NV",
+   "month": "2026-10",
+   "elp": 12,
+   "elp_oos": 12
+  },
+  {
+   "state": "NV",
+   "month": "2026-11",
+   "elp": 22,
+   "elp_oos": 22
+  },
+  {
+   "state": "NY",
+   "month": "2024-12",
+   "elp": 10
+  },
+  {
+   "state": "NY",
+   "month": "2025-01",
+   "elp": 15
+  },
+  {
+   "state": "NY",
+   "month": "2025-02",
+   "elp": 17
+  },
+  {
+   "state": "NY",
+   "month": "2025-03",
+   "elp": 19
+  },
+  {
+   "state": "NY",
+   "month": "2025-04",
+   "elp": 21
+  },
+  {
+   "state": "NY",
+   "month": "2025-05",
+   "elp": 16
+  },
+  {
+   "state": "NY",
+   "month": "2025-06",
+   "elp": 31,
+   "elp_oos": 12
+  },
+  {
+   "state": "NY",
+   "month": "2025-07",
+   "elp": 38,
+   "elp_oos": 38
+  },
+  {
+   "state": "NY",
+   "month": "2025-08",
+   "elp": 41,
+   "elp_oos": 41
+  },
+  {
+   "state": "NY",
+   "month": "2025-09",
+   "elp": 46,
+   "elp_oos": 46
+  },
+  {
+   "state": "NY",
+   "month": "2025-10",
+   "elp": 33,
+   "elp_oos": 33,
+   "border": 2
+  },
+  {
+   "state": "NY",
+   "month": "2025-11",
+   "elp": 41,
+   "elp_oos": 41
+  },
+  {
+   "state": "NY",
+   "month": "2025-12",
+   "elp": 46,
+   "elp_oos": 45
+  },
+  {
+   "state": "NY",
+   "month": "2026-01",
+   "elp": 56,
+   "elp_oos": 56
+  },
+  {
+   "state": "NY",
+   "month": "2026-02",
+   "elp": 45,
+   "elp_oos": 45
+  },
+  {
+   "state": "NY",
+   "month": "2026-03",
+   "elp": 69,
+   "elp_oos": 69
+  },
+  {
+   "state": "NY",
+   "month": "2026-04",
+   "elp": 76,
+   "elp_oos": 76
+  },
+  {
+   "state": "NY",
+   "month": "2026-05",
+   "elp": 73,
+   "elp_oos": 73
+  },
+  {
+   "state": "NY",
+   "month": "2026-06",
+   "elp": 76,
+   "elp_oos": 76
+  },
+  {
+   "state": "NY",
+   "month": "2026-07",
+   "elp": 77,
+   "elp_oos": 77
+  },
+  {
+   "state": "NY",
+   "month": "2026-08",
+   "elp": 74,
+   "elp_oos": 74
+  },
+  {
+   "state": "NY",
+   "month": "2026-09",
+   "elp": 100,
+   "elp_oos": 99,
+   "border": 1
+  },
+  {
+   "state": "NY",
+   "month": "2026-10",
+   "elp": 88,
+   "elp_oos": 88
+  },
+  {
+   "state": "NY",
+   "month": "2026-11",
+   "elp": 59,
+   "elp_oos": 59
+  },
+  {
+   "state": "OH",
+   "month": "2024-12",
+   "elp": 1
+  },
+  {
+   "state": "OH",
+   "month": "2025-01",
+   "elp": 3
+  },
+  {
+   "state": "OH",
+   "month": "2025-02",
+   "elp": 2
+  },
+  {
+   "state": "OH",
+   "month": "2025-03",
+   "elp": 4
+  },
+  {
+   "state": "OH",
+   "month": "2025-04",
+   "elp": 2
+  },
+  {
+   "state": "OH",
+   "month": "2025-05",
+   "elp": 7
+  },
+  {
+   "state": "OH",
+   "month": "2025-06",
+   "elp": 5
+  },
+  {
+   "state": "OH",
+   "month": "2025-07",
+   "elp": 4,
+   "elp_oos": 4
+  },
+  {
+   "state": "OH",
+   "month": "2025-08",
+   "elp": 30,
+   "elp_oos": 30
+  },
+  {
+   "state": "OH",
+   "month": "2025-09",
+   "elp": 23,
+   "elp_oos": 23
+  },
+  {
+   "state": "OH",
+   "month": "2025-10",
+   "elp": 25,
+   "elp_oos": 25
+  },
+  {
+   "state": "OH",
+   "month": "2025-11",
+   "elp": 21,
+   "elp_oos": 21
+  },
+  {
+   "state": "OH",
+   "month": "2025-12",
+   "elp": 26,
+   "elp_oos": 26
+  },
+  {
+   "state": "OH",
+   "month": "2026-01",
+   "elp": 20,
+   "elp_oos": 20
+  },
+  {
+   "state": "OH",
+   "month": "2026-02",
+   "elp": 21,
+   "elp_oos": 21
+  },
+  {
+   "state": "OH",
+   "month": "2026-03",
+   "elp": 24,
+   "elp_oos": 24
+  },
+  {
+   "state": "OH",
+   "month": "2026-04",
+   "elp": 24,
+   "elp_oos": 24
+  },
+  {
+   "state": "OH",
+   "month": "2026-05",
+   "elp": 16,
+   "elp_oos": 16
+  },
+  {
+   "state": "OH",
+   "month": "2026-06",
+   "elp": 16,
+   "elp_oos": 16
+  },
+  {
+   "state": "OH",
+   "month": "2026-07",
+   "elp": 16,
+   "elp_oos": 16
+  },
+  {
+   "state": "OH",
+   "month": "2026-08",
+   "elp": 20,
+   "elp_oos": 20
+  },
+  {
+   "state": "OH",
+   "month": "2026-09",
+   "elp": 27,
+   "elp_oos": 27
+  },
+  {
+   "state": "OH",
+   "month": "2026-10",
+   "elp": 27,
+   "elp_oos": 27
+  },
+  {
+   "state": "OH",
+   "month": "2026-11",
+   "elp": 30,
+   "elp_oos": 30
+  },
+  {
+   "state": "OK",
+   "month": "2024-12",
+   "elp": 10
+  },
+  {
+   "state": "OK",
+   "month": "2025-02",
+   "elp": 6
+  },
+  {
+   "state": "OK",
+   "month": "2025-03",
+   "elp": 4
+  },
+  {
+   "state": "OK",
+   "month": "2025-04",
+   "elp": 8
+  },
+  {
+   "state": "OK",
+   "month": "2025-05",
+   "elp": 8
+  },
+  {
+   "state": "OK",
+   "month": "2025-06",
+   "elp": 5
+  },
+  {
+   "state": "OK",
+   "month": "2025-07",
+   "border": 1,
+   "elp": 33,
+   "elp_oos": 32
+  },
+  {
+   "state": "OK",
+   "month": "2025-08",
+   "elp": 44,
+   "elp_oos": 44
+  },
+  {
+   "state": "OK",
+   "month": "2025-09",
+   "elp": 38,
+   "elp_oos": 38
+  },
+  {
+   "state": "OK",
+   "month": "2025-10",
+   "elp": 28,
+   "elp_oos": 28
+  },
+  {
+   "state": "OK",
+   "month": "2025-11",
+   "elp": 26,
+   "elp_oos": 26
+  },
+  {
+   "state": "OK",
+   "month": "2025-12",
+   "elp": 24,
+   "elp_oos": 24
+  },
+  {
+   "state": "OK",
+   "month": "2026-01",
+   "elp": 18,
+   "elp_oos": 18
+  },
+  {
+   "state": "OK",
+   "month": "2026-02",
+   "elp": 24,
+   "elp_oos": 24
+  },
+  {
+   "state": "OK",
+   "month": "2026-03",
+   "elp": 23,
+   "elp_oos": 23
+  },
+  {
+   "state": "OK",
+   "month": "2026-04",
+   "elp": 26,
+   "elp_oos": 26
+  },
+  {
+   "state": "OK",
+   "month": "2026-05",
+   "elp": 20,
+   "elp_oos": 20
+  },
+  {
+   "state": "OK",
+   "month": "2026-06",
+   "elp": 13,
+   "elp_oos": 13
+  },
+  {
+   "state": "OK",
+   "month": "2026-07",
+   "elp": 14,
+   "elp_oos": 14
+  },
+  {
+   "state": "OK",
+   "month": "2026-08",
+   "elp": 24,
+   "elp_oos": 23
+  },
+  {
+   "state": "OK",
+   "month": "2026-09",
+   "elp": 12,
+   "elp_oos": 12
+  },
+  {
+   "state": "OK",
+   "month": "2026-10",
+   "elp": 29,
+   "elp_oos": 29
+  },
+  {
+   "state": "OK",
+   "month": "2026-11",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "OR",
+   "month": "2024-12",
+   "elp": 2
+  },
+  {
+   "state": "OR",
+   "month": "2025-01",
+   "elp": 2
+  },
+  {
+   "state": "OR",
+   "month": "2025-02",
+   "elp": 3
+  },
+  {
+   "state": "OR",
+   "month": "2025-03",
+   "elp": 4
+  },
+  {
+   "state": "OR",
+   "month": "2025-04",
+   "elp": 2
+  },
+  {
+   "state": "OR",
+   "month": "2025-05",
+   "elp": 4
+  },
+  {
+   "state": "OR",
+   "month": "2025-06",
+   "elp": 11,
+   "elp_oos": 7
+  },
+  {
+   "state": "OR",
+   "month": "2025-07",
+   "elp": 32,
+   "elp_oos": 32
+  },
+  {
+   "state": "OR",
+   "month": "2025-08",
+   "elp": 25,
+   "elp_oos": 25
+  },
+  {
+   "state": "OR",
+   "month": "2025-09",
+   "elp": 27,
+   "elp_oos": 27
+  },
+  {
+   "state": "OR",
+   "month": "2025-10",
+   "elp": 30,
+   "elp_oos": 30
+  },
+  {
+   "state": "OR",
+   "month": "2025-11",
+   "elp": 28,
+   "elp_oos": 28
+  },
+  {
+   "state": "OR",
+   "month": "2025-12",
+   "elp": 23,
+   "elp_oos": 23
+  },
+  {
+   "state": "OR",
+   "month": "2026-01",
+   "elp": 16,
+   "elp_oos": 16
+  },
+  {
+   "state": "OR",
+   "month": "2026-02",
+   "elp": 17,
+   "elp_oos": 17
+  },
+  {
+   "state": "OR",
+   "month": "2026-03",
+   "elp": 20,
+   "elp_oos": 20
+  },
+  {
+   "state": "OR",
+   "month": "2026-04",
+   "elp": 18,
+   "elp_oos": 18
+  },
+  {
+   "state": "OR",
+   "month": "2026-05",
+   "elp": 16,
+   "elp_oos": 16
+  },
+  {
+   "state": "OR",
+   "month": "2026-06",
+   "elp": 19,
+   "elp_oos": 19
+  },
+  {
+   "state": "OR",
+   "month": "2026-07",
+   "elp": 16,
+   "elp_oos": 16
+  },
+  {
+   "state": "OR",
+   "month": "2026-08",
+   "elp": 25,
+   "elp_oos": 25
+  },
+  {
+   "state": "OR",
+   "month": "2026-09",
+   "elp": 18,
+   "elp_oos": 18
+  },
+  {
+   "state": "OR",
+   "month": "2026-10",
+   "elp": 19,
+   "elp_oos": 19
+  },
+  {
+   "state": "OR",
+   "month": "2026-11",
+   "elp": 14,
+   "elp_oos": 14
+  },
+  {
+   "state": "PA",
+   "month": "2024-11",
+   "elp": 8
+  },
+  {
+   "state": "PA",
+   "month": "2024-12",
+   "elp": 43
+  },
+  {
+   "state": "PA",
+   "month": "2025-01",
+   "elp": 46
+  },
+  {
+   "state": "PA",
+   "month": "2025-02",
+   "elp": 34
+  },
+  {
+   "state": "PA",
+   "month": "2025-03",
+   "elp": 50
+  },
+  {
+   "state": "PA",
+   "month": "2025-04",
+   "elp": 63
+  },
+  {
+   "state": "PA",
+   "month": "2025-05",
+   "elp": 73
+  },
+  {
+   "state": "PA",
+   "month": "2025-06",
+   "elp": 47,
+   "elp_oos": 1
+  },
+  {
+   "state": "PA",
+   "month": "2025-07",
+   "elp": 67,
+   "elp_oos": 2,
+   "border": 2
+  },
+  {
+   "state": "PA",
+   "month": "2025-08",
+   "elp": 78,
+   "elp_oos": 36
+  },
+  {
+   "state": "PA",
+   "month": "2025-09",
+   "elp": 70,
+   "elp_oos": 67
+  },
+  {
+   "state": "PA",
+   "month": "2025-10",
+   "elp": 64,
+   "elp_oos": 64
+  },
+  {
+   "state": "PA",
+   "month": "2025-11",
+   "elp": 63,
+   "elp_oos": 61
+  },
+  {
+   "state": "PA",
+   "month": "2025-12",
+   "elp": 59,
+   "elp_oos": 59
+  },
+  {
+   "state": "PA",
+   "month": "2026-01",
+   "elp": 73,
+   "elp_oos": 73
+  },
+  {
+   "state": "PA",
+   "month": "2026-02",
+   "elp": 58,
+   "elp_oos": 57
+  },
+  {
+   "state": "PA",
+   "month": "2026-03",
+   "elp": 64,
+   "elp_oos": 62
+  },
+  {
+   "state": "PA",
+   "month": "2026-04",
+   "elp": 63,
+   "elp_oos": 63
+  },
+  {
+   "state": "PA",
+   "month": "2026-05",
+   "elp": 75,
+   "elp_oos": 75
+  },
+  {
+   "state": "PA",
+   "month": "2026-06",
+   "elp": 80,
+   "elp_oos": 80
+  },
+  {
+   "state": "PA",
+   "month": "2026-07",
+   "elp": 74,
+   "elp_oos": 74
+  },
+  {
+   "state": "PA",
+   "month": "2026-08",
+   "elp": 70,
+   "elp_oos": 70
+  },
+  {
+   "state": "PA",
+   "month": "2026-09",
+   "elp": 84,
+   "elp_oos": 84
+  },
+  {
+   "state": "PA",
+   "month": "2026-10",
+   "elp": 76,
+   "elp_oos": 76
+  },
+  {
+   "state": "PA",
+   "month": "2026-11",
+   "elp": 66,
+   "elp_oos": 66,
+   "border": 1
+  },
+  {
+   "state": "RI",
+   "month": "2025-01",
+   "elp": 2
+  },
+  {
+   "state": "RI",
+   "month": "2025-02",
+   "elp": 1
+  },
+  {
+   "state": "RI",
+   "month": "2025-04",
+   "elp": 2
+  },
+  {
+   "state": "RI",
+   "month": "2025-07",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "RI",
+   "month": "2025-08",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "RI",
+   "month": "2025-09",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "RI",
+   "month": "2025-10",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "RI",
+   "month": "2025-11",
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "RI",
+   "month": "2025-12",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "RI",
+   "month": "2026-01",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "RI",
+   "month": "2026-02",
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "RI",
+   "month": "2026-03",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "RI",
+   "month": "2026-04",
+   "elp": 4,
+   "elp_oos": 4
+  },
+  {
+   "state": "RI",
+   "month": "2026-05",
+   "elp": 4,
+   "elp_oos": 4
+  },
+  {
+   "state": "RI",
+   "month": "2026-06",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "RI",
+   "month": "2026-07",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "RI",
+   "month": "2026-08",
+   "elp": 4,
+   "elp_oos": 4
+  },
+  {
+   "state": "RI",
+   "month": "2026-09",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "RI",
+   "month": "2026-10",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "RI",
+   "month": "2026-11",
+   "elp": 6,
+   "elp_oos": 6
+  },
+  {
+   "state": "SC",
+   "month": "2024-12",
+   "elp": 10
+  },
+  {
+   "state": "SC",
+   "month": "2025-01",
+   "elp": 12
+  },
+  {
+   "state": "SC",
+   "month": "2025-02",
+   "elp": 21
+  },
+  {
+   "state": "SC",
+   "month": "2025-03",
+   "elp": 14
+  },
+  {
+   "state": "SC",
+   "month": "2025-04",
+   "elp": 16
+  },
+  {
+   "state": "SC",
+   "month": "2025-05",
+   "elp": 23
+  },
+  {
+   "state": "SC",
+   "month": "2025-06",
+   "elp": 21,
+   "elp_oos": 1
+  },
+  {
+   "state": "SC",
+   "month": "2025-07",
+   "elp": 19,
+   "elp_oos": 19
+  },
+  {
+   "state": "SC",
+   "month": "2025-08",
+   "elp": 13,
+   "elp_oos": 13
+  },
+  {
+   "state": "SC",
+   "month": "2025-09",
+   "elp": 23,
+   "elp_oos": 23
+  },
+  {
+   "state": "SC",
+   "month": "2025-10",
+   "elp": 24,
+   "elp_oos": 24
+  },
+  {
+   "state": "SC",
+   "month": "2025-11",
+   "elp": 19,
+   "elp_oos": 19,
+   "border": 1
+  },
+  {
+   "state": "SC",
+   "month": "2025-12",
+   "elp": 24,
+   "elp_oos": 24
+  },
+  {
+   "state": "SC",
+   "month": "2026-01",
+   "elp": 22,
+   "elp_oos": 22
+  },
+  {
+   "state": "SC",
+   "month": "2026-02",
+   "elp": 17,
+   "elp_oos": 17
+  },
+  {
+   "state": "SC",
+   "month": "2026-03",
+   "elp": 19,
+   "elp_oos": 19
+  },
+  {
+   "state": "SC",
+   "month": "2026-04",
+   "elp": 27,
+   "elp_oos": 27
+  },
+  {
+   "state": "SC",
+   "month": "2026-05",
+   "elp": 20,
+   "elp_oos": 20
+  },
+  {
+   "state": "SC",
+   "month": "2026-06",
+   "elp": 25,
+   "elp_oos": 25
+  },
+  {
+   "state": "SC",
+   "month": "2026-07",
+   "elp": 21,
+   "elp_oos": 21
+  },
+  {
+   "state": "SC",
+   "month": "2026-08",
+   "elp": 14,
+   "elp_oos": 14
+  },
+  {
+   "state": "SC",
+   "month": "2026-09",
+   "elp": 18,
+   "elp_oos": 18
+  },
+  {
+   "state": "SC",
+   "month": "2026-10",
+   "elp": 22,
+   "elp_oos": 22
+  },
+  {
+   "state": "SC",
+   "month": "2026-11",
+   "elp": 15,
+   "elp_oos": 15
+  },
+  {
+   "state": "SD",
+   "month": "2025-07",
+   "elp": 20,
+   "elp_oos": 20
+  },
+  {
+   "state": "SD",
+   "month": "2025-08",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "SD",
+   "month": "2025-09",
+   "elp": 12,
+   "elp_oos": 12
+  },
+  {
+   "state": "SD",
+   "month": "2025-10",
+   "elp": 13,
+   "elp_oos": 13
+  },
+  {
+   "state": "SD",
+   "month": "2025-11",
+   "elp": 17,
+   "elp_oos": 17
+  },
+  {
+   "state": "SD",
+   "month": "2025-12",
+   "elp": 15,
+   "elp_oos": 15
+  },
+  {
+   "state": "SD",
+   "month": "2026-01",
+   "elp": 16,
+   "elp_oos": 16
+  },
+  {
+   "state": "SD",
+   "month": "2026-02",
+   "elp": 15,
+   "elp_oos": 15
+  },
+  {
+   "state": "SD",
+   "month": "2026-03",
+   "elp": 14,
+   "elp_oos": 14
+  },
+  {
+   "state": "SD",
+   "month": "2026-04",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "SD",
+   "month": "2026-05",
+   "elp": 8,
+   "elp_oos": 8
+  },
+  {
+   "state": "SD",
+   "month": "2026-06",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "SD",
+   "month": "2026-07",
+   "elp": 9,
+   "elp_oos": 9
+  },
+  {
+   "state": "SD",
+   "month": "2026-08",
+   "elp": 8,
+   "elp_oos": 8
+  },
+  {
+   "state": "SD",
+   "month": "2026-09",
+   "elp": 15,
+   "elp_oos": 15
+  },
+  {
+   "state": "SD",
+   "month": "2026-10",
+   "elp": 11,
+   "elp_oos": 11
+  },
+  {
+   "state": "SD",
+   "month": "2026-11",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "TN",
+   "month": "2024-11",
+   "elp": 7
+  },
+  {
+   "state": "TN",
+   "month": "2024-12",
+   "elp": 31
+  },
+  {
+   "state": "TN",
+   "month": "2025-01",
+   "elp": 49
+  },
+  {
+   "state": "TN",
+   "month": "2025-02",
+   "elp": 44
+  },
+  {
+   "state": "TN",
+   "month": "2025-03",
+   "elp": 58
+  },
+  {
+   "state": "TN",
+   "month": "2025-04",
+   "elp": 60
+  },
+  {
+   "state": "TN",
+   "month": "2025-05",
+   "elp": 41
+  },
+  {
+   "state": "TN",
+   "month": "2025-06",
+   "elp": 52,
+   "elp_oos": 14
+  },
+  {
+   "state": "TN",
+   "month": "2025-07",
+   "elp": 71,
+   "elp_oos": 71,
+   "border": 1
+  },
+  {
+   "state": "TN",
+   "month": "2025-08",
+   "elp": 54,
+   "elp_oos": 53
+  },
+  {
+   "state": "TN",
+   "month": "2025-09",
+   "elp": 89,
+   "elp_oos": 89,
+   "border": 1
+  },
+  {
+   "state": "TN",
+   "month": "2025-10",
+   "elp": 68,
+   "elp_oos": 67,
+   "border": 2
+  },
+  {
+   "state": "TN",
+   "month": "2025-11",
+   "elp": 41,
+   "elp_oos": 41
+  },
+  {
+   "state": "TN",
+   "month": "2025-12",
+   "elp": 44,
+   "elp_oos": 43
+  },
+  {
+   "state": "TN",
+   "month": "2026-01",
+   "elp": 43,
+   "elp_oos": 42
+  },
+  {
+   "state": "TN",
+   "month": "2026-02",
+   "elp": 44,
+   "elp_oos": 44
+  },
+  {
+   "state": "TN",
+   "month": "2026-03",
+   "elp": 41,
+   "elp_oos": 40
+  },
+  {
+   "state": "TN",
+   "month": "2026-04",
+   "elp": 38,
+   "elp_oos": 38
+  },
+  {
+   "state": "TN",
+   "month": "2026-05",
+   "elp": 50,
+   "elp_oos": 50
+  },
+  {
+   "state": "TN",
+   "month": "2026-06",
+   "elp": 51,
+   "elp_oos": 50
+  },
+  {
+   "state": "TN",
+   "month": "2026-07",
+   "elp": 39,
+   "elp_oos": 39
+  },
+  {
+   "state": "TN",
+   "month": "2026-08",
+   "elp": 61,
+   "elp_oos": 61
+  },
+  {
+   "state": "TN",
+   "month": "2026-09",
+   "elp": 57,
+   "elp_oos": 56
+  },
+  {
+   "state": "TN",
+   "month": "2026-10",
+   "elp": 64,
+   "elp_oos": 64
+  },
+  {
+   "state": "TN",
+   "month": "2026-11",
+   "elp": 49,
+   "elp_oos": 49
+  },
+  {
+   "state": "TX",
+   "month": "2025-05",
+   "elp": 228,
+   "elp_oos": 1
+  },
+  {
+   "state": "TX",
+   "month": "2025-06",
+   "elp": 1444,
+   "elp_oos": 48,
+   "border": 682,
+   "border_oos": 12
+  },
+  {
+   "state": "TX",
+   "month": "2025-07",
+   "border": 3832,
+   "elp": 139,
+   "elp_oos": 116,
+   "border_oos": 58
+  },
+  {
+   "state": "TX",
+   "month": "2025-08",
+   "border": 3841,
+   "elp": 229,
+   "elp_oos": 105,
+   "border_oos": 3
+  },
+  {
+   "state": "TX",
+   "month": "2025-09",
+   "border": 3995,
+   "elp": 279,
+   "elp_oos": 147,
+   "border_oos": 1
+  },
+  {
+   "state": "TX",
+   "month": "2025-10",
+   "border": 4432,
+   "elp": 250,
+   "elp_oos": 160,
+   "border_oos": 1
+  },
+  {
+   "state": "TX",
+   "month": "2025-11",
+   "border": 3394,
+   "elp": 170,
+   "elp_oos": 154
+  },
+  {
+   "state": "TX",
+   "month": "2025-12",
+   "border": 3850,
+   "elp": 294,
+   "elp_oos": 266,
+   "border_oos": 6
+  },
+  {
+   "state": "TX",
+   "month": "2026-01",
+   "border": 4160,
+   "elp": 401,
+   "elp_oos": 351,
+   "border_oos": 1
+  },
+  {
+   "state": "TX",
+   "month": "2026-02",
+   "border": 3925,
+   "elp": 450,
+   "elp_oos": 429,
+   "border_oos": 4
+  },
+  {
+   "state": "TX",
+   "month": "2026-03",
+   "border": 4239,
+   "elp": 426,
+   "elp_oos": 396,
+   "border_oos": 2
+  },
+  {
+   "state": "TX",
+   "month": "2026-04",
+   "border": 4227,
+   "elp": 463,
+   "elp_oos": 438,
+   "border_oos": 4
+  },
+  {
+   "state": "TX",
+   "month": "2026-05",
+   "border": 4095,
+   "elp": 430,
+   "elp_oos": 399,
+   "border_oos": 10
+  },
+  {
+   "state": "TX",
+   "month": "2026-06",
+   "border": 3925,
+   "elp": 463,
+   "elp_oos": 431,
+   "border_oos": 8
+  },
+  {
+   "state": "TX",
+   "month": "2026-07",
+   "border": 4760,
+   "elp": 506,
+   "elp_oos": 474,
+   "border_oos": 9
+  },
+  {
+   "state": "TX",
+   "month": "2026-08",
+   "border": 2940,
+   "elp": 172,
+   "elp_oos": 154,
+   "border_oos": 3
+  },
+  {
+   "state": "TX",
+   "month": "2026-09",
+   "border": 1765,
+   "elp": 104,
+   "elp_oos": 97
+  },
+  {
+   "state": "TX",
+   "month": "2026-10",
+   "border": 1649,
+   "elp": 88,
+   "elp_oos": 83
+  },
+  {
+   "state": "TX",
+   "month": "2026-11",
+   "border": 1332,
+   "elp": 33,
+   "elp_oos": 32
+  },
+  {
+   "state": "UT",
+   "month": "2025-04",
+   "elp": 1
+  },
+  {
+   "state": "UT",
+   "month": "2025-05",
+   "elp": 23
+  },
+  {
+   "state": "UT",
+   "month": "2025-06",
+   "elp": 34,
+   "elp_oos": 4
+  },
+  {
+   "state": "UT",
+   "month": "2025-07",
+   "elp": 45,
+   "elp_oos": 45
+  },
+  {
+   "state": "UT",
+   "month": "2025-08",
+   "elp": 35,
+   "elp_oos": 35
+  },
+  {
+   "state": "UT",
+   "month": "2025-09",
+   "elp": 44,
+   "elp_oos": 44
+  },
+  {
+   "state": "UT",
+   "month": "2025-10",
+   "elp": 40,
+   "elp_oos": 40
+  },
+  {
+   "state": "UT",
+   "month": "2025-11",
+   "elp": 27,
+   "elp_oos": 27
+  },
+  {
+   "state": "UT",
+   "month": "2025-12",
+   "elp": 17,
+   "elp_oos": 17
+  },
+  {
+   "state": "UT",
+   "month": "2026-01",
+   "elp": 23,
+   "elp_oos": 23
+  },
+  {
+   "state": "UT",
+   "month": "2026-02",
+   "elp": 22,
+   "elp_oos": 22
+  },
+  {
+   "state": "UT",
+   "month": "2026-03",
+   "elp": 26,
+   "elp_oos": 26
+  },
+  {
+   "state": "UT",
+   "month": "2026-04",
+   "elp": 34,
+   "elp_oos": 34
+  },
+  {
+   "state": "UT",
+   "month": "2026-05",
+   "elp": 23,
+   "elp_oos": 23
+  },
+  {
+   "state": "UT",
+   "month": "2026-06",
+   "elp": 43,
+   "elp_oos": 43,
+   "border": 1
+  },
+  {
+   "state": "UT",
+   "month": "2026-07",
+   "elp": 32,
+   "elp_oos": 32
+  },
+  {
+   "state": "UT",
+   "month": "2026-08",
+   "elp": 33,
+   "elp_oos": 33
+  },
+  {
+   "state": "UT",
+   "month": "2026-09",
+   "elp": 30,
+   "elp_oos": 30
+  },
+  {
+   "state": "UT",
+   "month": "2026-10",
+   "elp": 17,
+   "elp_oos": 17
+  },
+  {
+   "state": "UT",
+   "month": "2026-11",
+   "elp": 28,
+   "elp_oos": 28
+  },
+  {
+   "state": "VA",
+   "month": "2024-12",
+   "elp": 9
+  },
+  {
+   "state": "VA",
+   "month": "2025-01",
+   "elp": 12
+  },
+  {
+   "state": "VA",
+   "month": "2025-02",
+   "elp": 13
+  },
+  {
+   "state": "VA",
+   "month": "2025-03",
+   "elp": 20
+  },
+  {
+   "state": "VA",
+   "month": "2025-04",
+   "elp": 18
+  },
+  {
+   "state": "VA",
+   "month": "2025-05",
+   "elp": 14
+  },
+  {
+   "state": "VA",
+   "month": "2025-06",
+   "elp": 18,
+   "elp_oos": 3
+  },
+  {
+   "state": "VA",
+   "month": "2025-07",
+   "elp": 21,
+   "elp_oos": 21
+  },
+  {
+   "state": "VA",
+   "month": "2025-08",
+   "elp": 18,
+   "elp_oos": 17
+  },
+  {
+   "state": "VA",
+   "month": "2025-09",
+   "elp": 20,
+   "elp_oos": 20
+  },
+  {
+   "state": "VA",
+   "month": "2025-10",
+   "elp": 17,
+   "elp_oos": 17
+  },
+  {
+   "state": "VA",
+   "month": "2025-11",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "VA",
+   "month": "2025-12",
+   "elp": 14,
+   "elp_oos": 14
+  },
+  {
+   "state": "VA",
+   "month": "2026-01",
+   "elp": 21,
+   "elp_oos": 21
+  },
+  {
+   "state": "VA",
+   "month": "2026-02",
+   "elp": 18,
+   "elp_oos": 17
+  },
+  {
+   "state": "VA",
+   "month": "2026-03",
+   "elp": 18,
+   "elp_oos": 18
+  },
+  {
+   "state": "VA",
+   "month": "2026-04",
+   "elp": 25,
+   "elp_oos": 25
+  },
+  {
+   "state": "VA",
+   "month": "2026-05",
+   "elp": 14,
+   "elp_oos": 14
+  },
+  {
+   "state": "VA",
+   "month": "2026-06",
+   "elp": 27,
+   "elp_oos": 27
+  },
+  {
+   "state": "VA",
+   "month": "2026-07",
+   "elp": 19,
+   "elp_oos": 19
+  },
+  {
+   "state": "VA",
+   "month": "2026-08",
+   "elp": 22,
+   "elp_oos": 22
+  },
+  {
+   "state": "VA",
+   "month": "2026-09",
+   "elp": 24,
+   "elp_oos": 24,
+   "border": 1
+  },
+  {
+   "state": "VA",
+   "month": "2026-10",
+   "elp": 14,
+   "elp_oos": 14
+  },
+  {
+   "state": "VA",
+   "month": "2026-11",
+   "elp": 19,
+   "elp_oos": 19
+  },
+  {
+   "state": "VI",
+   "month": "2026-01",
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "VT",
+   "month": "2024-12",
+   "elp": 3
+  },
+  {
+   "state": "VT",
+   "month": "2025-01",
+   "elp": 3
+  },
+  {
+   "state": "VT",
+   "month": "2025-02",
+   "elp": 2
+  },
+  {
+   "state": "VT",
+   "month": "2025-03",
+   "elp": 1
+  },
+  {
+   "state": "VT",
+   "month": "2025-04",
+   "elp": 10
+  },
+  {
+   "state": "VT",
+   "month": "2025-05",
+   "elp": 6
+  },
+  {
+   "state": "VT",
+   "month": "2025-06",
+   "elp": 4
+  },
+  {
+   "state": "VT",
+   "month": "2025-07",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "VT",
+   "month": "2025-08",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "VT",
+   "month": "2025-09",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "VT",
+   "month": "2025-10",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "VT",
+   "month": "2025-11",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "VT",
+   "month": "2025-12",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "VT",
+   "month": "2026-01",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "VT",
+   "month": "2026-03",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "VT",
+   "month": "2026-04",
+   "elp": 2,
+   "elp_oos": 2
+  },
+  {
+   "state": "VT",
+   "month": "2026-05",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "VT",
+   "month": "2026-06",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "VT",
+   "month": "2026-07",
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "VT",
+   "month": "2026-08",
+   "elp": 4,
+   "elp_oos": 4
+  },
+  {
+   "state": "VT",
+   "month": "2026-09",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "WA",
+   "month": "2024-12",
+   "elp": 17
+  },
+  {
+   "state": "WA",
+   "month": "2025-01",
+   "elp": 25
+  },
+  {
+   "state": "WA",
+   "month": "2025-02",
+   "elp": 14
+  },
+  {
+   "state": "WA",
+   "month": "2025-03",
+   "elp": 11
+  },
+  {
+   "state": "WA",
+   "month": "2025-04",
+   "elp": 8
+  },
+  {
+   "state": "WA",
+   "month": "2025-05",
+   "elp": 14
+  },
+  {
+   "state": "WA",
+   "month": "2025-06",
+   "elp": 9,
+   "elp_oos": 1,
+   "border": 1
+  },
+  {
+   "state": "WA",
+   "month": "2025-07",
+   "border": 1
+  },
+  {
+   "state": "WA",
+   "month": "2025-08",
+   "elp": 1,
+   "elp_oos": 1
+  },
+  {
+   "state": "WA",
+   "month": "2025-09",
+   "elp": 4,
+   "elp_oos": 4
+  },
+  {
+   "state": "WA",
+   "month": "2025-10",
+   "elp": 53,
+   "elp_oos": 53
+  },
+  {
+   "state": "WA",
+   "month": "2025-11",
+   "elp": 38,
+   "elp_oos": 38,
+   "border": 1
+  },
+  {
+   "state": "WA",
+   "month": "2025-12",
+   "elp": 35,
+   "elp_oos": 35
+  },
+  {
+   "state": "WA",
+   "month": "2026-01",
+   "elp": 26,
+   "elp_oos": 26
+  },
+  {
+   "state": "WA",
+   "month": "2026-02",
+   "elp": 54,
+   "elp_oos": 54
+  },
+  {
+   "state": "WA",
+   "month": "2026-03",
+   "elp": 43,
+   "elp_oos": 43
+  },
+  {
+   "state": "WA",
+   "month": "2026-04",
+   "elp": 24,
+   "elp_oos": 24
+  },
+  {
+   "state": "WA",
+   "month": "2026-05",
+   "elp": 37,
+   "elp_oos": 37
+  },
+  {
+   "state": "WA",
+   "month": "2026-06",
+   "elp": 39,
+   "elp_oos": 39
+  },
+  {
+   "state": "WA",
+   "month": "2026-07",
+   "elp": 24,
+   "elp_oos": 24
+  },
+  {
+   "state": "WA",
+   "month": "2026-08",
+   "elp": 28,
+   "elp_oos": 28
+  },
+  {
+   "state": "WA",
+   "month": "2026-09",
+   "elp": 39,
+   "elp_oos": 39
+  },
+  {
+   "state": "WA",
+   "month": "2026-10",
+   "elp": 42,
+   "elp_oos": 42
+  },
+  {
+   "state": "WA",
+   "month": "2026-11",
+   "elp": 35,
+   "elp_oos": 35
+  },
+  {
+   "state": "WI",
+   "month": "2025-05",
+   "elp": 3
+  },
+  {
+   "state": "WI",
+   "month": "2025-06",
+   "elp": 6,
+   "elp_oos": 2
+  },
+  {
+   "state": "WI",
+   "month": "2025-07",
+   "elp": 12,
+   "elp_oos": 12
+  },
+  {
+   "state": "WI",
+   "month": "2025-08",
+   "elp": 9,
+   "elp_oos": 9
+  },
+  {
+   "state": "WI",
+   "month": "2025-09",
+   "elp": 18,
+   "elp_oos": 18
+  },
+  {
+   "state": "WI",
+   "month": "2025-10",
+   "elp": 16,
+   "elp_oos": 16
+  },
+  {
+   "state": "WI",
+   "month": "2025-11",
+   "elp": 7,
+   "elp_oos": 7
+  },
+  {
+   "state": "WI",
+   "month": "2025-12",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "WI",
+   "month": "2026-01",
+   "elp": 11,
+   "elp_oos": 11
+  },
+  {
+   "state": "WI",
+   "month": "2026-02",
+   "elp": 17,
+   "elp_oos": 17
+  },
+  {
+   "state": "WI",
+   "month": "2026-03",
+   "elp": 5,
+   "elp_oos": 5
+  },
+  {
+   "state": "WI",
+   "month": "2026-04",
+   "elp": 8,
+   "elp_oos": 8
+  },
+  {
+   "state": "WI",
+   "month": "2026-05",
+   "elp": 13,
+   "elp_oos": 13
+  },
+  {
+   "state": "WI",
+   "month": "2026-06",
+   "elp": 14,
+   "elp_oos": 14
+  },
+  {
+   "state": "WI",
+   "month": "2026-07",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "WI",
+   "month": "2026-08",
+   "elp": 13,
+   "elp_oos": 13
+  },
+  {
+   "state": "WI",
+   "month": "2026-09",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "WI",
+   "month": "2026-10",
+   "elp": 13,
+   "elp_oos": 13
+  },
+  {
+   "state": "WI",
+   "month": "2026-11",
+   "elp": 9,
+   "elp_oos": 9
+  },
+  {
+   "state": "WV",
+   "month": "2024-12",
+   "elp": 1
+  },
+  {
+   "state": "WV",
+   "month": "2025-01",
+   "elp": 2
+  },
+  {
+   "state": "WV",
+   "month": "2025-02",
+   "elp": 1
+  },
+  {
+   "state": "WV",
+   "month": "2025-03",
+   "elp": 2
+  },
+  {
+   "state": "WV",
+   "month": "2025-04",
+   "elp": 2
+  },
+  {
+   "state": "WV",
+   "month": "2025-05",
+   "elp": 2
+  },
+  {
+   "state": "WV",
+   "month": "2025-06",
+   "elp": 3,
+   "elp_oos": 1
+  },
+  {
+   "state": "WV",
+   "month": "2025-07",
+   "elp": 6,
+   "elp_oos": 6
+  },
+  {
+   "state": "WV",
+   "month": "2025-08",
+   "elp": 9,
+   "elp_oos": 9
+  },
+  {
+   "state": "WV",
+   "month": "2025-09",
+   "elp": 12,
+   "elp_oos": 12
+  },
+  {
+   "state": "WV",
+   "month": "2025-10",
+   "elp": 12,
+   "elp_oos": 12
+  },
+  {
+   "state": "WV",
+   "month": "2025-11",
+   "elp": 8,
+   "elp_oos": 8
+  },
+  {
+   "state": "WV",
+   "month": "2025-12",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "WV",
+   "month": "2026-01",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "WV",
+   "month": "2026-02",
+   "elp": 3,
+   "elp_oos": 3
+  },
+  {
+   "state": "WV",
+   "month": "2026-03",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "WV",
+   "month": "2026-04",
+   "elp": 11,
+   "elp_oos": 11
+  },
+  {
+   "state": "WV",
+   "month": "2026-05",
+   "elp": 6,
+   "elp_oos": 6
+  },
+  {
+   "state": "WV",
+   "month": "2026-06",
+   "elp": 8,
+   "elp_oos": 8
+  },
+  {
+   "state": "WV",
+   "month": "2026-07",
+   "elp": 10,
+   "elp_oos": 10
+  },
+  {
+   "state": "WV",
+   "month": "2026-08",
+   "elp": 13,
+   "elp_oos": 13
+  },
+  {
+   "state": "WV",
+   "month": "2026-09",
+   "elp": 13,
+   "elp_oos": 13
+  },
+  {
+   "state": "WV",
+   "month": "2026-10",
+   "elp": 9,
+   "elp_oos": 9
+  },
+  {
+   "state": "WV",
+   "month": "2026-11",
+   "elp": 6,
+   "elp_oos": 6
+  },
+  {
+   "state": "WY",
+   "month": "2024-11",
+   "elp": 2
+  },
+  {
+   "state": "WY",
+   "month": "2024-12",
+   "elp": 15
+  },
+  {
+   "state": "WY",
+   "month": "2025-01",
+   "elp": 14
+  },
+  {
+   "state": "WY",
+   "month": "2025-02",
+   "elp": 20
+  },
+  {
+   "state": "WY",
+   "month": "2025-03",
+   "elp": 35
+  },
+  {
+   "state": "WY",
+   "month": "2025-04",
+   "elp": 25
+  },
+  {
+   "state": "WY",
+   "month": "2025-05",
+   "elp": 37
+  },
+  {
+   "state": "WY",
+   "month": "2025-06",
+   "elp": 40,
+   "elp_oos": 17
+  },
+  {
+   "state": "WY",
+   "month": "2025-07",
+   "elp": 117,
+   "elp_oos": 115
+  },
+  {
+   "state": "WY",
+   "month": "2025-08",
+   "elp": 114,
+   "elp_oos": 114
+  },
+  {
+   "state": "WY",
+   "month": "2025-09",
+   "elp": 110,
+   "elp_oos": 110
+  },
+  {
+   "state": "WY",
+   "month": "2025-10",
+   "elp": 60,
+   "elp_oos": 60
+  },
+  {
+   "state": "WY",
+   "month": "2025-11",
+   "elp": 71,
+   "elp_oos": 71
+  },
+  {
+   "state": "WY",
+   "month": "2025-12",
+   "elp": 59,
+   "elp_oos": 59
+  },
+  {
+   "state": "WY",
+   "month": "2026-01",
+   "elp": 47,
+   "elp_oos": 47
+  },
+  {
+   "state": "WY",
+   "month": "2026-02",
+   "elp": 36,
+   "elp_oos": 36
+  },
+  {
+   "state": "WY",
+   "month": "2026-03",
+   "elp": 36,
+   "elp_oos": 36
+  },
+  {
+   "state": "WY",
+   "month": "2026-04",
+   "elp": 35,
+   "elp_oos": 35
+  },
+  {
+   "state": "WY",
+   "month": "2026-05",
+   "elp": 27,
+   "elp_oos": 27
+  },
+  {
+   "state": "WY",
+   "month": "2026-06",
+   "elp": 39,
+   "elp_oos": 39
+  },
+  {
+   "state": "WY",
+   "month": "2026-07",
+   "elp": 22,
+   "elp_oos": 22
+  },
+  {
+   "state": "WY",
+   "month": "2026-08",
+   "elp": 39,
+   "elp_oos": 37
+  },
+  {
+   "state": "WY",
+   "month": "2026-09",
+   "elp": 44,
+   "elp_oos": 44
+  },
+  {
+   "state": "WY",
+   "month": "2026-10",
+   "elp": 30,
+   "elp_oos": 30
+  },
+  {
+   "state": "WY",
+   "month": "2026-11",
+   "elp": 27,
+   "elp_oos": 27
+  }
+ ]
+}
