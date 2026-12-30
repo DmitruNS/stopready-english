@@ -129,6 +129,18 @@ function drawHome() {
   else if (nalog.status === "ok" && d.proba_iskoriscena) sub.textContent = t("home.cta.start.used");
   else sub.textContent = t("home.cta.start.free");
   renderPlans($("home-plans"));
+  drawArt();
+}
+
+/** Пример разбора в герое: подписи языка страницы, объяснение на языке разбора (ru или es, как у шлюза).
+ *  Если язык разбора не совпадает с языком страницы (EN), объяснение несёт метку своего языка (решение cv_boss_383 30.12). */
+function drawArt() {
+  const rl = getLang() === "ru" ? "ru" : "es";
+  $("art-why").lang = rl;
+  $("art-why-t").textContent = t("home.art.why");
+  const mark = $("art-why-l");
+  mark.textContent = rl.toUpperCase();
+  mark.hidden = rl === getLang();
 }
 
 function drawHeader() {

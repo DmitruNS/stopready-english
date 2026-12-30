@@ -122,7 +122,6 @@ export function mount(root, app) {
           "data-idx": idx,
           onclick: () => pick(idx),
         },
-        h("span", { class: "opt-l", "aria-hidden": "true" }, "ABCD"[idx]),
         h("span", { class: "opt-t" }, o.en),
       ),
     );

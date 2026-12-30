@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>English proficiency violations at roadside inspections, by state | StopReady English</title>
 <meta name="description" content="English language proficiency violations at US roadside inspections by state and month, Nov 2024 to Nov 2026, from FMCSA open data: 37,656 violations, 30,325 out of service.">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#f3efe6">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://stop.crewzo.dev/data/">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -57,8 +57,8 @@
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="../" aria-label="StopReady English">
-      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1d4ed8"/><path d="M7 9.5A3.5 3.5 0 0110.5 6h11A3.5 3.5 0 0125 9.5v7a3.5 3.5 0 01-3.5 3.5H15l-5 4.5V20h-.5A3.5 3.5 0 016 16.5z" fill="#fff"/><path d="M11.5 13.2l3 3 6-6" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span>StopReady <b>English</b></span>
+      <svg class="brand-mark" viewBox="0 0 20 20" aria-hidden="true"><rect width="20" height="20" rx="4" fill="#ff4a1c"/></svg>
+      <span>StopReady English</span>
     </a>
   </div>
 </header>
@@ -66,11 +66,7 @@
 <h1>English proficiency violations at roadside inspections</h1>
 <p class="lede">Violations of the English language requirement for truck drivers (49 CFR 391.11(b)(2)) recorded at US roadside inspections, by state and month, Nov 2024 to Nov 2026.</p>
 
-<div class="stats">
-  <div class="stat"><b>37,656</b><span>violations</span></div>
-  <div class="stat"><b>30,325</b><span>of them with the driver put out of service</span></div>
-  <div class="stat"><b>72,048</b><span>border zone violations, counted apart (144 out of service)</span></div>
-</div>
+<p class="totals"><b class="tot">37,656</b> violations, <b class="tot">30,325</b> of them with the driver put out of service. Border zone violations are counted separately: <b class="tot">72,048</b> (144 out of service). Source: <a href="#about-data">FMCSA open data</a>.</p>
 
 <section aria-labelledby="by-month">
 <h2 id="by-month">By month</h2>
@@ -99,7 +95,7 @@
 <li><code>39111B2</code> the driver cannot read or speak English well enough to respond to official inquiries</li>
 </ul>
 <p>Out-of-service orders rise from late June 2025: from 25 June 2025 the North American Standard Out-of-Service Criteria made this violation one that puts the driver out of service (<a href="https://www.federalregister.gov/documents/2026/08/10/2026-16288/english-language-proficiency-out-of-service-criteria">FMCSA, Federal Register, 10 August 2026</a>).</p>
-<p>Border zone violations (code <code>39111B2Z</code>) are shown apart: in the border zone they rarely lead to an out-of-service order.</p>
+<p>Border zone violations (code <code>39111B2Z</code>) are shown separately: in the border zone they rarely lead to an out-of-service order.</p>
 <p>State is where the inspection took place. 2,688 of the 37,656 violations were recorded by federal (FMCSA) inspectors; they are counted in the state of the inspection too.</p>
 <p>The source files hold the inspections FMCSA used for its monthly Safety Measurement System, so the first and last months (marked *) are partial.</p>
 <p class="muted">Source: FMCSA, <a href="https://data.transportation.gov/d/8mt8-2mdr">SMS Input - Violation</a> and <a href="https://data.transportation.gov/d/rbkj-cgst">SMS Input - Inspection</a>, data.transportation.gov, accessed 30 December 2026. Download: <a href="elp.json">elp.json</a> (counts by state and month).</p>

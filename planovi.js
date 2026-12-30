@@ -33,15 +33,13 @@ async function openCheckout(planId, btn, err) {
 export function renderPlans(host) {
   clear(host);
   for (const p of [PLANS.nedelja, PLANS.mesec]) {
-    const best = p.id === "mesec";
     const err = h("p", { class: "err", role: "alert", hidden: true });
-    const btn = h("button", { class: "btn btn-primary btn-wide", type: "button", "data-plan": p.id }, t("plan.cta"));
+    const btn = h("button", { class: "btn btn-secondary btn-wide", type: "button", "data-plan": p.id }, t("plan.cta"));
     btn.addEventListener("click", () => openCheckout(p.id, btn, err));
     host.append(
       h(
         "article",
-        { class: `plan${best ? " best" : ""}`, "data-plan-card": p.id },
-        best ? h("span", { class: "badge" }, t("plan.badge")) : null,
+        { class: "plan", "data-plan-card": p.id },
         h("h3", {}, t(p.id === "mesec" ? "plan.month.name" : "plan.week.name")),
         h("p", { class: "price" }, h("span", { class: "amt" }, `$${p.price}`), h("span", { class: "per" }, t(`plan.per.${p.per}`))),
         h("p", { class: "trial" }, t("plan.trial")),
