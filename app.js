@@ -1,12 +1,12 @@
 // Точка входа: маршруты (hash), главная, язык, диалоги, запуск тренировки. Данные только через api.js (шлюз).
-import { clear, h, say } from "./dom.js?v=ec8a06c";
-import { detectLang, getLang, LANGS, onLang, setLang, t } from "./i18n.js?v=ec8a06c";
-import { renderPlans } from "./planovi.js?v=ec8a06c";
-import { Razgovor } from "./razgovor.js?v=ec8a06c";
-import { askConsent } from "./saglasnost.js?v=ec8a06c";
-import { hasAccess, knownRefusal, loadNalog, nalog, onNalog } from "./stanje.js?v=ec8a06c";
-import { store } from "./storage.js?v=ec8a06c";
-import { createContext, voiceSupported } from "./zvuk.js?v=ec8a06c";
+import { clear, h, say } from "./dom.js?v=7271a8e";
+import { detectLang, getLang, LANGS, onLang, setLang, t } from "./i18n.js?v=7271a8e";
+import { renderPlans } from "./planovi.js?v=7271a8e";
+import { Razgovor } from "./razgovor.js?v=7271a8e";
+import { askConsent } from "./saglasnost.js?v=7271a8e";
+import { hasAccess, knownRefusal, loadNalog, nalog, onNalog } from "./stanje.js?v=7271a8e";
+import { store } from "./storage.js?v=7271a8e";
+import { createContext, voiceSupported } from "./zvuk.js?v=7271a8e";
 
 const $ = (id) => document.getElementById(id);
 const home = $("screen-home");
@@ -71,11 +71,11 @@ function goto(p) {
 }
 
 const SCREENS = {
-  znaki: () => import("./znaki.js?v=ec8a06c"),
-  razgovor: () => import("./ekran_razgovor.js?v=ec8a06c"),
-  razbor: () => import("./razbor.js?v=ec8a06c"),
-  podpiska: () => import("./pretplata.js?v=ec8a06c"),
-  "posle-oplate": () => import("./pretplata.js?v=ec8a06c"),
+  znaki: () => import("./znaki.js?v=7271a8e"),
+  razgovor: () => import("./ekran_razgovor.js?v=7271a8e"),
+  razbor: () => import("./razbor.js?v=7271a8e"),
+  podpiska: () => import("./pretplata.js?v=7271a8e"),
+  "posle-oplate": () => import("./pretplata.js?v=7271a8e"),
 };
 const TITLES = { home: "title.home", znaki: "title.signs", razgovor: "title.talk", razbor: "title.review", podpiska: "title.plan", "posle-oplate": "title.plan" };
 

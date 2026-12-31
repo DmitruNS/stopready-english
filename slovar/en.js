@@ -104,6 +104,8 @@ export default {
   "talk.nomic.text": "Connect a microphone or a headset and try again.",
   "talk.busy.title": "The microphone is busy",
   "talk.busy.text": "Another app is using the microphone, or it is turned off in the system. End the call or close the app that uses the microphone, then try again.",
+  "talk.micerr.title": "The microphone didn't start",
+  "talk.micerr.text": "The stop is paused. Try again or end the stop.",
   "talk.unsupported.title": "This browser cannot record voice",
   "talk.unsupported.text": "Update Chrome or Safari, or open this page in another browser. The signs quiz still works.",
   "talk.lost.title": "The connection was lost",

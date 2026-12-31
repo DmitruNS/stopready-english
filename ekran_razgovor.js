@@ -1,8 +1,8 @@
 // Экран разговора: крупная фраза инспектора, распознанная реплика водителя, знак, остаток времени, «Закончить».
-import { clear, fmtTime, h, icon, say } from "./dom.js?v=ec8a06c";
-import { getLang, onLang, t } from "./i18n.js?v=ec8a06c";
-import { renderRefusal } from "./odbijanje.js?v=ec8a06c";
-import { loadSigns } from "./znaki.js?v=ec8a06c";
+import { clear, fmtTime, h, icon, say } from "./dom.js?v=7271a8e";
+import { getLang, onLang, t } from "./i18n.js?v=7271a8e";
+import { renderRefusal } from "./odbijanje.js?v=7271a8e";
+import { loadSigns } from "./znaki.js?v=7271a8e";
 
 export function mount(root, app) {
   const pending = app.takePending();
@@ -40,6 +40,7 @@ export function mount(root, app) {
   let alive = true;
   let micOff = false; // пауза «не слышу микрофон» (design AD-13): часы стоят, экран с «Продолжить»
   let frozenS = null; // остаток секунд на момент паузы
+  let micErr = null; // ошибка микрофона при «Продолжить» посреди круга (denied | nomic | busy | other): круг на паузе
   let micKey = "talk.micoff"; // ступень паузы (AD-13): micoff - звука нет вовсе, noanswer - звучал, весь ход тишина
   let hint = false; // мягкая подсказка: звук идёт, речи нет два хода подряд
 
@@ -113,7 +114,7 @@ export function mount(root, app) {
     clear(root).append(node);
   }
 
-  function stateCard(kind, actions = []) {
+  function stateCard(kind, actions = [], fine = null) {
     const heading = {
       mic: t("talk.mic.title"),
       connecting: t("talk.connecting"),
@@ -121,6 +122,7 @@ export function mount(root, app) {
       nomic: t("talk.nomic.title"),
       busy: t("talk.busy.title"),
       other: t("talk.error.title"),
+      micerr: t("talk.micerr.title"),
       ending: t("talk.ending"),
     }[kind];
     const text = {
@@ -128,15 +130,19 @@ export function mount(root, app) {
       denied: t("talk.denied.text"),
       nomic: t("talk.nomic.text"),
       busy: t("talk.busy.text"),
+      micerr: t("talk.micerr.text"),
     }[kind];
-    const busy = kind === "mic" || kind === "connecting" || kind === "ending";
+    const zhdem = kind === "mic" || kind === "connecting" || kind === "ending";
     return h(
       "div",
-      { class: "state-card", role: busy ? "status" : "alert", "data-state": kind },
-      busy ? h("div", { class: "skel skel-sign small" }) : icon(["denied", "nomic", "busy"].includes(kind) ? "mic" : "alert"),
+      { class: "state-card", role: zhdem ? "status" : "alert", "data-state": kind },
+      zhdem
+        ? h("div", { class: "skel skel-sign small" })
+        : icon(["denied", "nomic", "busy", "micerr"].includes(kind) ? "mic" : "alert"),
       h("h1", { id: "screen-h1", tabindex: "-1" }, heading),
       text ? h("p", {}, text) : null,
-      busy ? h("div", { class: "skel skel-line" }) : null,
+      fine ? h("p", { class: "fine" }, fine) : null,
+      zhdem ? h("div", { class: "skel skel-line" }) : null,
       actions.length ? h("div", { class: "actions" }, actions) : null,
     );
   }
@@ -158,13 +164,24 @@ export function mount(root, app) {
     );
   }
 
+  /** Ошибка микрофона при «Продолжить» посреди круга: тот же круг на паузе, «Повторить» снова открывает микрофон. */
+  function micErrCard() {
+    const again = h("button", { class: "btn btn-primary btn-wide", type: "button", "data-act": "mic-retry", onclick: () => {
+      again.disabled = true;
+      razgovor.resume();
+    } }, t("common.retry"));
+    const end = h("button", { class: "btn btn-secondary btn-wide", type: "button", "data-act": "end", onclick: () => razgovor.end() }, t("talk.end"));
+    const fine = frozenS !== null ? t("talk.micoff.left", { time: fmtTime(frozenS) }) : null;
+    return stateCard(micErr === "other" ? "micerr" : micErr, [again, end], fine);
+  }
+
   const retryBtn = () => h("button", { class: "btn btn-primary btn-wide", type: "button", onclick: () => app.startPractice() }, t("common.retry"));
   const homeBtn = () => h("a", { class: "btn btn-secondary btn-wide", href: "#/" }, t("common.home"));
 
   function render() {
     if (!alive) return;
     if (status === "live" && micOff) {
-      setView(micOffCard());
+      setView(micErr ? micErrCard() : micOffCard());
       document.getElementById("screen-h1")?.focus({ preventScroll: true });
       return;
     }
@@ -227,6 +244,7 @@ export function mount(root, app) {
       draw();
     })
     .on("mic", (m) => {
+      micErr = null;
       if (m.stanje === "tiho") {
         micOff = true;
         frozenS = deadline !== null ? Math.max(0, (deadline - Date.now()) / 1000) : null;
@@ -238,6 +256,11 @@ export function mount(root, app) {
         hint = false;
         if (typeof m.ostatak_s === "number") deadline = Date.now() + m.ostatak_s * 1000;
       }
+      render();
+    })
+    .on("micError", (kind) => {
+      micErr = kind;
+      say(t(`talk.${kind === "other" ? "micerr" : kind}.title`));
       render();
     })
     .on("podskazka", () => {

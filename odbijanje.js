@@ -1,7 +1,7 @@
 // Отказ в разговоре словами и с действием (коды razlog шлюза: trenazer/kvote.py и server.py /v1/karta).
-import { clear, h, icon } from "./dom.js?v=ec8a06c";
-import { getLang, t } from "./i18n.js?v=ec8a06c";
-import { resetTime } from "./stanje.js?v=ec8a06c";
+import { clear, h, icon } from "./dom.js?v=7271a8e";
+import { getLang, t } from "./i18n.js?v=7271a8e";
+import { resetTime } from "./stanje.js?v=7271a8e";
 
 const KNOWN = ["budzet", "proba_uredjaj", "proba_ip", "proba_potrosnja", "bez_pretplate", "dan", "otvoren", "bez_uredjaja", "net"];
 const TRIAL = new Set(["proba_uredjaj", "proba_ip", "proba_potrosnja", "bez_pretplate"]);

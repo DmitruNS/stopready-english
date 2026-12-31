@@ -1,9 +1,9 @@
 // Карточки тарифов: неделя и месяц, пробный период 3 дня, checkout Whop (design AD-8). Нужны на главной и в «Подписке».
-import { gate } from "./api.js?v=ec8a06c";
-import { PLANS } from "./config.js?v=ec8a06c";
-import { clear, h } from "./dom.js?v=ec8a06c";
-import { t } from "./i18n.js?v=ec8a06c";
-import { loadNalog } from "./stanje.js?v=ec8a06c";
+import { gate } from "./api.js?v=7271a8e";
+import { PLANS } from "./config.js?v=7271a8e";
+import { clear, h } from "./dom.js?v=7271a8e";
+import { t } from "./i18n.js?v=7271a8e";
+import { loadNalog } from "./stanje.js?v=7271a8e";
 
 async function openCheckout(planId, btn, err) {
   err.hidden = true;

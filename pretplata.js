@@ -1,8 +1,8 @@
 // Подписка: статус, остаток голосового времени сегодня, управление в Whop; возврат с checkout (#posle-oplate).
-import { clear, h, icon, say } from "./dom.js?v=ec8a06c";
-import { getLang, t } from "./i18n.js?v=ec8a06c";
-import { renderPlans } from "./planovi.js?v=ec8a06c";
-import { hasAccess, loadNalog, nalog, resetTime } from "./stanje.js?v=ec8a06c";
+import { clear, h, icon, say } from "./dom.js?v=7271a8e";
+import { getLang, t } from "./i18n.js?v=7271a8e";
+import { renderPlans } from "./planovi.js?v=7271a8e";
+import { hasAccess, loadNalog, nalog, resetTime } from "./stanje.js?v=7271a8e";
 
 const STATUS_KEY = { trialing: "sub.status.trialing", active: "sub.status.active", canceling: "sub.status.canceling" };
 const PLAN_KEY = { nedelja: "sub.plan.nedelja", mesec: "sub.plan.mesec" };
