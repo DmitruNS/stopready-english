@@ -1,5 +1,5 @@
 // Общее состояние страницы: что шлюз сказал о водителе (GET /v1/nalog) и подписчики на его изменения.
-import { gate } from "./api.js?v=ba7b08f";
+import { gate } from "./api.js?v=ec8a06c";
 
 export const MIN_S = 30; // шлюз не открывает разговор, если до конца суток меньше (trenazer/kvote.py MIN_S)
 

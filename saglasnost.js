@@ -1,5 +1,5 @@
 // Согласие на передачу голоса стороннему ИИ-провайдеру: до первого запроса микрофона (design AD-7).
-import { store } from "./storage.js?v=ba7b08f";
+import { store } from "./storage.js?v=ec8a06c";
 
 export function hasConsent() {
   return store.get("consent")?.v === 1;

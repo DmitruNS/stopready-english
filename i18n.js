@@ -1,8 +1,8 @@
 // Словари ru, es, en лежат в slovar/. Здесь только выбор языка, подстановка и применение к DOM.
-import en from "./slovar/en.js?v=ba7b08f";
-import ru from "./slovar/ru.js?v=ba7b08f";
-import es from "./slovar/es.js?v=ba7b08f";
-import { store } from "./storage.js?v=ba7b08f";
+import en from "./slovar/en.js?v=ec8a06c";
+import ru from "./slovar/ru.js?v=ec8a06c";
+import es from "./slovar/es.js?v=ec8a06c";
+import { store } from "./storage.js?v=ec8a06c";
 
 export const DICT = { en, ru, es };
 export const LANGS = ["ru", "es", "en"];

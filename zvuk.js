@@ -1,5 +1,5 @@
 // Звук страницы: контекст по жесту (iOS Safari), микрофон через AudioWorklet, воспроизведение очередью (design AD-2).
-import { SR } from "./config.js?v=ba7b08f";
+import { SR } from "./config.js?v=ec8a06c";
 
 export function voiceSupported() {
   const w = globalThis;
@@ -23,7 +23,7 @@ export function createContext() {
 export class MicError extends Error {
   constructor(kind) {
     super(kind);
-    this.kind = kind; // denied | nomic | other
+    this.kind = kind; // denied | nomic | busy | other
   }
 }
 
@@ -36,6 +36,9 @@ export async function openMic() {
     const n = e?.name;
     if (n === "NotAllowedError" || n === "SecurityError" || n === "PermissionDeniedError") throw new MicError("denied");
     if (n === "NotFoundError" || n === "OverconstrainedError" || n === "DevicesNotFoundError") throw new MicError("nomic");
+    // микрофон есть и разрешён, но не запускается: занят звонком или другим приложением, выключен в системе (Android:
+    // NotReadableError «Could not start audio source», MI 8 31.12.2026)
+    if (n === "NotReadableError" || n === "AbortError" || n === "TrackStartError") throw new MicError("busy");
     throw new MicError("other");
   }
 }
@@ -52,7 +55,7 @@ export class Capture {
   }
 
   async start() {
-    await this.ctx.audioWorklet.addModule(new URL("./mic-worklet.js?v=ba7b08f", import.meta.url));
+    await this.ctx.audioWorklet.addModule(new URL("./mic-worklet.js?v=ec8a06c", import.meta.url));
     this.src = this.ctx.createMediaStreamSource(this.stream);
     this.node = new AudioWorkletNode(this.ctx, "mic-pcm24", { numberOfInputs: 1, numberOfOutputs: 0, channelCount: 1 });
     this.node.port.onmessage = (e) => {

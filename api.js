@@ -1,6 +1,6 @@
 // Единственное место, где страница говорит со шлюзом (design AD-1). Всё с credentials: "include": устройство и учётку
 // шлюз опознаёт по cookie. Сетевой сбой - ApiError("net"); ответ шлюза с кодом причины - {ok:false, razlog}.
-import { apiBase } from "./config.js?v=ba7b08f";
+import { apiBase } from "./config.js?v=ec8a06c";
 
 export class ApiError extends Error {
   constructor(kind, status = 0) {

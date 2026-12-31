@@ -2,9 +2,9 @@
 // События: status(имя), stanje({korak,tema,znak,ostatak_s}), inspektor(текст), vozac(текст), level(0..1), speaking(bool),
 // refused(razlog), lost(), done(izvestaj), mic({stanje: tiho|nastavak, razlog, ostatak_s}), podskazka(vrsta).
 // Микрофон молчит (design AD-13): решает шлюз по кадрам, страница сообщает ему конец и заглушение трека.
-import { gate } from "./api.js?v=ba7b08f";
-import { apiBase, wsBase } from "./config.js?v=ba7b08f";
-import { Capture, MicError, openMic, Player } from "./zvuk.js?v=ba7b08f";
+import { gate } from "./api.js?v=ec8a06c";
+import { apiBase, wsBase } from "./config.js?v=ec8a06c";
+import { Capture, MicError, openMic, Player } from "./zvuk.js?v=ec8a06c";
 
 const IZVESTAJ_WAIT_MS = 15000;
 

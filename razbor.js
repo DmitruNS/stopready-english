@@ -1,9 +1,9 @@
 // Разбор: стенограмма, по каждому ответу ошибки и образец, итог, смена языка разбора (design AD-4).
 // Ответы шлюза кладутся в сохранённую сессию по языку: повторный показ языка не тратит один из 3 разборов.
-import { gate } from "./api.js?v=ba7b08f";
-import { clear, fmtTime, h, icon, say } from "./dom.js?v=ba7b08f";
-import { reviewLangDefault, t } from "./i18n.js?v=ba7b08f";
-import { store } from "./storage.js?v=ba7b08f";
+import { gate } from "./api.js?v=ec8a06c";
+import { clear, fmtTime, h, icon, say } from "./dom.js?v=ec8a06c";
+import { reviewLangDefault, t } from "./i18n.js?v=ec8a06c";
+import { store } from "./storage.js?v=ec8a06c";
 
 /** Реплики водителя D1..DN с вопросом инспектора перед каждой (как trenazer/razbor.py: vozac). */
 export function driverTurns(istorija) {

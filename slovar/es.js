@@ -101,6 +101,8 @@ export default {
   "talk.denied.text": "Permita el micrófono para este sitio en los ajustes del navegador y vuelva a intentarlo.",
   "talk.nomic.title": "No se encontró un micrófono",
   "talk.nomic.text": "Conecte un micrófono o unos audífonos con micrófono y vuelva a intentarlo.",
+  "talk.busy.title": "El micrófono está ocupado",
+  "talk.busy.text": "Otra aplicación está usando el micrófono o está desactivado en el sistema. Termine la llamada o cierre la aplicación que usa el micrófono y vuelva a intentarlo.",
   "talk.unsupported.title": "Este navegador no puede grabar voz",
   "talk.unsupported.text": "Actualice Chrome o Safari, o abra la página en otro navegador. La prueba de señales funciona.",
   "talk.lost.title": "Se perdió la conexión",

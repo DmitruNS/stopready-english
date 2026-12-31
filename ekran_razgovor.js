@@ -1,8 +1,8 @@
 // Экран разговора: крупная фраза инспектора, распознанная реплика водителя, знак, остаток времени, «Закончить».
-import { clear, fmtTime, h, icon, say } from "./dom.js?v=ba7b08f";
-import { getLang, onLang, t } from "./i18n.js?v=ba7b08f";
-import { renderRefusal } from "./odbijanje.js?v=ba7b08f";
-import { loadSigns } from "./znaki.js?v=ba7b08f";
+import { clear, fmtTime, h, icon, say } from "./dom.js?v=ec8a06c";
+import { getLang, onLang, t } from "./i18n.js?v=ec8a06c";
+import { renderRefusal } from "./odbijanje.js?v=ec8a06c";
+import { loadSigns } from "./znaki.js?v=ec8a06c";
 
 export function mount(root, app) {
   const pending = app.takePending();
@@ -119,15 +119,21 @@ export function mount(root, app) {
       connecting: t("talk.connecting"),
       denied: t("talk.denied.title"),
       nomic: t("talk.nomic.title"),
+      busy: t("talk.busy.title"),
       other: t("talk.error.title"),
       ending: t("talk.ending"),
     }[kind];
-    const text = { mic: t("talk.mic.text"), denied: t("talk.denied.text"), nomic: t("talk.nomic.text") }[kind];
+    const text = {
+      mic: t("talk.mic.text"),
+      denied: t("talk.denied.text"),
+      nomic: t("talk.nomic.text"),
+      busy: t("talk.busy.text"),
+    }[kind];
     const busy = kind === "mic" || kind === "connecting" || kind === "ending";
     return h(
       "div",
       { class: "state-card", role: busy ? "status" : "alert", "data-state": kind },
-      busy ? h("div", { class: "skel skel-sign small" }) : icon(kind === "denied" || kind === "nomic" ? "mic" : "alert"),
+      busy ? h("div", { class: "skel skel-sign small" }) : icon(["denied", "nomic", "busy"].includes(kind) ? "mic" : "alert"),
       h("h1", { id: "screen-h1", tabindex: "-1" }, heading),
       text ? h("p", {}, text) : null,
       busy ? h("div", { class: "skel skel-line" }) : null,
@@ -174,7 +180,7 @@ export function mount(root, app) {
     }
     if (status === "lost") {
       setView(lostCard());
-    } else if (status === "denied" || status === "nomic" || status === "other") {
+    } else if (["denied", "nomic", "busy", "other"].includes(status)) {
       setView(stateCard(status, [retryBtn(), homeBtn()]));
     } else {
       setView(stateCard(status));
